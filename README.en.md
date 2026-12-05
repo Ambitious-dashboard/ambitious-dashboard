@@ -13,7 +13,7 @@ Free sim racing dashboard for SimHub: a plugin and an 850×480 pixel dashboard f
 
 ## Download
 
-**[Windows installer 0.4.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/AmbitiousDashboard-0.4.0-setup.exe)** · [Dashboard 0.4.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/Ambitious.Dashboard.0.4.0.simhubdash) · [SHA-256 checksums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.0)
+**[Windows installer 0.4.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/AmbitiousDashboard-0.4.1-setup.exe)** · [Dashboard 0.4.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/Ambitious.Dashboard.0.4.1.simhubdash) · [SHA-256 checksums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.1)
 
 > Windows may show a warning because the installer is unsigned.
 
