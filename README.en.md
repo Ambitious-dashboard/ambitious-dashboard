@@ -13,22 +13,20 @@ Free sim racing dashboard for SimHub: a plugin and an 850×480 pixel dashboard f
 
 ## Download
 
-**[Windows installer, test version 0.3.0.17](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.3.0.17/AmbitiousDashboard-0.3.0.17-setup.exe)** · [all files](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.3.0.17)
+**[Windows installer 0.4.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/AmbitiousDashboard-0.4.0-setup.exe)** · [Dashboard 0.4.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/Ambitious.Dashboard.0.4.0.simhubdash) · [SHA-256 checksums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.0)
 
-> **Test version.** It is not validated on SimHub or on a wheel: expect defects. The files are not signed, Windows may show a warning.
+> Windows may show a warning because the installer is unsigned.
 
 ## What you need
 
 - SimHub (target version: 9.13.5), Le Mans Ultimate and a wheel with a screen.
-- The third-party **NeoRed LMU Data Plugin**, version 1.6.1.3 or later, the work of **Haagel**. It is not supplied here: download it from its [official page](https://community.lemansultimate.com/index.php?threads/simhub-plugin-dashboards-overlays-led-profiles-streamdeck-strategy-planner-and-more-last-update-26-06-2026-v1-6-1-3.7638/).
+- NeoRed LMU Data Plugin by Haagel. The installer includes version 1.6.1.3. [Official page](https://community.lemansultimate.com/index.php?threads/simhub-plugin-dashboards-overlays-led-profiles-streamdeck-strategy-planner-and-more-last-update-26-06-2026-v1-6-1-3.7638/).
 
 ## Install
 
-1. Close SimHub, including its icon near the clock.
-2. Install NeoRed LMU Data Plugin from its official page.
-3. Run the installer and point it to the SimHub folder.
-4. Start SimHub and enable Ambitious Dashboard (and NeoRed) in "Add/remove features".
-5. In Ambitious Dashboard, **Installation** tab, install the dashboard, then choose it on your device in SimHub.
+1. Run the installer and select the SimHub folder. If SimHub is open, Setup asks before closing it.
+2. Open SimHub and enable Ambitious Dashboard and NeoRed in “Add/remove features”.
+3. Follow the Ambitious Dashboard Home steps, then assign the dashboard to your device in SimHub.
 
 ## Preview
 
@@ -58,7 +56,7 @@ The pictures come from an interface test bench, outside SimHub, with sample data
 
 - The **Settings** page is not built yet; the **Diagnostics** page is partial.
 - Recognition of the LMP2 and Hypercar classes and the mapping of wheel buttons remain to be checked.
-- Updating from the plugin has never been tried in real conditions: for this test version, download new versions from this page.
+- Download this release and updates manually from GitHub.
 
 ## Feedback
 
@@ -66,6 +64,6 @@ A problem or an idea: open an [issue](https://github.com/Ambitious-dashboard/amb
 
 ## Credits and licence
 
-NeoRed LMU Data Plugin is the work of Haagel; this project does not redistribute it here.
+NeoRed LMU Data Plugin is the work of Haagel.
 
 No licence has been chosen yet: all rights reserved.
