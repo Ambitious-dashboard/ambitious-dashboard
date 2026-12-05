@@ -13,7 +13,7 @@ Dashboard simracing gratuit pour SimHub : un plugin et un dashboard de 850×480 
 
 ## Télécharger
 
-**[Installeur Windows 0.4.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/AmbitiousDashboard-0.4.0-setup.exe)** · [Dashboard 0.4.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/Ambitious.Dashboard.0.4.0.simhubdash) · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.0/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.0)
+**[Installeur Windows 0.4.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/AmbitiousDashboard-0.4.1-setup.exe)** · [Dashboard 0.4.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/Ambitious.Dashboard.0.4.1.simhubdash) · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.1)
 
 > Windows peut afficher un avertissement, car l’installeur n’est pas signé.
 
