@@ -13,7 +13,7 @@ Dashboard simracing gratuit pour SimHub : un plugin et un dashboard de 850×480 
 
 ## Télécharger
 
-**[Installeur Windows 0.4.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/AmbitiousDashboard-0.4.1-setup.exe)** · [Dashboard 0.4.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/Ambitious.Dashboard.0.4.1.simhubdash) · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.1)
+**[Installeur Windows 0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/AmbitiousDashboard-0.4.2-setup.exe)** · [Dashboard 0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/Ambitious.Dashboard.0.4.2.simhubdash) · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.2)
 
 > Windows peut afficher un avertissement, car l’installeur n’est pas signé.
 
@@ -30,7 +30,7 @@ Dashboard simracing gratuit pour SimHub : un plugin et un dashboard de 850×480 
 
 ## Aperçu
 
-Les images viennent d'un banc d'essai de l'interface, hors SimHub, avec des données d'exemple. Les numéros de version affichés sont fictifs.
+Les images viennent d'un banc d'essai de l'interface, hors SimHub, avec des données d'exemple. Les numéros de version affichés sont fictifs. Depuis la 0.4.2, l'Installation, les Mises à jour et les Langues sont regroupées dans la page **Réglages** : l'image Installation date d'une version précédente.
 
 ![Page Accueil : jeu, voiture, classe et profil détectés](docs/user-manual/img/home-ok-fr.png)
 
@@ -52,11 +52,19 @@ Les images viennent d'un banc d'essai de l'interface, hors SimHub, avec des donn
 
 *Écran Course du dashboard : aperçu dessiné par le Studio, pas une photo du volant. Les libellés du dashboard sont en anglais.*
 
+## Mises à jour
+
+Le plugin cherche les nouvelles versions dans **Réglages → Mises à jour**. Rien ne se télécharge ni ne s'installe sans ta confirmation. L'assistant AmbitiousUpdater affiche la progression et remplace les fichiers. Le plugin n'accepte que le manifeste de mise à jour signé publié avec la version. Tu peux aussi télécharger l'installeur à la main depuis la [page des versions](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
+
 ## Limites connues
 
-- La page **Réglages** n'est pas encore réalisée ; la page **Diagnostic** est partielle.
 - La reconnaissance des classes LMP2 et Hypercar et l'association des boutons du volant restent à vérifier.
-- Télécharge cette version et les mises à jour manuellement depuis GitHub.
+- Certains réglages du dashboard ne sont pas encore disponibles tant qu'ils ne sont pas essayés sur un volant : masquer un élément, régler la taille et la position des icônes, placer le fond de la veille.
+- Après une mise à jour, vérifie l'affectation du dashboard à ton volant dans SimHub.
+
+## Manuels
+
+[Manuel utilisateur](docs/user-manual/README.md) (français et anglais).
 
 ## Retours
 

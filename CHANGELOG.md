@@ -1,0 +1,117 @@
+# Journal des modifications / Changelog <a id="changelog"></a>
+
+## Français <a id="fr"></a>
+
+Ce fichier liste les changements qui comptent pour un pilote. Les versions publiées sont listées d'abord, de la plus récente à la plus ancienne ; la série 0.3, antérieure, est conservée plus bas. Les notes complètes de chaque version sont sur la [page des versions](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
+
+### Versions publiées <a id="publiees"></a>
+
+#### 0.4.2 <a id="v042"></a>
+
+- **Réglages** regroupe Installation, Mises à jour, Langues et Développeur. La langue suit SimHub.
+- AmbitiousUpdater affiche la progression et pilote la mise à jour après confirmation. Le plugin authentifie le manifeste GitHub signé.
+- La mise à jour archive les anciennes versions officielles vérifiées du dashboard. Vérifie ensuite son affectation au volant. Le retour peut restaurer les fichiers sauvegardés du plugin et du dashboard.
+- La barre latérale SimHub affiche l'icône Ambitious.
+
+#### 0.4.1 <a id="v041"></a>
+
+- Dans **Réglages → Langue**, le champ affiche la langue active. Le plugin suit la langue configurée dans SimHub et rafraîchit l'interface sans redémarrage. Le français de France affiche l'interface en français ; les autres langues l'affichent en anglais.
+
+#### 0.4.0 <a id="v040"></a>
+
+- Accueil guidé pour installer le dashboard, vérifier les dépendances et personnaliser le profil.
+- Studio avec aperçu du dashboard, sélection des éléments et réglages par écran, selon les capacités disponibles.
+- Thèmes, palettes, fond et logo personnalisables. L'installeur fournit NeoRed LMU Data Plugin, par Haagel.
+
+### Série 0.3 (historique) <a id="non-publie"></a>
+
+Cette section décrit l'état de la 0.3 avant la 0.4 : la mention « à prouver en recette » vient de cette époque.
+
+#### 0.3.0, version candidate <a id="v030"></a>
+
+Corrigé en 0.3.0.14 : tes réglages (identité, logo, fonds, couleurs, libellés, écrans) arrivent de nouveau jusqu'au dashboard ; à prouver en recette. Depuis la 0.3.0.15, le nom, son affichage et le numéro se saisissent dans le Studio (écran de veille). Depuis la 0.3.0.16, les thèmes colorent aussi le décor qui restait figé.
+
+Corrigé en 0.3.0.17, à prouver en recette :
+
+- les interrupteurs ressemblent à ceux des maquettes ;
+- sur l'Accueil, « Voir les instructions » ouvre l'Installation avec les étapes affichées ;
+- un seul titre « Ambitious Dashboard » dans SimHub, sans les quatre pastilles ; la mise à jour s'annonce sur l'Accueil, et un point marque son onglet ;
+- le logo de l'écran de veille se choisit, se place et se rétablit en cliquant dessus dans le Studio ;
+- la version de SimHub est lue correctement (elle faisait refuser toutes les mises à jour) ;
+- NeoRed LMU Data Plugin 1.6.1.3, par Haagel ([page officielle](https://community.lemansultimate.com/index.php?threads/simhub-plugin-dashboards-overlays-led-profiles-streamdeck-strategy-planner-and-more-last-update-26-06-2026-v1-6-1-3.7638/)), est proposé à la copie dans les versions d'essai ; il n'est pas redistribué publiquement sans l'accord écrit de son auteur.
+
+Ce que la série 0.3 apporte, en langage pilote :
+
+- **Une page dans SimHub, huit onglets** : Accueil, Studio, Boutons, Véhicule, Installation, Mises à jour, Diagnostic et Réglages. La page Réglages n'est pas réalisée dans cette version.
+- **Ton profil de la série 0.2 est repris**, avec une copie de sauvegarde faite avant toute écriture.
+- **Français et anglais** pour l'interface. La langue suit celle de Windows (anglais si Windows n'est ni en français ni en anglais), sans écran de choix ; à prouver en recette.
+- **Installation du dashboard depuis le plugin**, avec l'état des dépendances et la sauvegarde des versions précédentes.
+- **Détection de la voiture et de la classe**, profils par classe et règles d'association à une voiture, avec un testeur de règle.
+- **Boutons : un écran = un bouton**, plus des actions globales et l'appui long. Les affectations aux boutons du volant sont des hypothèses non prouvées.
+- **Studio** : aperçu dessiné du dashboard, palette de rôles pour habiller tout le dashboard aux couleurs de l'équipe, réglage d'un élément, thèmes, import et export.
+- **Dashboard fixe 850×480** branché sur le plugin : écrans Course et Relatif, entre autres. Les liaisons restent à prouver en recette.
+- **Mises à jour par GitHub** : vérification automatique toutes les 24 h ou à la demande, rien ne s'installe sans ton accord, retour arrière du plugin seul.
+- **Plugin tiers NeoRed LMU Data Plugin**, par Haagel : détecté ; copie proposée dans les versions d'essai, sinon installation depuis sa page officielle.
+- **Documentation en français et en anglais** : manuels, README, glossaire.
+
+#### Limites connues de cette version candidate <a id="v030-limites"></a>
+
+Ces limites sont celles de la série 0.3, qui n'a pas été publiée comme version stable. Les limites actuelles sont dans le README du dépôt public.
+
+## English <a id="en"></a>
+
+This file lists the changes that matter to a driver. Published versions come first, newest to oldest; the earlier 0.3 series is kept below. The full notes of each version are on the [releases page](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
+
+### Published versions <a id="publiees-en"></a>
+
+#### 0.4.2 <a id="v042-en"></a>
+
+- **Settings** brings together Installation, Updates, Languages and Developer tools. The language follows SimHub.
+- AmbitiousUpdater displays progress and runs the update after confirmation. The plugin authenticates the signed GitHub manifest.
+- The update archives verified older official dashboards. Check your wheel's dashboard assignment afterwards. Rollback can restore backed-up plugin and dashboard files.
+- The SimHub sidebar displays the Ambitious icon.
+
+#### 0.4.1 <a id="v041-en"></a>
+
+- **Settings → Language** shows the active language. The plugin follows SimHub's language and refreshes its interface without restarting. French (France) displays the French interface; all other languages display the English interface.
+
+#### 0.4.0 <a id="v040-en"></a>
+
+- Guided Home to install the dashboard, check dependencies and personalise the profile.
+- Studio with dashboard preview, element selection and per-screen settings, depending on available capabilities.
+- Themes, palettes, background and logo can be customised. The installer provides NeoRed LMU Data Plugin, by Haagel.
+
+### 0.3 series (history) <a id="non-publie-en"></a>
+
+This section describes the 0.3 state before 0.4: the "to be proven in acceptance testing" mention comes from that time.
+
+#### 0.3.0, candidate version <a id="v030-en"></a>
+
+Fixed in 0.3.0.14: your settings (identity, logo, backgrounds, colors, labels, screens) reach the dashboard again; to be proven in acceptance testing. Since 0.3.0.15, the name, its display and the number are typed in the Studio (Idle screen). Since 0.3.0.16, themes also colour the decoration that stayed fixed.
+
+Fixed in 0.3.0.17, to be proven in acceptance testing:
+
+- the switches look like those of the mockups;
+- on Home, "See the instructions" opens Installation with the steps shown;
+- a single "Ambitious Dashboard" title in SimHub, without the four chips; an update is announced on Home, and a dot marks its tab;
+- the logo of the idle screen is chosen, placed and restored by clicking it in the Studio;
+- the SimHub version is read correctly (it made every update be refused);
+- NeoRed LMU Data Plugin 1.6.1.3, by Haagel ([official page](https://community.lemansultimate.com/index.php?threads/simhub-plugin-dashboards-overlays-led-profiles-streamdeck-strategy-planner-and-more-last-update-26-06-2026-v1-6-1-3.7638/)), is offered for copy in trial versions; it is not redistributed publicly without its author's written agreement.
+
+What the 0.3 series brings, in driver language:
+
+- **One page in SimHub, eight tabs**: Home, Studio, Buttons, Vehicle, Installation, Updates, Diagnostics and Settings. The Settings page is not implemented in this version.
+- **Your 0.2 series profile is carried over**, with a backup copy made before anything is written.
+- **French and English** for the interface. The language follows Windows (English if Windows is neither French nor English), with no selection screen; to be proven in acceptance testing.
+- **Dashboard installation from the plugin**, with the state of the dependencies and a backup of previous versions.
+- **Car and class detection**, profiles per class and rules matching a car, with a rule tester.
+- **Buttons: one screen = one button**, plus global actions and long press. The assignments to the wheel buttons are unproven assumptions.
+- **Studio**: drawn preview of the dashboard, role palette to dress the whole dashboard in the team colors, setting of one element, themes, import and export.
+- **Fixed 850×480 dashboard** connected to the plugin: Race and Relative screens, among others. The links remain to be proven in acceptance testing.
+- **Updates through GitHub**: automatic check every 24 hours or on demand, nothing installs without your consent, rollback of the plugin only.
+- **Third-party NeoRed LMU Data Plugin**, by Haagel: detected; copy offered in trial versions, otherwise installed from its official page.
+- **Documentation in French and English**: manuals, README, glossary.
+
+#### Known limits of this candidate version <a id="v030-limites-en"></a>
+
+These limits are those of the 0.3 series, which was not published as a stable version. The current limits are in the README of the public repository.

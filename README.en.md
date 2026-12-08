@@ -13,7 +13,7 @@ Free sim racing dashboard for SimHub: a plugin and an 850×480 pixel dashboard f
 
 ## Download
 
-**[Windows installer 0.4.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/AmbitiousDashboard-0.4.1-setup.exe)** · [Dashboard 0.4.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/Ambitious.Dashboard.0.4.1.simhubdash) · [SHA-256 checksums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.1/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.1)
+**[Windows installer 0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/AmbitiousDashboard-0.4.2-setup.exe)** · [Dashboard 0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/Ambitious.Dashboard.0.4.2.simhubdash) · [SHA-256 checksums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.2)
 
 > Windows may show a warning because the installer is unsigned.
 
@@ -30,7 +30,7 @@ Free sim racing dashboard for SimHub: a plugin and an 850×480 pixel dashboard f
 
 ## Preview
 
-The pictures come from an interface test bench, outside SimHub, with sample data. The version numbers shown are fictitious.
+The pictures come from an interface test bench, outside SimHub, with sample data. The version numbers shown are fictitious. Since 0.4.2, Installation, Updates and Languages are grouped in the **Settings** page: the Installation picture is from an earlier version.
 
 ![Home page: detected game, car, class and profile](docs/user-manual/img/home-ok-en.png)
 
@@ -52,11 +52,19 @@ The pictures come from an interface test bench, outside SimHub, with sample data
 
 *Dashboard Race screen: a preview drawn by the Studio, not a photo of the wheel.*
 
+## Updates
+
+The plugin looks for new versions in **Settings → Updates**. Nothing is downloaded or installed without your confirmation. The AmbitiousUpdater helper shows progress and replaces the files. The plugin accepts only the signed update manifest published with the release. You can also download the installer by hand from the [releases page](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
+
 ## Known limits
 
-- The **Settings** page is not built yet; the **Diagnostics** page is partial.
 - Recognition of the LMP2 and Hypercar classes and the mapping of wheel buttons remain to be checked.
-- Download this release and updates manually from GitHub.
+- Some dashboard settings are not available yet until they are tried on a wheel: hiding an element, setting the size and position of icons, placing the standby background.
+- After an update, check the dashboard assignment to your wheel in SimHub.
+
+## Manuals
+
+[User manual](docs/user-manual/README.md) (French and English).
 
 ## Feedback
 
