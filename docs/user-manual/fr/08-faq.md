@@ -14,7 +14,7 @@ Oui : le dashboard lit les données de Le Mans Ultimate grâce au plugin **NeoRe
 
 ### Sur quel écran le dashboard s'affiche-t-il ? <a id="faq-ecran"></a>
 
-Le dashboard a un format fixe de 850 × 480 pixels. Il doit être affecté à ton appareil (écran ou volant) dans SimHub : la section Installation de Réglages donne les étapes, indicatives. Le rendu réel sur le volant est à prouver en recette ; les images de ce manuel sont des aperçus dessinés dans le Studio, pas des captures du volant.
+Sur l'écran de ton volant ou un écran dédié, aux résolutions 800×480, 854×480, 1024×600, 1280×400, 480×480 et 800×800 ; pour une autre taille, la forme la plus proche. Il doit être affecté à ton appareil dans SimHub : la section Installation de Réglages donne les étapes, indicatives. Sur un volant, seul le 854×480 a été essayé.
 
 ## Mes données <a id="faq-donnees"></a>
 
@@ -40,6 +40,14 @@ Le plugin existe en **français** et en **anglais**. Il suit la langue configur�
 
 ## Utilisation <a id="faq-usage"></a>
 
+### Puis-je avoir plusieurs volants ? <a id="faq-volants"></a>
+
+Oui : déclare-les dans l'assistant ou dans le menu « Volant » du Studio. Chaque volant a ses profils, et « Copier vers » les recopie vers un volant de même résolution. Deux volants de résolutions différentes n'ont pas encore été essayés.
+
+### Comment garder mes réglages si je réinstalle mon PC ? <a id="faq-sauvegarde"></a>
+
+Dans Studio, onglet « Profils », coche les profils puis « Exporter la sélection ». Après réinstallation, « Importer un fichier ». Le fichier emporte les réglages, les règles des voitures, le volant, les boutons, la langue et les images. Ce parcours complet n'a pas encore été essayé après une désinstallation.
+
 ### Le plugin ferme-t-il SimHub ? <a id="faq-fermeture"></a>
 
 Pas pour installer ou réparer le dashboard : le plugin ne ferme ni ne relance SimHub à ce moment-là. Pour une **mise à jour du plugin**, SimHub doit se fermer puis se relance tout seul, mais seulement après ta confirmation (voir [Installer une mise à jour du plugin](06-mises-a-jour.md#mises-a-jour-installer)). Cette fermeture et cette relance sont à prouver en recette.
@@ -50,7 +58,7 @@ La page Mises à jour dit que tes profils et tes réglages du plugin ne sont pas
 
 ### Que fait « Désinstaller » dans la section Installation de Réglages ? <a id="faq-desinstaller"></a>
 
-Il copie chaque dossier « Ambitious Dashboard » dans les sauvegardes (copie vérifiée), puis le retire de DashTemplates. Ton profil et ton journal ne sont pas touchés. Il ne désinstalle pas le plugin lui-même : pour le retirer, supprime à la main les trois fichiers du dossier de SimHub (voir [Désinstaller](02-installation.md#installation-desinstaller)) ; la désinstallation par l'installeur n'a été essayée que sur un dossier de test. À prouver en recette.
+Il copie chaque dossier « Ambitious Dashboard » dans les sauvegardes (copie vérifiée), puis le retire de DashTemplates. Ton profil et ton journal ne sont pas touchés. Il ne désinstalle pas le plugin lui-même : pour le retirer, supprime à la main les trois fichiers du dossier de SimHub (voir [Désinstaller](02-installation.md#installation-desinstaller)) ; la désinstallation par l'installeur a été essayée par le mainteneur pour la 0.4.2. À prouver en recette.
 
 ### Puis-je utiliser le clavier au lieu des boutons du volant ? <a id="faq-clavier"></a>
 
@@ -60,9 +68,9 @@ Oui en principe, mais dans SimHub les contrôles clavier sont désactivés par d
 
 Le tiret veut dire « valeur indisponible », pas zéro : pas de jeu lancé, voiture sans cette donnée, ou source non fournie. Voir [Des valeurs affichent « — »](07-depannage.md#depannage-valeurs).
 
-### Pourquoi les captures de ce manuel montrent-elles des valeurs d'exemple ? <a id="faq-captures"></a>
+### D'où viennent les captures de ce manuel ? <a id="faq-captures"></a>
 
-Parce qu'elles viennent d'un banc d'essai qui affiche l'interface hors de SimHub, avec des données d'exemple (voitures et dates inventées). Elles montrent la disposition, pas des résultats réels. Les numéros de version visibles sur les captures varient d'une capture à l'autre : ne t'y fie pas. Pour le dashboard, une capture réelle du volant est attendue.
+De SimHub avec la version 0.5.0, sans jeu lancé, sauf celle de l'assistant, prise hors SimHub avec des données d'exemple. Les images du dashboard sont des aperçus dessinés par le Studio : aucune ne montre un volant réel.
 
 ## Mises à jour et publication <a id="faq-publication"></a>
 

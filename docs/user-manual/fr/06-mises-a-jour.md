@@ -2,7 +2,7 @@
 
 Ce chapitre explique comment le plugin cherche une nouvelle version d'Ambitious Dashboard, comment tu peux l'installer, et comment revenir en arrière.
 
-Les mises à jour se trouvent dans Réglages, section **Mises à jour**. Depuis la 0.4.2, le plugin n'accepte que le manifeste de mise à jour **signé** publié avec la version, et l'assistant **AmbitiousUpdater** affiche la progression et remplace les fichiers. La détection, AmbitiousUpdater, le remplacement du dashboard et le retour arrière ont été essayés par le mainteneur dans SimHub ; la vérification sur une version stable réellement publiée se fait après la publication de la 0.4.2. Certains passages de ce chapitre datent de la 0.3 et portent encore la mention « à prouver en recette » (voir [Fonctions et statuts](91-fonctions-statuts.md#fonctions-statuts)).
+Les mises à jour se trouvent dans Réglages, section **Mises à jour**. Le plugin n'accepte que le manifeste de mise à jour **signé** publié avec la version, et l'assistant **AmbitiousUpdater** affiche la progression et remplace les fichiers. Ce mécanisme a été essayé par le mainteneur dans SimHub pour la 0.4.2. La mise à jour depuis une 0.4.2 installée vers la 0.5.0 n'a pas encore été essayée (voir [Fonctions et statuts](91-fonctions-statuts.md#fonctions-statuts)).
 
 ## En bref <a id="mises-a-jour-bref"></a>
 
@@ -22,9 +22,9 @@ Ouvre Réglages, section **Mises à jour**. Elle montre :
 - à gauche : la **version installée**, l'heure de la dernière vérification, le bouton **Vérifier maintenant** et les **réglages des mises à jour** (« Vérifier à l'ouverture du plugin » et le canal) ;
 - à droite : l'état de la recherche, et les **dépendances** (voir [Dépendances : NeoRed](#mises-a-jour-dependances)).
 
-![Capture d'écran de la page Mises à jour : version installée, vérification manuelle et réglages](../img/updates-up-to-date-fr.png)
+![Capture d’écran de la page Mises à jour des Réglages : version installée et réglages](../img/updates-ok-fr.png)
 
-*Capture d'écran de la page Mises à jour, prise sur un banc d'essai hors SimHub : l'heure de vérification est un exemple et aucun appel réseau n'a été fait.*
+*Mises à jour : capture dans SimHub (0.5.0) faite avant la publication ; la page indique donc que la version installée est plus récente que la dernière version publique.*
 
 Un badge résume l'état : « Pas encore vérifié », « Vérification », « À jour », « Mise à jour disponible », « Téléchargement », « Fichier vérifié », « Prête à installer », « En attente de SimHub », « Terminé », « Hors ligne », « Erreur », « Échec », « SimHub trop ancien », « Reprise nécessaire ».
 
@@ -49,10 +49,6 @@ Un badge résume l'état : « Pas encore vérifié », « Vérification », « �
 
 Avant la toute première mise à jour, copie le dossier `%LocalAppData%\AmbitiousDashboard\` (profil, réglages, brouillon, sauvegardes) dans un endroit de ton choix, SimHub fermé : c'est une précaution.
 
-![Capture d'écran de la page Mises à jour : une mise à jour simulée est proposée, rien ne s'installe sans accord](../img/updates-available-fr.png)
-
-*Capture d'écran de la page Mises à jour, prise sur un banc d'essai hors SimHub. La mise à jour affichée est une SIMULATION (numéro de version et notes inventés) : ce n'est pas une publication réelle.*
-
 1. Quand une version est proposée, lis ses notes.
 2. Clique sur **Télécharger la mise à jour**. Une barre de progression s'affiche ; **Annuler le téléchargement** l'arrête. À la fin, le plugin contrôle le fichier (somme de contrôle et taille). Le badge passe à « Fichier vérifié » : **rien n'est encore remplacé**.
 3. Enregistre ce que tu fais dans SimHub, puis clique sur **Fermer SimHub et installer**.
@@ -74,6 +70,16 @@ Quand une version contient un nouveau dashboard, la page affiche une carte « da
 4. La mise à jour archive les anciennes versions officielles vérifiées du dashboard. Vérifie ensuite le dashboard affecté à ton appareil dans SimHub : il faudra peut-être le sélectionner de nouveau. La section Installation donne les étapes.
 
 Le plugin conserve au plus 10 jeux de sauvegarde. Cette fonction est à prouver en recette.
+
+## Passer de la 0.4.2 à la 0.5.0 <a id="mises-a-jour-depuis-042"></a>
+
+> Tant que la 0.5.0 est en bêta, le plugin ne la propose pas : installe-la avec l'installeur de la [pré-version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0-beta).
+
+1. La mise à jour installe « Ambitious Dashboard 0.5.0 ». Le plugin le signale comme ancienne version.
+2. Dans **Réglages**, section **Installation**, installe le dashboard à la résolution de ton écran, puis archive les anciennes versions.
+3. Dans SimHub, **réaffecte le dashboard à ton écran**.
+
+Tes réglages sont conservés ; les alertes que tu avais désactivées le restent. Ce parcours n'a pas encore été essayé depuis une 0.4.2 installée.
 
 ## Revenir à la version précédente <a id="mises-a-jour-retour"></a>
 
@@ -132,7 +138,7 @@ La seule connexion prévue est celle des mises à jour, vers GitHub : la vérifi
 
 ## Ce qui n'est pas prouvé <a id="mises-a-jour-statut"></a>
 
-- La vérification et le téléchargement depuis GitHub sur une version stable réellement publiée se font après la publication de la 0.4.2.
-- Les captures de ce chapitre viennent d'un banc d'essai et montrent une version précédente de l'interface.
+- La vérification et le téléchargement de la 0.5.0 sur une version réellement publiée se font après sa publication.
+- La mise à jour depuis une 0.4.2 installée.
 
 Le détail des lignes de recette est dans [Fonctions et statuts](91-fonctions-statuts.md#fonctions-statuts).

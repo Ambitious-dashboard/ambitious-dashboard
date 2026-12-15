@@ -1,6 +1,6 @@
 **English** · [Français](README.md)
 
-# Ambitious Dashboard
+# Ambitious Dashboard {#ambitious-dashboard}
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/user-manual/img/logo-horizontal-dark.png">
@@ -9,68 +9,105 @@
 
 *Your dashboard. Your identity. Your race.*
 
-Free sim racing dashboard for SimHub: a plugin and an 850×480 pixel dashboard for wheels with a screen, designed for Le Mans Ultimate. You choose the information shown and make it match your colours.
+Free sim racing dashboard for SimHub: a plugin and a dashboard for wheels with a screen, built for Le Mans Ultimate. You choose the layout, colours, images and alerts, with one profile per type of car.
 
-## Download
+## Download {#telecharger}
 
-**[Windows installer 0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/AmbitiousDashboard-0.4.2-setup.exe)** · [Dashboard 0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/Ambitious.Dashboard.0.4.2.simhubdash) · [SHA-256 checksums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.2)
+> **0.5.0 is a beta.** The plugin does not offer it as an update: install it by hand with the installer below. The latest stable version is still [0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.2).
 
-> Windows may show a warning because the installer is unsigned.
+**[Windows installer 0.5.0 beta](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0-beta/AmbitiousDashboard-0.5.0-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0-beta/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0-beta)
 
-## What you need
+The dashboard is included in the plugin: its assistant installs the one that matches your screen (854×480, 800×480, 1024×600, 1280×400, 480×480 or 800×800).
+
+> Windows may show a warning, because the installer is not signed.
+
+## What you need {#prerequis}
 
 - SimHub (target version: 9.13.5), Le Mans Ultimate and a wheel with a screen.
-- NeoRed LMU Data Plugin by Haagel. The installer includes version 1.6.1.3. [Official page](https://community.lemansultimate.com/index.php?threads/simhub-plugin-dashboards-overlays-led-profiles-streamdeck-strategy-planner-and-more-last-update-26-06-2026-v1-6-1-3.7638/).
+- NeoRed LMU Data Plugin, by Haagel. The installer includes version 1.6.1.3. [Official page](https://community.lemansultimate.com/index.php?threads/simhub-plugin-dashboards-overlays-led-profiles-streamdeck-strategy-planner-and-more-last-update-26-06-2026-v1-6-1-3.7638/).
 
-## Install
+## Install {#installer}
 
-1. Run the installer and select the SimHub folder. If SimHub is open, Setup asks before closing it.
+1. Run the installer and point it to the SimHub folder. If SimHub is open, the installer asks before closing it.
 2. Open SimHub and enable Ambitious Dashboard and NeoRed in “Add/remove features”.
-3. Follow the Ambitious Dashboard Home steps, then assign the dashboard to your device in SimHub.
+3. Follow the Ambitious Dashboard assistant (dependencies, screen format, dashboard), then assign the dashboard to your wheel in SimHub.
 
-## Preview
+## New in 0.5.0 {#nouveautes}
 
-The pictures come from an interface test bench, outside SimHub, with sample data. The version numbers shown are fictitious. Since 0.4.2, Installation, Updates and Languages are grouped in the **Settings** page: the Installation picture is from an earlier version.
+- **Assistant** on first start, with the choice of your wheel screen resolution.
+- Reworked **Studio**: zone layout, colours and themes, background and logo, driver identity.
+- **Alerts**: position, on/off one by one, text sizes.
+- **Profiles per wheel**: Default, Hypercar, LMP2, LMP3, LMGT3 and Nascar; create, rename, duplicate, delete, copy from one wheel to another.
+- **Backup**: exporting the selection writes a file that rebuilds the same dashboard; importing reads it back.
+- **Car**: rules link a car or a class to a profile.
 
-![Home page: detected game, car, class and profile](docs/user-manual/img/home-ok-en.png)
+## Preview {#apercu}
 
-*Home*
+![Screenshot of the assistant, step 1: dependency check](docs/user-manual/img/assistant-ok-en.png)
 
-![Studio page: dashboard preview and setting of one element](docs/user-manual/img/studio-selected-en.png)
+*Assistant: the dependency check on first start*
 
-*Studio: setting one element*
+![Studio, Dashboard tab: layout and selected zone](docs/user-manual/img/studio-dashboard-en.png)
 
-![Buttons page: one screen, one button](docs/user-manual/img/buttons-ok-en.png)
+*Studio: the layout, and the settings of the zone clicked in the preview*
 
-*Buttons*
+![Studio, Themes tab: general theme and screen palette](docs/user-manual/img/studio-themes-en.png)
 
-![Installation page: dashboard up to date](docs/user-manual/img/install-current-fr.png)
+*Studio: themes and colours*
 
-*Installation (French interface)*
+![Studio, Alerts tab: places and switches](docs/user-manual/img/studio-alerts-en.png)
 
-![Drawn preview of the dashboard Race screen](docs/user-manual/img/dashboard-course-all.png)
+*Studio: where the alerts show, and which ones*
 
-*Dashboard Race screen: a preview drawn by the Studio, not a photo of the wheel.*
+![Studio, Identity tab: name, number, background and logo](docs/user-manual/img/studio-identity-en.png)
 
-## Updates
+*Studio: driver identity (demo name)*
 
-The plugin looks for new versions in **Settings → Updates**. Nothing is downloaded or installed without your confirmation. The AmbitiousUpdater helper shows progress and replaces the files. The plugin accepts only the signed update manifest published with the release. You can also download the installer by hand from the [releases page](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
+![Studio, Profiles tab: my wheels and their profiles](docs/user-manual/img/studio-profiles-en.png)
 
-## Known limits
+*Studio: my wheels and their profiles, export and import*
 
-- Recognition of the LMP2 and Hypercar classes and the mapping of wheel buttons remain to be checked.
-- Some dashboard settings are not available yet until they are tried on a wheel: hiding an element, setting the size and position of icons, placing the standby background.
-- After an update, check the dashboard assignment to your wheel in SimHub.
+![Screenshot of the Buttons page: one button per screen and the global actions](docs/user-manual/img/buttons-ok-en.png)
 
-## Manuals
+*Buttons: change screens from the wheel*
+
+![Car tab: the rules](docs/user-manual/img/vehicle-ok-en.png)
+
+*Car: which car uses which profile*
+
+![Settings, Installation page: dashboard up to date](docs/user-manual/img/settings-ok-en.png)
+
+*Settings: the installed dashboard and its dependencies*
+
+![Drawn preview of the Race screen](docs/user-manual/img/dashboard-course-all.png)
+
+*Race screen (preview drawn by the Studio, sample values).*
+
+![Drawn preview of the Relative screen](docs/user-manual/img/dashboard-relative-all.png)
+
+*Relative screen (preview drawn by the Studio)*
+
+## Updates {#mises-a-jour}
+
+The plugin looks for new versions in **Settings → Updates**. Nothing is downloaded or installed without your confirmation. The AmbitiousUpdater assistant shows the progress and replaces the files. The plugin only accepts the signed update manifest published with the release. You can also download the installer by hand from the [releases page](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
+
+After an update from 0.4.2, go back to **Settings → Installation**: install the dashboard in your screen's resolution, then assign it to the screen again in SimHub.
+
+## Known limits {#limites}
+
+- Only the 854×480 format has been tried on a wheel; the other five have not.
+- Recognition of the LMP2, LMP3, LMGT3 and NASCAR classes still has to be checked in game.
+- Wheel button mapping still has to be checked.
+
+## Manuals {#manuels}
 
 [User manual](docs/user-manual/README.md) (French and English).
 
-## Feedback
+## Feedback {#retours}
 
 A problem or an idea: open an [issue](https://github.com/Ambitious-dashboard/ambitious-dashboard/issues). Do not attach personal data or passwords.
 
-## Credits and licence
+## Credits and licence {#credits}
 
 NeoRed LMU Data Plugin is the work of Haagel.
 

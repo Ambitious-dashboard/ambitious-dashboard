@@ -6,6 +6,18 @@ Ce fichier liste les changements qui comptent pour un pilote. Les versions publi
 
 ### Versions publiées <a id="publiees"></a>
 
+#### 0.5.0 (bêta) <a id="v050"></a>
+
+- **Assistant de configuration** en quatre étapes, à la place de l'Accueil ; plusieurs volants possibles.
+- **Un dashboard par résolution** : 800×480, 854×480 (l'ancien 850×480 est corrigé), 1024×600, 1280×400, 480×480, 800×800.
+- **Nouveau Studio** : widget au choix par zone, barre du haut composable, apparence des zones, propriétés au clic, aperçu à la résolution du volant, Défaire et Refaire.
+- **Alertes** : un seul écran au lieu de 16, six emplacements, activation et couleur par alerte, taille des textes, alerte de test ; le bilan de tour est une alerte.
+- **Profils par volant**, avec « Copier vers », export et import du dashboard complet ; profils livrés Défaut, Hypercar, LMP2, LMP3, LMGT3, Nascar.
+- L'onglet Véhicule devient **Voitures** ; l'option « écran dans la rotation » est retirée.
+- Après une mise à jour depuis la 0.4.2, réinstalle le dashboard à ta résolution et réaffecte-le à l'écran.
+
+Seul le 854×480 a été essayé sur un volant (voir les notes de la version).
+
 #### 0.4.2 <a id="v042"></a>
 
 - **Réglages** regroupe Installation, Mises à jour, Langues et Développeur. La langue suit SimHub.
@@ -63,6 +75,18 @@ Ces limites sont celles de la série 0.3, qui n'a pas été publiée comme versi
 This file lists the changes that matter to a driver. Published versions come first, newest to oldest; the earlier 0.3 series is kept below. The full notes of each version are on the [releases page](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
 
 ### Published versions <a id="publiees-en"></a>
+
+#### 0.5.0 <a id="v050-en"></a>
+
+- **Setup assistant** in four steps, replacing Home; several wheels allowed.
+- **One dashboard per resolution**: 800×480, 854×480 (the former 850×480 is corrected), 1024×600, 1280×400, 480×480, 800×800.
+- **New Studio**: a widget of your choice per zone, composable top bar, zone looks, properties on click, preview in the wheel's resolution, Undo and Redo.
+- **Alerts**: one screen instead of 16, six places, switch and colour per alert, text sizes, test alert; the lap review is an alert.
+- **Profiles per wheel**, with “Copy to”, export and import of the whole dashboard; delivered profiles Default, Hypercar, LMP2, LMP3, LMGT3, Nascar.
+- The Vehicle tab becomes **Car**; the “screen in rotation” setting is removed.
+- After updating from 0.4.2, reinstall the dashboard in your resolution and assign it to the screen again.
+
+Only 854×480 has been tried on a wheel (see the release notes).
 
 #### 0.4.2 <a id="v042-en"></a>
 

@@ -4,33 +4,32 @@ Ce glossaire explique les mots du produit et du sim racing, avec leur équivalen
 
 ## Termes du produit <a id="glossaire-produit"></a>
 
-- **Accent** (*Accent*) : l'un des sept rôles de couleur du Studio ; il colore le contour des tuiles et des panneaux.
+- **Accent** (*Accent*) : la couleur de la palette qui sert aux contours et aux mises en avant.
 - **Affectation à l'appareil** (*assignment to the device*) : le choix, dans SimHub, du dashboard à afficher sur ton écran ou ton volant. Elle est à refaire après une mise à jour du dashboard, car le nom du dossier porte le numéro de version.
 - **Aperçu dessiné** (*drawn preview*) : l'image d'un écran du dashboard que le Studio dessine avec des valeurs d'exemple. Ce n'est pas une capture du volant.
 - **Assistant de mise à jour** (*update assistant*) : le petit programme fourni avec le plugin qui remplace les fichiers du plugin pendant une mise à jour, garde une copie de secours et remet l'ancienne version si la nouvelle ne démarre pas.
-- **Banc d'essai** (*test bench*) : le programme qui affiche l'interface du plugin hors de SimHub, avec des données d'exemple. Les captures de ce manuel en viennent.
+- **Banc d'essai** (*test bench*) : le programme qui affiche l'interface du plugin hors de SimHub, avec des données d'exemple. La capture de l'assistant en vient.
 - **Brouillon** (*draft*) : la copie de sécurité de tes modifications du Studio non enregistrées, proposée à la réouverture.
 - **Canal** (*channel*) : Stable ou Bêta. Les préversions bêta se téléchargent à la main sur la page des versions.
 - **Catalogue embarqué** (*embedded catalogue*) : la liste des voitures connues du plugin, fournie avec lui. Elle ne contient qu'une voiture mesurée à ce jour.
-- **Dashboard** (*dashboard*) : l'affichage de 850 × 480 pixels destiné à ton écran ou à ton volant, installé dans SimHub.
+- **Dashboard** (*dashboard*) : l'affichage destiné à ton écran ou à ton volant, installé dans SimHub à la résolution de cet écran.
 - **DashTemplates** : le dossier de SimHub où sont rangés les dashboards installés.
 - **Dash Studio** : l'éditeur de dashboards intégré à SimHub. À ne pas confondre avec le Studio du plugin.
 - **Dépendance** (*dependency*) : un autre plugin dont Ambitious Dashboard a besoin ; ici, NeoRed.
 - **Écran maître** (*master screen*) : l'écran principal auquel un appui long peut ramener (Course par défaut).
-- **Élément fixe** (*fixed element*) : un élément du dashboard sans réglage dans le Studio (« Non réglable »).
-- **Encadré** (*frame*) : un cadre du dashboard dont on peut régler la couleur et parfois la visibilité.
 - **NeoRed** : le plugin de SimHub, œuvre de Haagel, qui fournit au dashboard les données de Le Mans Ultimate.
-- **Profil global / profil de voiture** (*global profile / car profile*) : le profil global s'applique à toutes les voitures ; un profil de voiture ne garde que les réglages propres à sa voiture, le reste suit le global.
-- **Règle d'association** (*matching rule*) : une règle de la page Véhicule qui relie une voiture (par son nom ou sa classe) à un profil. La première règle qui correspond gagne.
-- **Rôle** (*role*) : une famille d'éléments qui partagent une couleur dans le Studio (couleur principale, secondaire, accent, fond des tuiles, texte, texte secondaire).
+- **Profil de classe** (*class profile*) : un jeu de réglages du dashboard pour une famille de voitures (Hypercar, LMP2…). « Par défaut » sert quand aucune règle ne reconnaît la voiture.
+- **Règle d'association** (*matching rule*) : une règle de la page Voitures qui relie une voiture (par son nom, sa classe ou son identifiant) à un profil. La première règle qui correspond gagne.
+- **Palette** (*palette*) : les couleurs communes du dashboard (principale, secondaire, accent, fond des tuiles, texte, texte secondaire).
 - **Rotation** (*rotation*) : l'ensemble des écrans principaux que les boutons font défiler (Course et Relatif).
 - **Somme de contrôle** (*checksum*, SHA-256) : une empreinte calculée sur un fichier. Elle sert à vérifier qu'un téléchargement est intact. Elle ne prouve pas qui l'a publié.
 - **Source de la valeur** (*value source*) : la donnée qu'une tuile ou une valeur affiche, choisie dans une liste compatible.
 - **Source locale de test** (*local test source*) : un mode réservé aux essais, où les mises à jour viennent d'un dossier du PC et non de GitHub. Un bandeau le signale.
 - **Studio** : l'onglet du plugin où l'on règle l'apparence du dashboard.
-- **Thème** (*theme*) : un ensemble de couleurs appliqué d'un coup : Origine A5, Endurance nuit, Contraste élevé, Graphite.
+- **Thème** (*theme*) : un ensemble de couleurs appliqué d'un coup : Ambitious original, Endurance nuit, Contraste élevé, Graphite.
 - **Tuile** (*tile*) : un bloc du dashboard qui affiche une valeur avec un titre (par exemple l'antipatinage).
-- **Voile** (*veil*) : la couche sombre semi-transparente posée sous certains éléments ; elle se règle sous « Avancé ».
+- **Volant** (*wheel*) : dans le plugin, un écran de volant déclaré avec sa résolution ; chaque volant a ses profils.
+- **Zone** (*zone*) : une partie du dashboard (colonne, bloc central, ligne du bas, barre du haut) où l'on choisit un widget.
 
 ## Termes du sim racing <a id="glossaire-sim"></a>
 

@@ -1,6 +1,6 @@
 # Troubleshooting <a id="depannage"></a>
 
-This chapter lists the messages the plugin shows when something goes wrong, and what you can try. Every tip is a lead, not a guarantee: the plugin has not yet been tried in SimHub by the final acceptance testing, so the behaviour described is **to be proven in acceptance testing** (see [Functions and status](91-fonctions-statuts.md#fonctions-statuts)). Technical words are in the [glossary](90-glossaire.md#glossaire).
+This chapter lists the messages the plugin shows when something is wrong, and what you can try. Each tip is a lead, not a guarantee: several cases have not been reproduced in SimHub (see [Functions and status](91-fonctions-statuts.md#fonctions-statuts)). Technical words are in the [glossary](90-glossaire.md#glossaire).
 
 ## First of all <a id="depannage-avant"></a>
 
@@ -37,7 +37,7 @@ The **Settings** page groups Installation, Updates and Languages (see [Settings]
 
 ### The dashboard does not appear in the SimHub list <a id="depannage-dashboard-absent"></a>
 
-1. Open the **Installation** tab: the state should be "Up to date" (see [Installation](04-pages.md#page-install)).
+1. Open Settings, **Installation** section: the state should be "Up to date" (see [Installation](04-pages.md#page-install)).
 2. If the dashboard is installed but missing from the SimHub list, **restart SimHub yourself**: the plugin never closes or restarts it when installing the dashboard.
 3. The dashboard must then be **assigned to your device** (screen or wheel) in SimHub, under "Devices". The Installation section of Settings gives these steps, flagged as indicative: SimHub's screen may vary with your device.
 4. After a dashboard update, redo this assignment: the folder name carries the version number.
@@ -76,17 +76,17 @@ The dashboard is designed never to show "0" in place of a missing value; this is
 
 ### My Studio settings do not show in game <a id="depannage-reglages"></a>
 
-- Check that the Studio page says "Everything is saved.": a change only applies after **Save**.
-- Check that the Ambitious dashboard is the one shown on your device (see above).
-- The Studio preview is drawn: it may differ from the real rendering. How the dashboard reads the settings in game is to be proven in acceptance testing.
+- Check that the Studio page says everything is saved: a change is applied only after **Save**.
+- Check that the Ambitious dashboard shown on your device is the one of the installed version and resolution.
+- Check the **class profile** you set and the one that applies to your car ([Car](04-pages.md#page-vehicle) page).
+- A setting greyed out as "NOT AVAILABLE ON THE WHEEL" does not act on the wheel.
+- The preview is drawn: it can differ from the real rendering.
 
 ## Car and class <a id="depannage-voiture"></a>
 
-- **"No car detected" / "Waiting for the game" / "No game running"**: normal as long as Le Mans Ultimate is not running and a car is not on track.
-- **"Unknown class: neutral profile"**: the car is in no rule and its class is not recognised; the default profile is used. On the Vehicle page, the rule tester lets you type a car name to see which rule wins, and "Create a rule" adds one (see [Vehicle](04-pages.md#page-vehicle)).
-- **LMP2 and Hypercar classes**: the embedded catalogue only holds **one measured car**. Another car may therefore show as "Unknown class" until a rule recognises it. Class recognition is to be proven in acceptance testing.
-- **After a car change**, Home and the Vehicle page must update within a few seconds, without restarting SimHub (to be proven in acceptance testing).
-- **Rules import refused**: "This file is not a valid list of rules", "holds too many rules", "comes from a newer version" (update the plugin), "cannot be read". In all these cases nothing is imported; a safety copy of your rules is made before any accepted import.
+- **My car keeps the "Default" profile**: no rule recognises it. On the Car page, the rule tester lets you type a car name to see which rule wins, and "Add a rule" adds one (see [Car](04-pages.md#page-vehicle)).
+- **LMP2, LMP3, LMGT3 and Nascar classes**: the exact names sent by the game are still to be confirmed. The built-in catalogue holds only one measured car.
+- **Rule import refused**: the message says the file is not a valid list of rules, holds too many rules, comes from a newer version (update the plugin) or cannot be read. In all these cases nothing is imported; a safety copy of your rules is made before any accepted import.
 
 ## The buttons <a id="depannage-boutons"></a>
 
@@ -97,10 +97,7 @@ The dashboard is designed never to show "0" in place of a missing value; this is
 | "Turn the long press on" | With the single-button option, the long press returns to the master screen. | Turn the long press on in the settings of the page. |
 | "Long press unavailable" | "The long press is unavailable with this version of SimHub: the short press acts at the press", or SimHub did not accept the press and release inputs. | The short press keeps working; check the SimHub version and report it. |
 | "SimHub did not accept everything" | For example: "SimHub refused to register the actions: the buttons cannot be mapped. The details are in the log." | Restart SimHub; if it continues, attach the log to your report. |
-| "The master screen is switched off" | The first active screen is shown instead. | Switch the master screen back on in the Studio if you want it. |
 | "Settings not saved" | The page settings could not be written. | Free some space or check the rights of the data folder, then try again. |
-| "No rotation screen is switched on" | With no active screen, no button can change the screen. | **Open the Studio** and switch on at least one screen. |
-| "This screen is switched off: the button has no effect" | The targeted screen is removed from the rotation. | Switch the screen back on in the Studio. |
 
 The wheel buttons, the long press and the display of the requested screen on the wheel are **to be proven in acceptance testing**. SimHub's keys and buttons depend on your set-up: if a button does not appear in SimHub's list, note the SimHub version and report it.
 
@@ -120,10 +117,22 @@ Click **Try again** once the cause is fixed.
 
 ### Import or picture refused <a id="depannage-studio-import"></a>
 
-- **Profile**: "This file is not a valid Ambitious Dashboard profile", "cannot be read", "is too old", "comes from a newer version" (update the plugin). Nothing is changed. The import replaces the global profile: first choose "All vehicles".
-- **Picture**: only PNG or JPEG files of at most 10 MB and at most 4096 pixels on each side are accepted. A file that is not found, unreadable, damaged or impossible to display is refused and nothing is added.
-- **Missing picture**: "This picture is no longer in the pictures folder: the original setting is shown meanwhile." Choose another one or remove it.
-- **"At least one main screen must stay on"**: you cannot disable the last main screen; switch another one on first.
+- **Profile file**: "This file is not an Ambitious profile file", "This file is damaged", cannot be read, or comes from a newer version (update the plugin). In these cases nothing is imported.
+- **Import stopped**: the message gives the backup file to import to go back.
+- **Picture**: only PNG or JPEG files of 10 MB at most and 4096 pixels at most on each side are accepted. A missing, unreadable or damaged file is refused and nothing is added.
+
+### An alert does not show, or is cut <a id="depannage-alertes"></a>
+
+- Check its switch in Studio, **Alerts** tab.
+- One alert shows at a time, flags before settings; nothing shows on the Idle and ignition off screens, or without the game.
+- A line wider than its frame is cut: reduce the text size.
+- A lasting alert (low fuel, low battery) hides the lap review.
+
+### My wheel is "Not connected" or "Screen not linked" <a id="depannage-volant"></a>
+
+- Check in SimHub's "Devices" that SimHub sees the wheel's screen.
+- Do the link again when the plugin offers it ("Link").
+- The live connection state has not been proven with several wheels: report it if it is wrong.
 
 ## Updates <a id="depannage-maj"></a>
 

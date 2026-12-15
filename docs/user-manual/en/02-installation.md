@@ -72,7 +72,7 @@ A checksum proves that a file is not damaged or truncated. It does not prove who
 2. Enable the entry "Ambitious Dashboard".
 3. Restart SimHub if SimHub asks you to.
 4. In SimHub's left menu, open the entry "Ambitious Dashboard".
-5. You should see the plugin header and its 5 tabs: Home, Studio, Buttons, Vehicle, Settings. Installation, Updates and Languages are sections of Settings.
+5. You should see the plugin header and its tabs: Studio, Buttons, Car, Settings, plus "Assistant" while a first-start step is missing. Installation, Updates and Languages are sections of Settings.
 6. The version number is shown at the top right, in the form "v…".
 
 If the interface does not appear, open [Troubleshooting](07-depannage.md#depannage).
@@ -107,7 +107,7 @@ When the card offers the supplied version:
 
 1. Open Settings, Installation section. Find the "NEORED LMU DATA PLUGIN" card.
 2. Click "Install the supplied version", or "Update with the supplied version" when an older one is there.
-3. Read the question: SimHub is going to be closed, save your work first. Click "Confirm" (on the Home page a 10-second countdown confirms for you; "Cancel", or leaving the Home page before the countdown ends, writes nothing).
+3. Read the question: SimHub is going to be closed, save your work first. Click "Confirm".
 4. A small Ambitious Dashboard window closes SimHub, copies the file, then starts SimHub again by itself; it reminds you to check that NeoRed is enabled and stays open until you click "Close". Your old file, if there was one, is kept in `%LocalAppData%\AmbitiousDashboard\updates\replaced\`.
 5. When SimHub is back, check that the plugin is enabled in "Add/remove features" and enable it if it is not.
 6. Go back to the Installation section: the card should say "Present" with version 1.6.1.3.
@@ -130,8 +130,9 @@ It is always the plugin that installs it, never the installer or a manual copy.
 Two clicks are enough: "Install", then "Confirm".
 The plugin copies the dashboard into SimHub's `DashTemplates` folder.
 It deletes and overwrites nothing.
+It installs the dashboard in the resolution of the screen declared in the assistant; for another size, the closest shape. The folder carries the version and the resolution, for example "Ambitious Dashboard 0.5.0 854x480".
 
-1. Open the [Installation](04-pages.md#page-install) page, or the Home page.
+1. Open Settings, [Installation](04-pages.md#page-install) section, or the [assistant](04-pages.md#page-assistant).
 2. Click "Install".
 3. Read the confirmation message, then click "Confirm".
 4. Wait until the copy ends. Do not close SimHub.

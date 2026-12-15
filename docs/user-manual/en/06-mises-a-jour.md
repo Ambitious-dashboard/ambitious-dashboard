@@ -2,7 +2,7 @@
 
 This chapter explains how the plugin looks for a new version of Ambitious Dashboard, how you can install it, and how to go back.
 
-Updates are in Settings, **Updates** section. Since 0.4.2, the plugin accepts only the **signed** update manifest published with the version, and the **AmbitiousUpdater** helper shows the progress and replaces the files. Detection, AmbitiousUpdater, dashboard replacement and the return to the previous version were tried by the maintainer in SimHub; the check on a really published stable version takes place after 0.4.2 is published. Some passages of this chapter date from 0.3 and still carry the "to be proven in acceptance testing" mention (see [Functions and status](91-fonctions-statuts.md#fonctions-statuts)).
+Updates are in Settings, **Updates** section. The plugin accepts only the **signed** update manifest published with the version, and the **AmbitiousUpdater** helper shows the progress and replaces the files. This mechanism was tried by the maintainer in SimHub for 0.4.2. Updating from an installed 0.4.2 to 0.5.0 has not been tried yet (see [Functions and status](91-fonctions-statuts.md#fonctions-statuts)).
 
 ## In short <a id="mises-a-jour-bref"></a>
 
@@ -22,9 +22,9 @@ Open Settings, **Updates** section. It shows:
 - on the left: the **installed version**, the time of the last check, the **Check now** button and the **update settings** ("Check when the plugin opens" and the channel);
 - on the right: the state of the search, and the **dependencies** (see [Dependencies: NeoRed](#mises-a-jour-dependances)).
 
-![Screenshot of the Updates page: installed version, manual check and settings](../img/updates-up-to-date-en.png)
+![Screenshot of the Updates page in Settings: installed version and settings](../img/updates-ok-en.png)
 
-*Screenshot of the Updates page, taken on a test bench outside SimHub: the check time is an example and no network call was made.*
+*Updates: screenshot taken in SimHub (0.5.0) before publication, so the page says the installed version is newer than the latest public one.*
 
 A badge sums up the state: "Not checked yet", "Checking", "Up to date", "Update available", "Downloading", "File checked", "Ready to install", "Waiting for SimHub", "Done", "Offline", "Error", "Failed", "SimHub too old", "Recovery needed".
 
@@ -49,10 +49,6 @@ A badge sums up the state: "Not checked yet", "Checking", "Up to date", "Update 
 
 Before the very first update, copy the `%LocalAppData%\AmbitiousDashboard\` folder (profile, settings, draft, backups) somewhere of your choice, with SimHub closed: this is a precaution.
 
-![Screenshot of the Updates page: a simulated update is offered, nothing installs without consent](../img/updates-available-en.png)
-
-*Screenshot of the Updates page, taken on a test bench outside SimHub. The update shown is a SIMULATION (invented version number and notes): it is not a real publication.*
-
 1. When a version is offered, read its notes.
 2. Click **Download the update**. A progress bar is shown; **Cancel the download** stops it. At the end, the plugin checks the file (checksum and size). The badge goes to "File checked": **nothing is replaced yet**.
 3. Save what you are doing in SimHub, then click **Close SimHub and install**.
@@ -74,6 +70,16 @@ When a version contains a new dashboard, the page shows a "dashboard ready" card
 4. The update archives the verified older official dashboards. Then check the dashboard assigned to your device in SimHub: you may need to select it again. The Installation section gives the steps.
 
 The plugin keeps at most 10 backup sets. This function is to be proven in acceptance testing.
+
+## Moving from 0.4.2 to 0.5.0 <a id="mises-a-jour-depuis-042"></a>
+
+> While 0.5.0 is a beta, the plugin does not offer it: install it with the installer of the [pre-release](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0-beta).
+
+1. The update installs "Ambitious Dashboard 0.5.0". The plugin reports it as an old version.
+2. In **Settings**, **Installation** section, install the dashboard in your screen's resolution, then archive the old versions.
+3. In SimHub, **assign the dashboard to your screen again**.
+
+Your settings are kept; alerts you had switched off stay off. This path has not been tried from an installed 0.4.2 yet.
 
 ## Go back to the previous version <a id="mises-a-jour-retour"></a>
 
@@ -132,7 +138,7 @@ The only connection planned is the update one, towards GitHub: the check sends o
 
 ## What is not proven <a id="mises-a-jour-statut"></a>
 
-- The check and download from GitHub on a really published stable version take place after 0.4.2 is published.
-- The screenshots in this chapter come from a test bench and show an earlier version of the interface.
+- The check and download of 0.5.0 from a really published version take place after it is published.
+- Updating from an installed 0.4.2.
 
 The detail of the acceptance lines is in [Functions and status](91-fonctions-statuts.md#fonctions-statuts).

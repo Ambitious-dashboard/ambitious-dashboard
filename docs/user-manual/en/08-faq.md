@@ -12,9 +12,9 @@ The plugin is tested with **SimHub 9.13.5** (survey of 2026-11-23). It targets L
 
 Yes: the dashboard reads Le Mans Ultimate data through the **NeoRed** plugin ("required", according to the Installation section of Settings). It is the work of Haagel. The Ambitious Dashboard plugin detects it, never downloads it, and guides you ("Official page", "How to install it", "Open the SimHub folder"); trial versions also offer to copy the supplied version, after your agreement. See [Dependencies](02-installation.md#installation-dependances) and [Dependencies: NeoRed](06-mises-a-jour.md#mises-a-jour-dependances).
 
-### On which screen does the dashboard appear? <a id="faq-ecran"></a>
+### Which screen does the dashboard show on? <a id="faq-ecran"></a>
 
-The dashboard has a fixed size of 850 × 480 pixels. It must be assigned to your device (screen or wheel) in SimHub: the Installation section of Settings gives the steps, flagged as indicative. The real rendering on the wheel is to be proven in acceptance testing; the images in this manual are previews drawn in the Studio, not captures from the wheel.
+On your wheel's screen or a dedicated screen, in the 800×480, 854×480, 1024×600, 1280×400, 480×480 and 800×800 resolutions; for another size, the closest shape. It has to be assigned to your device in SimHub: the Installation section of Settings gives the steps, which are indicative. On a wheel, only 854×480 has been tried.
 
 ## My data <a id="faq-donnees"></a>
 
@@ -40,6 +40,14 @@ The plugin exists in **French** and **English**. It follows the language set in 
 
 ## Use <a id="faq-usage"></a>
 
+### Can I have several wheels? <a id="faq-volants"></a>
+
+Yes: declare them in the assistant or in the Studio's "Wheel" menu. Each wheel has its profiles, and "Copy to" copies them to a wheel of the same resolution. Two wheels of different resolutions have not been tried yet.
+
+### How do I keep my settings if I reinstall my PC? <a id="faq-sauvegarde"></a>
+
+In Studio, "Profiles" tab, tick the profiles then "Export the selection". After reinstalling, "Import a file". The file carries the settings, car rules, wheel, buttons, language and images. This full path has not been tried after an uninstall yet.
+
 ### Does the plugin close SimHub? <a id="faq-fermeture"></a>
 
 Not to install or repair the dashboard: the plugin neither closes nor restarts SimHub then. For a **plugin update**, SimHub must close and then restarts by itself, but only after your confirmation (see [Install a plugin update](06-mises-a-jour.md#mises-a-jour-installer)). This closing and restarting is to be proven in acceptance testing.
@@ -50,7 +58,7 @@ The Updates page says your profiles and plugin settings are not touched. For the
 
 ### What does "Uninstall" do on the Installation section of Settings? <a id="faq-desinstaller"></a>
 
-It copies every "Ambitious Dashboard" folder to the backups (verified copy), then removes it from DashTemplates. Your profile and your log are not touched. It does not uninstall the plugin itself: to remove it, delete the three files from the SimHub folder by hand (see [Uninstalling](02-installation.md#installation-desinstaller)); uninstalling with the installer has only been tried on a test folder. To be proven in acceptance testing.
+It copies every "Ambitious Dashboard" folder to the backups (verified copy), then removes it from DashTemplates. Your profile and your log are not touched. It does not uninstall the plugin itself: to remove it, delete the three files from the SimHub folder by hand (see [Uninstalling](02-installation.md#installation-desinstaller)); uninstalling with the installer was tried by the maintainer for 0.4.2. To be proven in acceptance testing.
 
 ### Can I use the keyboard instead of the wheel buttons? <a id="faq-clavier"></a>
 
@@ -60,9 +68,9 @@ In principle yes, but in SimHub keyboard controls are turned off by default: tur
 
 The dash means "value unavailable", not zero: no game running, a car without that data, or a source that is not provided. See [Some values show "—"](07-depannage.md#depannage-valeurs).
 
-### Why do the screenshots in this manual show sample values? <a id="faq-captures"></a>
+### Where do the captures of this manual come from? <a id="faq-captures"></a>
 
-Because they come from a test bench that shows the interface outside SimHub, with sample data (invented cars and dates). They show the layout, not real results. The version numbers visible on the screenshots vary from one to the other: do not rely on them. For the dashboard, a real capture from the wheel is awaited.
+From SimHub with version 0.5.0, with no game running, except the assistant one, taken outside SimHub with example data. The dashboard pictures are previews drawn by the Studio: none shows a real wheel.
 
 ## Updates and publication <a id="faq-publication"></a>
 

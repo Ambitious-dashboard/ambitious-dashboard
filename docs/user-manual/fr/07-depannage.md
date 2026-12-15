@@ -1,6 +1,6 @@
 # Dépannage <a id="depannage"></a>
 
-Ce chapitre reprend les messages que le plugin affiche quand quelque chose ne va pas, et ce que tu peux essayer. Chaque conseil est une piste, pas une garantie : le plugin n'a pas encore été essayé dans SimHub par la recette finale, donc le comportement décrit est **à prouver en recette** (voir [Fonctions et statuts](91-fonctions-statuts.md#fonctions-statuts)). Les mots techniques sont dans le [glossaire](90-glossaire.md#glossaire).
+Ce chapitre reprend les messages que le plugin affiche quand quelque chose ne va pas, et ce que tu peux essayer. Chaque conseil est une piste, pas une garantie : plusieurs cas n'ont pas été reproduits dans SimHub (voir [Fonctions et statuts](91-fonctions-statuts.md#fonctions-statuts)). Les mots techniques sont dans le [glossaire](90-glossaire.md#glossaire).
 
 ## Avant tout <a id="depannage-avant"></a>
 
@@ -37,7 +37,7 @@ La page **Réglages** regroupe l'Installation, les Mises à jour et les Langues 
 
 ### Le dashboard n'apparaît pas dans la liste de SimHub <a id="depannage-dashboard-absent"></a>
 
-1. Ouvre l'onglet **Installation** : l'état doit être « Conforme » (voir [Installation](04-pages.md#page-install)).
+1. Ouvre Réglages, section **Installation** : l'état doit être « Conforme » (voir [Installation](04-pages.md#page-install)).
 2. Si le dashboard est bien installé mais absent de la liste de SimHub, **redémarre SimHub toi-même** : le plugin ne le ferme ni ne le relance jamais lors d'une installation du dashboard.
 3. Le dashboard doit ensuite être **affecté à ton appareil** (écran ou volant) dans SimHub, dans « Devices ». La section Installation de Réglages donne ces étapes, indiquées comme indicatives : l'écran de SimHub peut varier selon l'appareil.
 4. Après une mise à jour du dashboard, refais cette affectation : le nom du dossier porte le numéro de version.
@@ -76,16 +76,16 @@ Le dashboard est conçu pour ne jamais afficher « 0 » à la place d'une valeur
 
 ### Mes réglages du Studio ne se voient pas en jeu <a id="depannage-reglages"></a>
 
-- Vérifie que la page Studio dit « Tout est enregistré. » : un changement n'est appliqué qu'après **Enregistrer**.
-- Vérifie que le dashboard Ambitious est bien celui qui est affiché sur ton appareil (voir plus haut).
-- L'aperçu du Studio est dessiné : il peut différer du rendu réel. La lecture des réglages par le dashboard en jeu est à prouver en recette.
+- Vérifie que la page Studio dit « Tout est enregistré » : un changement n'est appliqué qu'après **Enregistrer**.
+- Vérifie que le dashboard Ambitious affiché sur ton appareil est bien celui de la version et de la résolution installées.
+- Vérifie le **profil de classe** que tu as réglé et celui qui s'applique à ta voiture (page [Voitures](04-pages.md#page-vehicle)).
+- Un réglage grisé « NON DISPONIBLE SUR LE VOLANT » n'agit pas sur le volant.
+- L'aperçu est dessiné : il peut différer du rendu réel.
 
 ## Voiture et classe <a id="depannage-voiture"></a>
 
-- **« Aucune voiture détectée » / « En attente du jeu » / « Aucun jeu lancé »** : normal tant que Le Mans Ultimate n'est pas lancé et qu'une voiture n'est pas en piste.
-- **« Classe inconnue : profil neutre »** : la voiture n'est dans aucune règle et sa classe n'est pas reconnue ; le profil par défaut est utilisé. Dans la page Véhicule, le testeur de règles permet de taper un nom de voiture pour voir quelle règle gagne, et « Créer une règle » en ajoute une (voir [Véhicule](04-pages.md#page-vehicle)).
-- **Classes LMP2 et Hypercar** : le catalogue embarqué ne contient qu'**une voiture mesurée**. Une autre voiture peut donc apparaître en « Classe inconnue » tant qu'aucune règle ne la reconnaît. La reconnaissance des classes est à prouver en recette.
-- **Après un changement de voiture**, l'Accueil et la page Véhicule doivent se mettre à jour en quelques secondes, sans redémarrer SimHub (à prouver en recette).
+- **Ma voiture garde le profil « Par défaut »** : aucune règle ne la reconnaît. Dans la page Voitures, le testeur de règle permet de taper un nom de voiture pour voir quelle règle gagne, et « Ajouter une règle » en ajoute une (voir [Voitures](04-pages.md#page-vehicle)).
+- **Classes LMP2, LMP3, LMGT3 et Nascar** : les noms exacts envoyés par le jeu restent à confirmer. Le catalogue embarqué ne contient qu'une voiture mesurée.
 - **Import de règles refusé** : « Ce fichier n'est pas une liste de règles valide », « contient trop de règles », « vient d'une version plus récente » (mets le plugin à jour), « ne peut pas être lu ». Dans tous ces cas rien n'est importé ; une copie de sécurité de tes règles est faite avant tout import accepté.
 
 ## Les boutons <a id="depannage-boutons"></a>
@@ -97,10 +97,7 @@ Le dashboard est conçu pour ne jamais afficher « 0 » à la place d'une valeur
 | « Active l'appui long » | Avec l'option « un seul bouton », l'appui long ramène à l'écran maître. | Active l'appui long dans les réglages de la page. |
 | « Appui long indisponible » | « L'appui long est indisponible avec cette version de SimHub : l'appui court agit à l'appui », ou SimHub n'a pas accepté les entrées appui et relâchement. | L'appui court continue d'agir ; vérifie la version de SimHub et signale-le. |
 | « SimHub n'a pas tout accepté » | Par exemple : « SimHub a refusé d'enregistrer les actions : les boutons ne peuvent pas être associés. Le détail est dans le journal. » | Relance SimHub ; si ça continue, joins le journal à ton signalement. |
-| « L'écran maître est désactivé » | Le premier écran actif est affiché à la place. | Réactive l'écran maître dans le Studio si tu le veux. |
 | « Réglages non enregistrés » | Les réglages de la page n'ont pas pu être écrits. | Libère de la place ou vérifie les droits du dossier de données, puis réessaie. |
-| « Aucun écran de la rotation n'est activé » | Sans écran actif, aucun bouton ne peut changer d'écran. | **Ouvrir le Studio** et activer au moins un écran. |
-| « Cet écran est désactivé : le bouton n'a pas d'effet » | L'écran visé est retiré de la rotation. | Réactive l'écran dans le Studio. |
 
 Les boutons du volant, l'appui long et l'affichage de l'écran demandé sur le volant sont **à prouver en recette**. Les touches et boutons de SimHub dépendent de ta configuration : si un bouton n'apparaît pas dans la liste de SimHub, note la version de SimHub et signale-le.
 
@@ -120,10 +117,22 @@ Clique sur **Réessayer** après avoir corrigé la cause.
 
 ### Import ou image refusés <a id="depannage-studio-import"></a>
 
-- **Profil** : « Ce fichier n'est pas un profil Ambitious Dashboard valide », « ne peut pas être lu », « est trop ancien », « vient d'une version plus récente » (mets le plugin à jour). Rien n'est modifié. L'import remplace le profil global : choisis d'abord « Tous les véhicules ».
-- **Image** : seuls les fichiers PNG ou JPEG de 10 Mo au maximum et de 4096 pixels au maximum de chaque côté sont acceptés. Un fichier introuvable, illisible, abîmé ou impossible à afficher est refusé et rien n'est ajouté.
-- **Image disparue** : « Cette image n'est plus dans le dossier d'images : le réglage d'origine est affiché en attendant. » Choisis-en une autre ou retire-la.
-- **« Il faut garder au moins un écran principal actif »** : tu ne peux pas désactiver le dernier écran principal ; active-en un autre d'abord.
+- **Fichier de profils** : « Ce fichier n'est pas un fichier de profils Ambitious », « Ce fichier est endommagé », « ne peut pas être lu », « vient d'une version plus récente » (mets le plugin à jour). Dans ces cas rien n'est importé.
+- **Import interrompu** : le message donne le fichier de sauvegarde à importer pour revenir en arrière.
+- **Image** : seuls les fichiers PNG ou JPEG de 10 Mo au maximum et de 4096 pixels au maximum de chaque côté sont acceptés. Un fichier introuvable, illisible ou abîmé est refusé et rien n'est ajouté.
+
+### Une alerte ne s'affiche pas, ou est coupée <a id="depannage-alertes"></a>
+
+- Vérifie son interrupteur dans Studio, onglet **Alertes**.
+- Une seule alerte s'affiche à la fois, les drapeaux avant les réglages ; rien ne s'affiche sur les écrans de veille et contact coupé, ni sans jeu.
+- Une ligne plus large que son cadre est coupée : réduis la taille du texte.
+- Une alerte qui dure (carburant bas, batterie faible) masque le bilan du tour.
+
+### Mon volant est « Non connecté » ou « Écran non associé » <a id="depannage-volant"></a>
+
+- Vérifie dans « Devices » de SimHub que SimHub voit l'écran du volant.
+- Refais l'association quand le plugin la propose (« Associer »).
+- L'état de connexion en direct n'a pas été prouvé sur plusieurs volants : signale-le s'il est faux.
 
 ## Les mises à jour <a id="depannage-maj"></a>
 
@@ -141,7 +150,7 @@ Clique sur **Réessayer** après avoir corrigé la cause.
 | « Le dossier des mises à jour n'est pas accessible en écriture… » | Libère de l'espace ou vérifie les droits de ton dossier. |
 | « SimHub trop ancien » | « Mets SimHub à jour, puis vérifie à nouveau. » |
 | « Ce dossier demande les droits d'administrateur. » | Voir [Droits d'administrateur](06-mises-a-jour.md#mises-a-jour-admin). |
-| « L'assistant de mise à jour est introuvable dans le dossier du plugin » | Rien n'est modifié. Les fichiers du plugin sont incomplets : réinstalle le plugin avec l'installeur publié, ou en recopiant les trois fichiers de la version (voir [Installation](02-installation.md#installation-manuelle)). L'installeur n'est pas encore utilisable. |
+| « L'assistant de mise à jour est introuvable dans le dossier du plugin » | Rien n'est modifié. Les fichiers du plugin sont incomplets : réinstalle le plugin avec l'installeur publié, ou en recopiant les trois fichiers de la version (voir [Installation](02-installation.md#installation-manuelle)). |
 | « Un incident inattendu est survenu. Rien n'a été modifié. » | Joins le journal à ton signalement (voir [Journal](#depannage-journal)). |
 | Bandeau « Source locale de test » | Les mises à jour viennent d'un dossier de test de ce PC, pas de GitHub. Ce bandeau n'apparaît pas en usage normal. |
 

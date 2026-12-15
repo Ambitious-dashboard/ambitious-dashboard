@@ -1,6 +1,6 @@
 [English](README.en.md) · **Français**
 
-# Ambitious Dashboard
+# Ambitious Dashboard {#ambitious-dashboard}
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/user-manual/img/logo-horizontal-dark.png">
@@ -9,68 +9,105 @@
 
 *Your dashboard. Your identity. Your race.*
 
-Dashboard simracing gratuit pour SimHub : un plugin et un dashboard de 850×480 pixels pour les volants à écran, conçus pour Le Mans Ultimate. Tu choisis les informations affichées et tu les adaptes à tes couleurs.
+Dashboard simracing gratuit pour SimHub : un plugin et un dashboard pour les volants à écran, conçus pour Le Mans Ultimate. Tu choisis la disposition, les couleurs, les images et les alertes, avec un profil par type de voiture.
 
-## Télécharger
+## Télécharger {#telecharger}
 
-**[Installeur Windows 0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/AmbitiousDashboard-0.4.2-setup.exe)** · [Dashboard 0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/Ambitious.Dashboard.0.4.2.simhubdash) · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.4.2/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.2)
+> **La 0.5.0 est une bêta.** Elle n'est pas proposée par la mise à jour du plugin : installe-la à la main avec l'installeur ci-dessous. La dernière version stable reste la [0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.2).
+
+**[Installeur Windows 0.5.0 bêta](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0-beta/AmbitiousDashboard-0.5.0-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0-beta/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0-beta)
+
+Le dashboard est inclus dans le plugin : son assistant installe celui qui correspond à ton écran (854×480, 800×480, 1024×600, 1280×400, 480×480 ou 800×800).
 
 > Windows peut afficher un avertissement, car l’installeur n’est pas signé.
 
-## Ce qu'il faut
+## Ce qu'il faut {#prerequis}
 
 - SimHub (version visée : 9.13.5), Le Mans Ultimate et un volant à écran.
 - NeoRed LMU Data Plugin, œuvre de Haagel. L’installeur inclut la version 1.6.1.3. [Page officielle](https://community.lemansultimate.com/index.php?threads/simhub-plugin-dashboards-overlays-led-profiles-streamdeck-strategy-planner-and-more-last-update-26-06-2026-v1-6-1-3.7638/).
 
-## Installer
+## Installer {#installer}
 
 1. Lance l’installeur et indique le dossier de SimHub. Si SimHub est ouvert, l’installeur te demande l’autorisation de le fermer.
 2. Ouvre SimHub et active Ambitious Dashboard et NeoRed dans « Add/remove features ».
-3. Suis les étapes de l’Accueil d’Ambitious Dashboard, puis affecte le dashboard à ton appareil dans SimHub.
+3. Suis l'Assistant d'Ambitious Dashboard (dépendances, format d'écran, dashboard), puis affecte le dashboard à ton volant dans SimHub.
 
-## Aperçu
+## Nouveautés de la 0.5.0 {#nouveautes}
 
-Les images viennent d'un banc d'essai de l'interface, hors SimHub, avec des données d'exemple. Les numéros de version affichés sont fictifs. Depuis la 0.4.2, l'Installation, les Mises à jour et les Langues sont regroupées dans la page **Réglages** : l'image Installation date d'une version précédente.
+- **Assistant** au premier démarrage, avec le choix de la résolution de l'écran du volant.
+- **Studio** revu : disposition par zones, couleurs et thèmes, fond et logo, identité du pilote.
+- **Alertes** : emplacement, activation une par une, taille des textes.
+- **Profils par volant** : Défaut, Hypercar, LMP2, LMP3, LMGT3 et Nascar ; créer, renommer, dupliquer, supprimer, copier d'un volant à l'autre.
+- **Sauvegarde** : « Exporter la sélection » écrit un fichier qui permet de refaire le même dashboard ; « Importer un fichier » le relit.
+- **Voitures** : des règles associent une voiture ou une catégorie à un profil.
 
-![Page Accueil : jeu, voiture, classe et profil détectés](docs/user-manual/img/home-ok-fr.png)
+## Aperçu {#apercu}
 
-*Accueil*
+![Capture d’écran de l’assistant, étape 1 : vérification des dépendances](docs/user-manual/img/assistant-ok-fr.png)
 
-![Page Studio : aperçu du dashboard et réglage d'un élément](docs/user-manual/img/studio-selected-fr.png)
+*Assistant : la vérification des dépendances au premier démarrage*
 
-*Studio : réglage d'un élément*
+![Studio, onglet Dashboard : disposition et zone choisie](docs/user-manual/img/studio-dashboard-fr.png)
 
-![Page Boutons : un écran, un bouton](docs/user-manual/img/buttons-ok-fr.png)
+*Studio : la disposition, et les réglages de la zone cliquée dans l’aperçu*
 
-*Boutons*
+![Studio, onglet Thèmes : thème général et palette de l’écran](docs/user-manual/img/studio-themes-fr.png)
 
-![Page Installation : dashboard installé](docs/user-manual/img/install-current-fr.png)
+*Studio : thèmes et couleurs*
 
-*Installation*
+![Studio, onglet Alertes : emplacements et interrupteurs](docs/user-manual/img/studio-alerts-fr.png)
 
-![Aperçu dessiné de l'écran Course du dashboard](docs/user-manual/img/dashboard-course-all.png)
+*Studio : où s’affichent les alertes, et lesquelles*
 
-*Écran Course du dashboard : aperçu dessiné par le Studio, pas une photo du volant. Les libellés du dashboard sont en anglais.*
+![Studio, onglet Identité : nom, numéro, fond et logo](docs/user-manual/img/studio-identity-fr.png)
 
-## Mises à jour
+*Studio : identité du pilote (nom de démonstration)*
+
+![Studio, onglet Profils : mes volants et leurs profils](docs/user-manual/img/studio-profiles-fr.png)
+
+*Studio : mes volants et leurs profils, export et import*
+
+![Capture d’écran de la page Boutons : un bouton par écran et les actions globales](docs/user-manual/img/buttons-ok-fr.png)
+
+*Boutons : changer d’écran depuis le volant*
+
+![Onglet Voitures : les règles](docs/user-manual/img/vehicle-ok-fr.png)
+
+*Voitures : quelle voiture utilise quel profil*
+
+![Réglages, page Installation : dashboard conforme](docs/user-manual/img/settings-ok-fr.png)
+
+*Réglages : le dashboard installé et ses dépendances*
+
+![Aperçu dessiné de l’écran Course dans le Studio](docs/user-manual/img/dashboard-course-all.png)
+
+*Écran Course (aperçu dessiné par le Studio, valeurs d’exemple). Les libellés du dashboard sont en anglais.*
+
+![Aperçu dessiné de l’écran Relatif dans le Studio](docs/user-manual/img/dashboard-relative-all.png)
+
+*Écran Relatif (aperçu dessiné par le Studio)*
+
+## Mises à jour {#mises-a-jour}
 
 Le plugin cherche les nouvelles versions dans **Réglages → Mises à jour**. Rien ne se télécharge ni ne s'installe sans ta confirmation. L'assistant AmbitiousUpdater affiche la progression et remplace les fichiers. Le plugin n'accepte que le manifeste de mise à jour signé publié avec la version. Tu peux aussi télécharger l'installeur à la main depuis la [page des versions](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
 
-## Limites connues
+Après une mise à jour depuis la 0.4.2, repasse par **Réglages → Installation** : installe le dashboard à la résolution de ton écran, puis réaffecte-le à l'écran dans SimHub.
 
-- La reconnaissance des classes LMP2 et Hypercar et l'association des boutons du volant restent à vérifier.
-- Certains réglages du dashboard ne sont pas encore disponibles tant qu'ils ne sont pas essayés sur un volant : masquer un élément, régler la taille et la position des icônes, placer le fond de la veille.
-- Après une mise à jour, vérifie l'affectation du dashboard à ton volant dans SimHub.
+## Limites connues {#limites}
 
-## Manuels
+- Seul le format 854×480 a été essayé sur un volant ; les cinq autres ne le sont pas.
+- La reconnaissance des catégories LMP2, LMP3, LMGT3 et NASCAR reste à vérifier en jeu.
+- L'association des boutons du volant reste à vérifier.
+
+## Manuels {#manuels}
 
 [Manuel utilisateur](docs/user-manual/README.md) (français et anglais).
 
-## Retours
+## Retours {#retours}
 
 Un problème ou une idée : ouvre un [ticket](https://github.com/Ambitious-dashboard/ambitious-dashboard/issues). Ne joins ni donnée personnelle ni mot de passe.
 
-## Crédits et licence
+## Crédits et licence {#credits}
 
 NeoRed LMU Data Plugin est l’œuvre de Haagel.
 
