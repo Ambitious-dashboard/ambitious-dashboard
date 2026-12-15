@@ -13,9 +13,7 @@ Dashboard simracing gratuit pour SimHub : un plugin et un dashboard pour les vol
 
 ## Télécharger <a id="telecharger"></a>
 
-> **La 0.5.0 est une bêta.** Elle n'est pas proposée par la mise à jour du plugin : installe-la à la main avec l'installeur ci-dessous. La dernière version stable reste la [0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.2).
-
-**[Installeur Windows 0.5.0 bêta](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0-beta/AmbitiousDashboard-0.5.0-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0-beta/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0-beta)
+**[Installeur Windows 0.5.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0/AmbitiousDashboard-0.5.0-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0)
 
 Le dashboard est inclus dans le plugin : son assistant installe celui qui correspond à ton écran (854×480, 800×480, 1024×600, 1280×400, 480×480 ou 800×800).
 

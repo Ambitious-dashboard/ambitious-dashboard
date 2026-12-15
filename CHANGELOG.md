@@ -6,7 +6,7 @@ Ce fichier liste les changements qui comptent pour un pilote. Les versions publi
 
 ### Versions publiées <a id="publiees"></a>
 
-#### 0.5.0 (bêta) <a id="v050"></a>
+#### 0.5.0 <a id="v050"></a>
 
 - **Assistant de configuration** en quatre étapes, à la place de l'Accueil ; plusieurs volants possibles.
 - **Un dashboard par résolution** : 800×480, 854×480 (l'ancien 850×480 est corrigé), 1024×600, 1280×400, 480×480, 800×800.

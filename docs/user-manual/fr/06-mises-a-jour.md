@@ -73,8 +73,6 @@ Le plugin conserve au plus 10 jeux de sauvegarde. Cette fonction est à prouver 
 
 ## Passer de la 0.4.2 à la 0.5.0 <a id="mises-a-jour-depuis-042"></a>
 
-> Tant que la 0.5.0 est en bêta, le plugin ne la propose pas : installe-la avec l'installeur de la [pré-version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0-beta).
-
 1. La mise à jour installe « Ambitious Dashboard 0.5.0 ». Le plugin le signale comme ancienne version.
 2. Dans **Réglages**, section **Installation**, installe le dashboard à la résolution de ton écran, puis archive les anciennes versions.
 3. Dans SimHub, **réaffecte le dashboard à ton écran**.

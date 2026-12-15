@@ -13,9 +13,7 @@ Free sim racing dashboard for SimHub: a plugin and a dashboard for wheels with a
 
 ## Download <a id="telecharger"></a>
 
-> **0.5.0 is a beta.** The plugin does not offer it as an update: install it by hand with the installer below. The latest stable version is still [0.4.2](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.4.2).
-
-**[Windows installer 0.5.0 beta](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0-beta/AmbitiousDashboard-0.5.0-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0-beta/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0-beta)
+**[Windows installer 0.5.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0/AmbitiousDashboard-0.5.0-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0)
 
 The dashboard is included in the plugin: its assistant installs the one that matches your screen (854×480, 800×480, 1024×600, 1280×400, 480×480 or 800×800).
 

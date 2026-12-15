@@ -73,8 +73,6 @@ The plugin keeps at most 10 backup sets. This function is to be proven in accept
 
 ## Moving from 0.4.2 to 0.5.0 <a id="mises-a-jour-depuis-042"></a>
 
-> While 0.5.0 is a beta, the plugin does not offer it: install it with the installer of the [pre-release](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0-beta).
-
 1. The update installs "Ambitious Dashboard 0.5.0". The plugin reports it as an old version.
 2. In **Settings**, **Installation** section, install the dashboard in your screen's resolution, then archive the old versions.
 3. In SimHub, **assign the dashboard to your screen again**.
