@@ -130,59 +130,60 @@ Un aperçu dessiné montre l'écran que tu règles, à la résolution du volant 
 
 ### À quoi sert cette page <a id="buttons-role"></a>
 
-La page Boutons dit ce que fait chaque bouton de ton volant.
-La règle est « un écran = un bouton ».
+La page Boutons dit quel bouton de ton volant fait quoi.
+Un menu à gauche propose deux entrées : « Actions » et « Touches virtuelles ».
 
 ### Ce que tu vois <a id="buttons-voir"></a>
 
-![Capture d’écran de la page Boutons : un bouton par écran et les actions globales](../img/buttons-ok-fr.png)
+![Capture d’écran de la page Boutons (onglet Actions)](../img/buttons-ok-fr.png)
 
-*Boutons : capture dans SimHub (0.5.0), sans jeu lancé ; aucun bouton du volant n'a encore été reçu.*
+*Boutons : capture dans SimHub (0.5.1), onglet Actions.*
 
-| Zone | Contenu |
+« Actions » est une liste plate, comme les contrôles de SimHub : le nom de l'action à gauche, la cellule « Button in SimHub » propre à SimHub à droite (« Click to configure », ou le bouton une fois associé). Les groupes, dans l'ordre :
+
+| Groupe | Contenu |
 |---|---|
-| « Un écran = un bouton » | Une ligne par écran (Course, Relatif) : appui court, appui long et « Bouton dans SimHub » |
-| « Actions globales » | « Écran suivant », « Écran précédent », « Menu », « Fermer l'alerte affichée », « Retour à l'écran maître » |
-| « Navigation dans le menu » | Haut, bas, gauche, droite, valider, retour. Le menu n'a pas encore d'écran sur le dashboard : son état est publié, rien n'est dessiné |
-| « État en direct » | « Écran courant », « Dernière action reçue » et « Menu » |
-| « Appui long » | Un interrupteur et un délai |
-| « Options » | « Un seul bouton qui fait défiler les écrans » et « Écran maître » |
+| « Écrans » | Course (avec le badge « Affiché » tant qu'elle est sur le volant) et Relatif |
+| « Navigation entre écrans » | « Écran de dash suivant », « Écran de dash précédent », « Retour à l'écran maître », « Fermer l'alerte affichée », puis le réglage « Écran maître » |
+| « Ambitious Menu » | « Ouvrir ou fermer le menu », puis une ligne par page du menu : Session, Carburant, Pneus, Électronique, Pitstop, Dash |
+| « Navigation du menu » | Haut, bas, gauche, droite, valider, retour. Un bouton par ligne pilote le menu affiché sur le dashboard (retour le ferme) |
+
+Le type d'appui (court, long, maintenu…) se choisit dans le sélecteur de SimHub quand tu cliques sur « Click to configure » : la page n'a plus de colonne d'appui court ou long. « Touches virtuelles » indique seulement que la fonction est prévue dans une prochaine version.
+
+Un bouton associé à Course, à Relatif, à « Écran de dash suivant », à « Écran de dash précédent » ou à « Retour à l'écran maître » change l'écran affiché par le dashboard sur le volant. Au démarrage, Course est affiché. Un écran désactivé dans le Studio n'est jamais affiché : la page le dit dans son message d'état. Une ligne « Page du menu » ouvre directement le menu sur cette page.
 
 ### Associer un bouton <a id="buttons-associer"></a>
 
-1. Dans SimHub, ouvre « Controls and events ».
-2. Choisis le bouton de ton volant, puis l'action Ambitious voulue. Son nom est indiqué sur la ligne.
+1. Dans la liste « Actions », clique sur « Click to configure » de la ligne voulue.
+2. Dans le sélecteur de SimHub, appuie sur le bouton de ton volant et choisis le type d'appui.
 3. Pour une touche du clavier, active d'abord les contrôles clavier : ils sont désactivés par défaut dans SimHub.
-4. Reviens sur cette page. L'écran courant et la dernière action suivent chaque appui.
+4. Appuie sur le bouton : le badge « Affiché » suit l'écran montré par le volant.
 5. Si SimHub ne voit pas ton volant, branche-le, puis vérifie-le dans « Devices ».
 
 Le bouton « Comment faire » du bandeau ouvre cette aide dans le plugin.
 
-### Les boutons <a id="buttons-boutons"></a>
+### Les réglages <a id="buttons-boutons"></a>
 
-| Bouton ou réglage | Ce qu'il fait |
+| Réglage | Ce qu'il fait |
 |---|---|
-| Liste « Appui court » | Choisit l'action de l'appui court |
-| Liste « Appui long » | Choisit l'action de l'appui long. Grisée tant que l'appui long est désactivé |
-| « Activer l'appui long » | Désactivé par défaut : l'appui court agit alors tout de suite. Activé, l'appui court agit au relâchement |
-| « −50 ms » / « +50 ms » | Raccourcit ou allonge le délai de l'appui long, de 300 à 800 ms |
-| « Un seul bouton qui fait défiler les écrans » | Appui court : écran suivant. Appui long : retour à l'écran maître |
 | « Écran maître » | Choisit l'écran atteint par « Retour à l'écran maître » |
+
+Le délai de l'appui long et l'option « un seul bouton qui fait défiler les écrans » ne sont plus sur la page. Si tu les avais réglés avec une version précédente, le plugin les garde et les applique toujours aux entrées « Btn_* » que tu avais associées ; pour obtenir un appui long maintenant, choisis « Long press » dans le sélecteur de SimHub.
 
 ### Les états <a id="buttons-etats"></a>
 
 | Message | Ce que ça veut dire |
 |---|---|
 | « Aucun appui de bouton reçu pour l'instant » | Rien n'est encore associé, ou le bouton n'a pas été pressé |
-| « Appui long indisponible » | SimHub n'a pas accepté les entrées appui et relâchement |
-| « SimHub n'a pas tout accepté » | SimHub a refusé d'enregistrer des actions. Le détail est dans le journal |
+| « SimHub n'a pas tout accepté » | SimHub a refusé d'enregistrer des actions ou des entrées. Le détail est dans le journal |
 | « Réglages non enregistrés » | Disque plein, accès refusé ou erreur |
 | « Initialisation impossible » | Cette partie du plugin n'a pas pu démarrer |
 
 ### À prouver en recette <a id="buttons-recette"></a>
 
-- L'appui court et l'appui long sur un vrai volant.
-- L'option « un seul bouton ».
+- Les types d'appui choisis dans le sélecteur de SimHub (court, long) sur un vrai volant.
+- Les lignes « Page du menu » à l'affichage du volant.
+- Le changement d'écran à l'affichage du volant (R-0.5.1-L01-D01 à D08) : avant le lot 0.5.1-L01, il n'avait jamais été prouvé.
 
 ## Voitures <a id="page-vehicle"></a>
 
@@ -350,7 +351,38 @@ La page Réglages regroupe les sections à gauche, leur contenu à droite.
 |---|---|
 | Installation | Voir [Installation](#page-install) |
 | Mises à jour | Voir [Mises à jour](#page-updates), avec une section « À propos » et les crédits |
+| À propos | Versions, liens, signaler un bug ou une suggestion, soutien |
+| Reset | Remettre Ambitious Dashboard à l'état d'usine |
 | Langues | La langue suit celle de SimHub : français de France en français, toutes les autres en anglais. Lecture seule |
+
+### À propos et signaler un bug ou une suggestion <a id="settings-apropos"></a>
+
+La section « À propos » de Réglages affiche la version d'Ambitious Dashboard, celle de SimHub et de Windows, le jeu et la classe de voiture détectés, des liens (page du projet, notes de version) et les crédits.
+
+Pour signaler un bug ou proposer une idée :
+
+1. Clique sur « Signaler un bug ou une suggestion ».
+2. Ton navigateur s'ouvre sur la page « nouvelle anomalie » du dépôt public. Le texte est déjà rempli avec la version du plugin, celle de SimHub et de Windows, le jeu et la classe de voiture détectés.
+3. Garde « Bug » ou « Suggestion » sur la première ligne, écris un titre, réponds aux deux questions, puis valide la page.
+
+Le texte prérempli ne contient ni journal, ni nom de session, ni nom de profil, ni chemin de dossier. Le plugin n'envoie rien tout seul et ne contient ni clé ni compte : tu envoies toi-même l'anomalie depuis GitHub (un compte GitHub est nécessaire pour cela).
+
+### Réinitialiser Ambitious Dashboard <a id="settings-reset"></a>
+
+La section « Reset » de Réglages remet Ambitious Dashboard à l'état d'usine, comme au premier lancement.
+
+**Ce qui est effacé** : tes profils et le brouillon, les réglages (boutons, alertes, langue choisie à la main), les profils de volant, les images, l'état de l'installation et de l'assistant, et les dashboards Ambitious Dashboard dans SimHub (ils sont réinstallés depuis le plugin, sans téléchargement).
+
+**Ce qui n'est pas touché** : SimHub et ses autres dashboards, les autres plugins et leurs données, NeoRed, les fichiers du plugin et les journaux.
+
+Avant de commencer, sauvegarde si tu veux garder tes réglages : Studio, Profiles, Export, ou copie le dossier de données (le bouton « Ouvrir le dossier de données » l'ouvre). Une sauvegarde automatique est aussi faite avant tout effacement, dans `%LocalAppData%\AmbitiousDashboard-reset-backup\<date>\`. Seule la dernière est gardée.
+
+1. Clique sur « Réinitialiser… », lis la fenêtre et coche la case de confirmation.
+2. Clique sur « Réinitialiser et fermer SimHub ». SimHub se ferme, puis AmbitiousUpdater sauvegarde, efface, cherche une nouvelle version et relance SimHub (environ une minute).
+3. Si une nouvelle version existe, choisis « Installer » ou « Continuer avec la version actuelle ».
+4. Au redémarrage, l'assistant du premier lancement affiche le résultat et l'emplacement de la sauvegarde.
+
+« Annuler » ne change rien. Si un fichier est utilisé par un autre programme, la fenêtre l'indique et propose « Réessayer ».
 
 ### Le mode développeur <a id="settings-developpeur"></a>
 

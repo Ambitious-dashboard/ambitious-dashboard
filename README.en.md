@@ -13,7 +13,7 @@ Free sim racing dashboard for SimHub: a plugin and a dashboard for wheels with a
 
 ## Download <a id="telecharger"></a>
 
-**[Windows installer 0.5.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0/AmbitiousDashboard-0.5.0-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0)
+**[Windows installer 0.5.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.1/AmbitiousDashboard-0.5.1-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.1/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.1)
 
 The dashboard is included in the plugin: its assistant installs the one that matches your screen (854×480, 800×480, 1024×600, 1280×400, 480×480 or 800×800).
 
@@ -29,6 +29,12 @@ The dashboard is included in the plugin: its assistant installs the one that mat
 1. Run the installer and point it to the SimHub folder. If SimHub is open, the installer asks before closing it.
 2. Open SimHub and enable Ambitious Dashboard and NeoRed in “Add/remove features”.
 3. Follow the Ambitious Dashboard assistant (dependencies, screen format, dashboard), then assign the dashboard to your wheel in SimHub.
+
+## New in 0.5.1 <a id="nouveautes-051"></a>
+
+- **Buttons**: the page is rebuilt. A list of actions (screens, screen navigation) where each row takes a button from your wheel. A button assigned to Relative now shows the Relative screen. The press type (short, long) is chosen in SimHub.
+- **About and reporting**: Settings → About shows the versions and links. "Report a bug or suggestion" opens the repository's "new issue" page, prefilled; nothing is sent for you. A link also lets you support the project (free amount).
+- **Reset**: Settings → Reset returns Ambitious Dashboard to its factory state, with an automatic backup before anything is erased and an update offer if a new version exists.
 
 ## New in 0.5.0 <a id="nouveautes"></a>
 
@@ -65,9 +71,9 @@ The dashboard is included in the plugin: its assistant installs the one that mat
 
 *Studio: my wheels and their profiles, export and import*
 
-![Screenshot of the Buttons page: one button per screen and the global actions](docs/user-manual/img/buttons-ok-en.png)
+![Screenshot of the Buttons page: the list of actions and the wheel button for each](docs/user-manual/img/buttons-ok-en.png)
 
-*Buttons: change screens from the wheel*
+*Buttons: one action per row, the wheel button on the right*
 
 ![Car tab: the rules](docs/user-manual/img/vehicle-ok-en.png)
 
@@ -95,7 +101,7 @@ After an update from 0.4.2, go back to **Settings → Installation**: install th
 
 - Only the 854×480 format has been tried on a wheel; the other five have not.
 - Recognition of the LMP2, LMP3, LMGT3 and NASCAR classes still has to be checked in game.
-- Wheel button mapping still has to be checked.
+- The new Buttons page, Reset and the update from 0.5.0 still have to be checked in real conditions.
 
 ## Manuals <a id="manuels"></a>
 
@@ -103,7 +109,7 @@ After an update from 0.4.2, go back to **Settings → Installation**: install th
 
 ## Feedback <a id="retours"></a>
 
-A problem or an idea: open an [issue](https://github.com/Ambitious-dashboard/ambitious-dashboard/issues). Do not attach personal data or passwords.
+A problem or an idea: use Settings → About → "Report a bug or suggestion", or open an [issue](https://github.com/Ambitious-dashboard/ambitious-dashboard/issues). Do not attach personal data or passwords.
 
 ## Credits and licence <a id="credits"></a>
 

@@ -94,8 +94,6 @@ The dashboard is designed never to show "0" in place of a missing value; this is
 |---|---|---|
 | "No button press received yet" | No press has reached the plugin yet. | In SimHub, keyboard controls are turned off by default: turn them on in Controls and events if you want to use a key. |
 | "Map the buttons in SimHub" | The mapping control is not available in the page. | In Controls and events, map your button to the action whose name is shown on each line. |
-| "Turn the long press on" | With the single-button option, the long press returns to the master screen. | Turn the long press on in the settings of the page. |
-| "Long press unavailable" | "The long press is unavailable with this version of SimHub: the short press acts at the press", or SimHub did not accept the press and release inputs. | The short press keeps working; check the SimHub version and report it. |
 | "SimHub did not accept everything" | For example: "SimHub refused to register the actions: the buttons cannot be mapped. The details are in the log." | Restart SimHub; if it continues, attach the log to your report. |
 | "Settings not saved" | The page settings could not be written. | Free some space or check the rights of the data folder, then try again. |
 

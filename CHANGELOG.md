@@ -6,6 +6,15 @@ Ce fichier liste les changements qui comptent pour un pilote. Les versions publi
 
 ### Versions publiées <a id="publiees"></a>
 
+#### 0.5.1 <a id="v051"></a>
+
+- **Boutons** : un bouton mappé sur Course, Relatif, écran suivant, précédent ou maître change enfin l'écran affiché sur le volant (le défaut datait de la 0.4.2).
+- **Page Boutons refaite**.
+- **À propos et signalement** : Réglages → À propos, et un bouton qui ouvre la page « nouvelle anomalie » de GitHub avec un texte prérempli, sans rien envoyer à ta place. Lien « Soutenir le projet » facultatif.
+- **Reset** : Réglages → Reset remet Ambitious Dashboard à l'état d'usine, avec sauvegarde automatique.
+- Le dashboard prend le numéro du plugin (0.5.1).
+- Seul le 854×480 a été essayé sur un volant ; la mise à jour réelle depuis la 0.5.0 n'a pas été essayée.
+
 #### 0.5.0 <a id="v050"></a>
 
 - **Assistant de configuration** en quatre étapes, à la place de l'Accueil ; plusieurs volants possibles.
@@ -75,6 +84,15 @@ Ces limites sont celles de la série 0.3, qui n'a pas été publiée comme versi
 This file lists the changes that matter to a driver. Published versions come first, newest to oldest; the earlier 0.3 series is kept below. The full notes of each version are on the [releases page](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
 
 ### Published versions <a id="publiees-en"></a>
+
+#### 0.5.1 <a id="v051-en"></a>
+
+- **Buttons**: a button mapped to Race, Relative, next, previous or master screen finally changes the screen shown on the wheel (the defect dated from 0.4.2).
+- **Buttons page redone**.
+- **About and reporting**: Settings → About, and a button that opens GitHub's "new issue" page with prefilled text, sending nothing for you. Optional "Support the project" link.
+- **Reset**: Settings → Reset returns Ambitious Dashboard to its factory state, with an automatic backup.
+- The dashboard takes the plugin's number (0.5.1).
+- Only 854×480 has been tried on a wheel; the real update from 0.5.0 has not been tried.
 
 #### 0.5.0 <a id="v050-en"></a>
 

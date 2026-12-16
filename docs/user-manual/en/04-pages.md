@@ -130,59 +130,60 @@ A drawn preview shows the screen you are setting, in the resolution of the chose
 
 ### What this page is for <a id="buttons-role"></a>
 
-The Buttons page says what each button of your wheel does.
-The rule is "one screen = one button".
+The Buttons page says which button of your wheel does what.
+A menu on the left has two entries: "Actions" and "Virtual keys".
 
 ### What you see <a id="buttons-voir"></a>
 
-![Capture of the Buttons page: one button per screen and global actions](../img/buttons-ok-en.png)
+![Capture of the Buttons page (Actions tab)](../img/buttons-ok-en.png)
 
-*Buttons: capture in SimHub (0.5.0), with no game running; no wheel button had been received yet.*
+*Buttons: capture in SimHub (0.5.1), Actions tab.*
 
-| Area | Content |
+"Actions" is a flat list, like the SimHub controls: the name of the action on the left, SimHub's own "Button in SimHub" cell on the right ("Click to configure", or the button once it is mapped). The groups, in order:
+
+| Group | Content |
 |---|---|
-| "One screen = one button" | One row per screen (Race, Relative): short press, long press and "Button in SimHub" |
-| "Global actions" | "Next screen", "Previous screen", "Menu", "Dismiss the displayed alert", "Back to the master screen" |
-| "Menu navigation" | Up, down, left, right, confirm, back. The menu has no screen on the dashboard yet: its state is published, nothing is drawn |
-| "Live state" | "Current screen", "Last action received" and "Menu" |
-| "Long press" | A switch and a delay |
-| "Options" | "One button that cycles through the screens" and "Master screen" |
+| "Screens" | Race (with the "Shown" badge while it is on the wheel) and Relative |
+| "Screen navigation" | "Show next dash screen", "Show previous dash screen", "Back to the master screen", "Dismiss the displayed alert", then the "Master screen" setting |
+| "Ambitious Menu" | "Open or close the menu", then one row per page of the menu: Session, Fuel, Tyres, Electronics, Pitstop, Dash |
+| "Menu navigation" | Up, down, left, right, confirm, back. One button per row drives the menu shown on the dashboard (back closes it) |
+
+The type of press (short, long, held…) is chosen in SimHub's picker when you click "Click to configure": the page has no short or long press column any more. "Virtual keys" only says that the feature is planned for a later release.
+
+A button mapped to Race, Relative, "Show next dash screen", "Show previous dash screen" or "Back to the master screen" changes the screen the dashboard shows on the wheel. Race is shown at start. A screen switched off in the Studio is never shown: the page says so in its status message. A "Menu page" row opens the menu directly on that page.
 
 ### Mapping a button <a id="buttons-associer"></a>
 
-1. In SimHub, open "Controls and events".
-2. Choose the button of your wheel, then the Ambitious action you want. Its name is shown on the row.
+1. In the "Actions" list, click "Click to configure" on the row you want.
+2. In SimHub's picker, press the button of your wheel and choose the type of press.
 3. For a keyboard key, turn the keyboard controls on first: they are off by default in SimHub.
-4. Come back to this page. The current screen and the last action follow every press.
+4. Press the button: the "Shown" badge follows the screen the wheel shows.
 5. If SimHub does not see your wheel, plug it in, then check it in "Devices".
 
 The "How to" button of the banner opens this help in the plugin.
 
 ### Buttons and settings <a id="buttons-boutons"></a>
 
-| Button or setting | What it does |
+| Setting | What it does |
 |---|---|
-| "Short press" list | Chooses the short press action |
-| "Long press" list | Chooses the long press action. Greyed while the long press is off |
-| "Turn the long press on" | Off by default: the short press then acts at once. On, the short press acts on release |
-| "−50 ms" / "+50 ms" | Shortens or lengthens the long press delay, from 300 to 800 ms |
-| "One button that cycles through the screens" | Short press: next screen. Long press: back to the master screen |
 | "Master screen" | Chooses the screen reached by "Back to the master screen" |
+
+The long press delay and the "one button that cycles through the screens" option are no longer on the page. If you had set them with an earlier version, the plugin keeps them and still applies them to the inputs "Btn_*" you had mapped; to get a long press now, choose "Long press" in SimHub's picker.
 
 ### States <a id="buttons-etats"></a>
 
 | Message | What it means |
 |---|---|
 | "No button press received yet" | Nothing is mapped yet, or the button has not been pressed |
-| "Long press unavailable" | SimHub did not accept the press and release inputs |
-| "SimHub did not accept everything" | SimHub refused to register actions. The detail is in the log |
+| "SimHub did not accept everything" | SimHub refused to register actions or inputs. The detail is in the log |
 | "Settings not saved" | Disk full, access refused or error |
 | "Initialization failed" | This part of the plugin could not start |
 
 ### To be proven in acceptance testing <a id="buttons-recette"></a>
 
-- Short and long press on a real wheel.
-- The "one button" option.
+- The press types chosen in SimHub's picker (short, long) on a real wheel.
+- The "Menu page" rows on the wheel display.
+- The screen change on the wheel display (R-0.5.1-L01-D01 to D08): before lot 0.5.1-L01 it had never been proven.
 
 ## Car <a id="page-vehicle"></a>
 
@@ -350,7 +351,38 @@ The Settings page lists its sections on the left and shows their content on the 
 |---|---|
 | Installation | See [Installation](#page-install) |
 | Updates | See [Updates](#page-updates), with an "About" section and the credits |
+| About | Versions, links, report a bug or suggestion, support |
+| Reset | Return Ambitious Dashboard to its factory state |
 | Languages | The language follows SimHub's: French (France) in French, every other one in English. Read-only |
+
+### About and reporting a bug or a suggestion <a id="settings-apropos"></a>
+
+The "About" section of Settings shows the version of Ambitious Dashboard, SimHub and Windows, the game and car class detected, links (project page, release notes) and the credits.
+
+To report a bug or suggest an idea:
+
+1. Click "Report a bug or suggestion".
+2. Your browser opens the "new issue" page of the public repository. The text is already filled in with the plugin, SimHub and Windows versions, and the game and car class detected.
+3. Keep "Bug" or "Suggestion" on the first line, write a title, answer the two questions, then submit the page.
+
+The prefilled text contains no log, no session name, no profile name and no folder path. The plugin sends nothing by itself and holds no key or account: you send the issue yourself from GitHub (this needs a GitHub account).
+
+### Reset Ambitious Dashboard <a id="settings-reset"></a>
+
+The "Reset" section of Settings returns Ambitious Dashboard to its factory state, as at first launch.
+
+**What is erased**: your profiles and draft, settings (buttons, alerts, manually chosen language), wheel profiles, images, the installation and assistant state, and the Ambitious Dashboard dashboards in SimHub (they are reinstalled from the plugin, with no download).
+
+**What is not touched**: SimHub and its other dashboards, other plugins and their data, NeoRed, the plugin files and the logs.
+
+Before you start, back up if you want to keep your settings: Studio, Profiles, Export, or copy the data folder (the "Open the data folder" button opens it). An automatic backup is also made before anything is erased, in `%LocalAppData%\AmbitiousDashboard-reset-backup\<date>\`. Only the latest one is kept.
+
+1. Click "Reset…", read the window and tick the confirmation box.
+2. Click "Reset and close SimHub". SimHub closes, then AmbitiousUpdater backs up, erases, looks for a new version and restarts SimHub (about a minute).
+3. If a new version exists, choose "Install" or "Continue with the current version".
+4. After the restart, the first-launch assistant shows the result and where the backup is.
+
+"Cancel" changes nothing. If a file is in use by another program, the window says so and offers "Retry".
 
 ### Developer mode <a id="settings-developpeur"></a>
 

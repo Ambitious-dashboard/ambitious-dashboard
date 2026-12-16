@@ -13,7 +13,7 @@ Dashboard simracing gratuit pour SimHub : un plugin et un dashboard pour les vol
 
 ## Télécharger <a id="telecharger"></a>
 
-**[Installeur Windows 0.5.0](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0/AmbitiousDashboard-0.5.0-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.0/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.0)
+**[Installeur Windows 0.5.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.1/AmbitiousDashboard-0.5.1-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.1/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.1)
 
 Le dashboard est inclus dans le plugin : son assistant installe celui qui correspond à ton écran (854×480, 800×480, 1024×600, 1280×400, 480×480 ou 800×800).
 
@@ -29,6 +29,12 @@ Le dashboard est inclus dans le plugin : son assistant installe celui qui corres
 1. Lance l’installeur et indique le dossier de SimHub. Si SimHub est ouvert, l’installeur te demande l’autorisation de le fermer.
 2. Ouvre SimHub et active Ambitious Dashboard et NeoRed dans « Add/remove features ».
 3. Suis l'Assistant d'Ambitious Dashboard (dépendances, format d'écran, dashboard), puis affecte le dashboard à ton volant dans SimHub.
+
+## Nouveautés de la 0.5.1 <a id="nouveautes-051"></a>
+
+- **Boutons** : la page est refaite. Une liste d'actions (écrans, navigation entre écrans) où chaque ligne reçoit un bouton de ton volant. Un bouton associé à Relatif affiche bien l'écran Relatif. Le type d'appui (court, long) se choisit dans SimHub.
+- **À propos et signalement** : Réglages → À propos affiche les versions et les liens. « Signaler un bug ou une suggestion » ouvre la page « nouvelle anomalie » du dépôt, préremplie ; rien n'est envoyé à ta place. Un lien permet aussi de soutenir le projet (montant libre).
+- **Reset** : Réglages → Reset remet Ambitious Dashboard à l'état d'usine, avec une sauvegarde automatique avant l'effacement et une proposition de mise à jour si une nouvelle version existe.
 
 ## Nouveautés de la 0.5.0 <a id="nouveautes"></a>
 
@@ -65,9 +71,9 @@ Le dashboard est inclus dans le plugin : son assistant installe celui qui corres
 
 *Studio : mes volants et leurs profils, export et import*
 
-![Capture d’écran de la page Boutons : un bouton par écran et les actions globales](docs/user-manual/img/buttons-ok-fr.png)
+![Capture d’écran de la page Boutons : la liste des actions et le bouton du volant de chacune](docs/user-manual/img/buttons-ok-fr.png)
 
-*Boutons : changer d’écran depuis le volant*
+*Boutons : une action par ligne, le bouton du volant à droite*
 
 ![Onglet Voitures : les règles](docs/user-manual/img/vehicle-ok-fr.png)
 
@@ -95,7 +101,7 @@ Après une mise à jour depuis la 0.4.2, repasse par **Réglages → Installatio
 
 - Seul le format 854×480 a été essayé sur un volant ; les cinq autres ne le sont pas.
 - La reconnaissance des catégories LMP2, LMP3, LMGT3 et NASCAR reste à vérifier en jeu.
-- L'association des boutons du volant reste à vérifier.
+- La nouvelle page Boutons, le Reset et la mise à jour depuis la 0.5.0 restent à vérifier en conditions réelles.
 
 ## Manuels <a id="manuels"></a>
 
@@ -103,7 +109,7 @@ Après une mise à jour depuis la 0.4.2, repasse par **Réglages → Installatio
 
 ## Retours <a id="retours"></a>
 
-Un problème ou une idée : ouvre un [ticket](https://github.com/Ambitious-dashboard/ambitious-dashboard/issues). Ne joins ni donnée personnelle ni mot de passe.
+Un problème ou une idée : utilise Réglages → À propos → « Signaler un bug ou une suggestion », ou ouvre un [ticket](https://github.com/Ambitious-dashboard/ambitious-dashboard/issues). Ne joins ni donnée personnelle ni mot de passe.
 
 ## Crédits et licence <a id="credits"></a>
 

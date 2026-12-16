@@ -94,8 +94,6 @@ Le dashboard est conçu pour ne jamais afficher « 0 » à la place d'une valeur
 |---|---|---|
 | « Aucun appui de bouton reçu pour l'instant » | Aucun appui n'est encore arrivé au plugin. | Dans SimHub, les contrôles clavier sont désactivés par défaut : active-les dans « Controls and events » si tu veux utiliser une touche. |
 | « Associe les boutons dans SimHub » | Le contrôle d'association n'est pas disponible dans la page. | Dans « Controls and events », associe ton bouton à l'action dont le nom est indiqué sur chaque ligne. |
-| « Active l'appui long » | Avec l'option « un seul bouton », l'appui long ramène à l'écran maître. | Active l'appui long dans les réglages de la page. |
-| « Appui long indisponible » | « L'appui long est indisponible avec cette version de SimHub : l'appui court agit à l'appui », ou SimHub n'a pas accepté les entrées appui et relâchement. | L'appui court continue d'agir ; vérifie la version de SimHub et signale-le. |
 | « SimHub n'a pas tout accepté » | Par exemple : « SimHub a refusé d'enregistrer les actions : les boutons ne peuvent pas être associés. Le détail est dans le journal. » | Relance SimHub ; si ça continue, joins le journal à ton signalement. |
 | « Réglages non enregistrés » | Les réglages de la page n'ont pas pu être écrits. | Libère de la place ou vérifie les droits du dossier de données, puis réessaie. |
 
