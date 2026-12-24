@@ -94,7 +94,7 @@ Après une mise à jour, le plugin garde sur ton PC une copie de la version pré
 L'assistant de mise à jour garde une copie de secours des fichiers remplacés. Après le redémarrage de SimHub, il attend environ 2 minutes que la nouvelle version signale qu'elle a bien démarré.
 
 - Si elle le signale : « Mise à jour terminée : la nouvelle version a démarré correctement. »
-- Sinon, l'assistant ferme SimHub (sans le forcer), remet les fichiers précédents et relance SimHub. À la réouverture, la page dit : « La nouvelle version n'a pas démarré correctement. La version précédente a été remise automatiquement. » Le bouton **Ouvrir le dossier des copies** aide.
+- Sinon, l'assistant demande d'abord à SimHub de se fermer, et ne le force à quitter que s'il ne répond pas ; puis il remet les fichiers précédents et relance SimHub. À la réouverture, la page dit : « La nouvelle version n'a pas démarré correctement. La version précédente a été remise automatiquement. » Le bouton **Ouvrir le dossier des copies** aide.
 - Si SimHub ne peut pas être fermé : « Ferme SimHub, puis remets la version précédente » ; le badge est « Reprise nécessaire » et le bouton **Remettre la version précédente** est proposé.
 - Si une mise à jour a été interrompue (coupure de courant, fermeture forcée), la page le détecte et propose la même reprise.
 

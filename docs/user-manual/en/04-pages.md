@@ -102,7 +102,7 @@ A drawn preview shows the screen you are setting, in the resolution of the chose
 
 | Tab | What you set there |
 |---|---|
-| Dashboard | The class profile, the layout, the widget of each zone, the zone appearance, the top bar, elements one by one |
+| Dashboard | The layout, the widget of each zone, the zone appearance, the top bar, elements one by one |
 | Themes | The general theme and the screen palette |
 | Alerts | Where alerts show, on or off, colour, text and size, the test alert |
 | Identity | Name, number, name display, screen background and logo |
@@ -146,7 +146,7 @@ A menu on the left has two entries: "Actions" and "Virtual keys".
 | "Screens" | Race (with the "Shown" badge while it is on the wheel) and Relative |
 | "Screen navigation" | "Show next dash screen", "Show previous dash screen", "Back to the master screen", "Dismiss the displayed alert", then the "Master screen" setting |
 | "Ambitious Menu" | "Open or close the menu", then one row per page of the menu: Session, Fuel, Tyres, Electronics, Pitstop, Dash |
-| "Menu navigation" | Up, down, left, right, confirm, back. One button per row drives the menu shown on the dashboard (back closes it) |
+| "Menu navigation" | Up, down, left, right, confirm, back. One button per row drives the menu shown on the dashboard (see [The wheel menu](05-personnalisation.md#studio-menu)) |
 
 The type of press (short, long, held…) is chosen in SimHub's picker when you click "Click to configure": the page has no short or long press column any more. "Virtual keys" only says that the feature is planned for a later release.
 
@@ -243,7 +243,7 @@ A rule says: "if the car matches this pattern, use this profile".
 ### What this page is for <a id="install-role"></a>
 
 The Installation section of Settings installs the dashboard into SimHub.
-It also checks what it depends on: SimHub and NeoRed LMU Data Plugin.
+It also checks what it depends on: SimHub, NeoRed LMU Data Plugin and the LMU shared memory plugin. Each element has its card; the button for the action to take is filled, the others are outlined.
 
 ### What you see <a id="install-voir"></a>
 
@@ -255,6 +255,7 @@ It also checks what it depends on: SimHub and NeoRed LMU Data Plugin.
 |---|---|
 | "Ambitious Dashboard" | The version, the state, the "Location" (`DashTemplates\Ambitious Dashboard 0.5.0 854x480` for example) and "Files checked" |
 | "NeoRed LMU Data Plugin" | Absent, Present, Version too old or Unknown; author Haagel and official page |
+| "Shared memory plugin" | Absent, Present or Disabled, with "Install" or "Enable" (confirmation, game closed) |
 | "SimHub" | Compatible or To check, detected version, `DashTemplates` folder, write access |
 
 ### Buttons <a id="install-boutons"></a>
@@ -378,7 +379,7 @@ The "Reset" section of Settings returns Ambitious Dashboard to its factory state
 Before you start, back up if you want to keep your settings: Studio, Profiles, Export, or copy the data folder (the "Open the data folder" button opens it). An automatic backup is also made before anything is erased, in `%LocalAppData%\AmbitiousDashboard-reset-backup\<date>\`. Only the latest one is kept.
 
 1. Click "Reset…", read the window and tick the confirmation box.
-2. Click "Reset and close SimHub". SimHub closes, then AmbitiousUpdater backs up, erases, looks for a new version and restarts SimHub (about a minute).
+2. Click "Reset and close SimHub". SimHub closes (AmbitiousUpdater forces it to quit if it does not close), then AmbitiousUpdater backs up, erases, looks for a new version and restarts SimHub (about a minute).
 3. If a new version exists, choose "Install" or "Continue with the current version".
 4. After the restart, the first-launch assistant shows the result and where the backup is.
 

@@ -13,6 +13,7 @@ La liste des boutons du Studio est dans [Les pages du plugin](04-pages.md#page-s
 
 1. Menu **Volant** : choisis le volant à régler, ou « Ajouter un volant… » (format d'écran, nom facultatif). L'aperçu prend la résolution de ce volant.
 2. Menu **Écran** : choisis l'écran affiché dans l'aperçu (écrans, drapeaux, alertes, autres).
+3. Menu **Profil de classe** : « Par défaut », Hypercar, LMP2, LMP3, LMGT3 ou Nascar. La mention « (réglages propres) » signale un profil qui a ses propres réglages. Quand une classe est choisie, chaque onglet (Thèmes, Identité, Dashboard, Alertes) a un interrupteur **Synchro avec Default** : activé, la classe suit Default pour les couleurs, le fond, la disposition ou les alertes ; modifier une valeur dans la classe le désactive ; le réactiver supprime les valeurs propres de cette catégorie.
 
 ## La disposition et les zones <a id="studio-ecran"></a>
 
@@ -22,12 +23,25 @@ Onglet **Dashboard**.
 
 *Studio, onglet Dashboard : capture dans SimHub (0.5.0), sans jeu lancé. L'aperçu est dessiné par le Studio.*
 
-1. **Profil de classe** : « Par défaut », Hypercar, LMP2, LMP3, LMGT3 ou Nascar. La mention « (réglages propres) » signale un profil qui a ses propres réglages.
-2. **Disposition** : « Classique ». « Centre compact » et la division des colonnes sont grisées : pas disponibles.
-3. Clique une **zone** dans l'aperçu : colonne gauche, bloc central, colonne droite, les deux lignes du bas ou la barre du haut. Ces zones existent sur les écrans Course et Relatif.
-4. **Quel widget dans cette zone ?** : bloc central, pneus, énergie et carburant, temps au tour, électronique, ou aucun.
+1. **Disposition** : « Classique » ou « Centre compact ». « Centre compact » rétrécit le bloc central et remplace les deux lignes du bas par une seule barre : les aides électroniques de la classe (MAP partout, ABS sur LMGT3 seulement, coupure de l'antipatinage sur Hypercar et Nascar), puis FUEL (L), FUEL LAPS, et VE % et VE LAPS sur les classes qui ont l’énergie virtuelle (toutes sauf LMP2). Les cases sont centrées ; chacune se règle comme en Classique (cliquer la case dans l’aperçu) et une case masquée disparaît, les autres se rapprochent. La batterie du bloc central n’existe que sur Hypercar. Elle s’applique aux écrans Course et Relatif. Les widgets choisis pour les lignes du bas sont conservés pour « Classique ». La division des colonnes est grisée : pas disponible.
+2. Clique une **zone** dans l'aperçu : colonne gauche, bloc central, colonne droite, les deux lignes du bas ou la barre du haut. Ces zones existent sur les écrans Course et Relatif. La zone choisie est entourée en jaune pointillé ; une fois la zone choisie, clique un élément ou une case : il est entouré en bleu plein.
+3. **Quel widget dans cette zone ?** : bloc central, pneus, énergie et carburant, temps au tour, électronique, ou aucun.
 5. **Apparence de la zone** : fond et contour des tuiles, épaisseur du trait, arrondi ; l'accent du bloc central.
 6. **Électronique de** : « Voiture détectée » (standard, LMP2, LMP3, LMGT3 selon la voiture) ou un choix fixe.
+
+### Le style du widget Pneus <a id="studio-pneus"></a>
+
+Dans la colonne gauche, le bloc central ou la colonne droite, clique sur la carte **Pneus** de « Quel widget dans cette zone ? » : une fenêtre propose cinq styles. Rien ne change avant « Enregistrer » dans cette fenêtre ; « Annuler » ne touche à rien.
+
+| Style | Ce qu'on voit |
+|---|---|
+| « Cartes en miroir » | Quatre cartes, barre d'usure sur le bord extérieur (proposé au premier choix) |
+| « Cartes, barres à gauche » | Quatre cartes, barre d'usure toujours à gauche |
+| « Panneau à barres » | Un seul panneau, barres d'usure sur les bords |
+| « Panneau à anneaux » | Un seul panneau, anneaux d'usure |
+| « Original » | Le widget Pneus d'origine, inchangé. C'est celui d'un profil existant |
+
+Le style vaut pour tout le dashboard. Les deux lignes du bas, et la colonne droite des écrans carrés, gardent le widget « Original ». Comme les autres réglages, il est appliqué au volant quand tu enregistres dans le Studio.
 
 ### La barre du haut <a id="studio-barre"></a>
 
@@ -43,6 +57,8 @@ La barre se compose de blocs : Session, Météo, Fonctions, Pilote et numéro, H
 ### Les couleurs <a id="studio-element-couleur"></a>
 
 Le même sélecteur s'ouvre partout : teinte, saturation, luminosité, code HEX (`#RRGGBB` ou `#AARRGGBB`) et « Valeur d'origine ».
+
+Une tuile se règle par son fond, son contour, la couleur du libellé et le fond du libellé. Le fond du libellé est transparent tant que tu n'en choisis pas un, pour que le libellé ne coupe pas le contour de la tuile ; le bouton « Transparent » du sélecteur le remet transparent.
 
 ### Nom et numéro du pilote <a id="studio-element-identite"></a>
 
@@ -66,11 +82,13 @@ Onglet **Thèmes**.
 *Studio, onglet Thèmes : capture dans SimHub (0.5.0), sans jeu lancé.*
 
 Quatre thèmes généraux : **Ambitious original**, **Endurance nuit**, **Contraste élevé** et **Graphite**. Un clic applique le thème ; « Défaire » revient en arrière.
+
+**Mes thèmes** : sous les thèmes livrés, la carte « + » ouvre une fenêtre pour nommer les couleurs affichées et les enregistrer (« Enregistrer le thème »). Un thème enregistré s’applique d’un clic comme un thème livré ; une fois choisi, « Renommer » et « Supprimer » apparaissent dessous. Un thème est un jeu de couleurs seulement (pas de fond, de disposition ni d’alertes), avec les palettes d’écran que tu as réglées : l’appliquer les rend sur chaque écran, Menu compris, et un écran sans palette dans le thème suit de nouveau les couleurs générales. Un thème enregistré avant cette version, et les thèmes livrés, laissent les palettes d’écran comme elles sont ; il est commun à tous les profils, un nom déjà pris reçoit « (2) ». Il est exporté et importé avec le profil Default : à l’import, les thèmes du fichier s’ajoutent aux tiens sans en remplacer.
 Les couleurs des drapeaux et des pneus ne changent jamais.
 
 ## La palette de l'écran <a id="studio-roles"></a>
 
-Sous le thème, la palette de l'écran affiché suit la palette globale tant que tu ne la changes pas.
+Sous le thème, la palette de l'écran affiché (choisis l'écran avec le sélecteur « Écran » en haut). Dessous, la liste « Appliquer à » : « Tous les écrans » et une case par écran. Tant qu'aucun écran n'a de palette propre, tout est coché : changer une couleur règle les couleurs générales du thème, donc tous les écrans, Menu compris. Décocher un écran le remet sur la palette globale ; cocher un écran lui applique la palette affichée comme palette propre (un point marque les écrans qui en ont une). Quand l'écran affiché a une palette propre, les cases cochées sont les écrans qui la partagent et un changement de couleur les atteint tous ; cocher « Tous les écrans » en fait alors le thème général et supprime les autres palettes propres. Les pastilles de couleur d'un thème suivent le même ordre que la palette.
 
 | Couleur | Ce qu'elle désigne |
 |---|---|
@@ -80,7 +98,7 @@ Sous le thème, la palette de l'écran affiché suit la palette globale tant que
 | Fond des tuiles | Le fond des tuiles |
 | Texte, Texte secondaire | Les valeurs, puis les textes discrets |
 
-« Revenir à la palette globale » annule les couleurs propres à l'écran. Certains écrans suivent seulement le thème : leurs couleurs propres ne sont pas disponibles sur le volant.
+Les écrans d'alerte et de drapeaux suivent seulement le thème.
 
 ## Les alertes <a id="studio-alertes"></a>
 
@@ -90,10 +108,13 @@ Onglet **Alertes**.
 
 *Studio, onglet Alertes : capture dans SimHub (0.5.0), sans jeu lancé.*
 
-1. **Où s'affichent les alertes** : barre du haut, gauche du centre, centre, droite du centre, en bas, ou tout l'écran.
-2. Pour chaque alerte et drapeau, un **interrupteur** et, sauf pour les drapeaux, une **couleur**.
-3. Clique une alerte pour la voir dans l'aperçu, puis clique son texte : tu règles la taille (8 à 200 pixels ; vide pour la taille d'origine) et, pour les textes qui ne viennent pas du jeu, le texte.
-4. **Tester une alerte** : elle s'affiche aussi sur le volant, 15 secondes au plus. Elle s'arrête quand tu quittes l'onglet ou quand tu roules.
+1. **Disposition des alertes** : barre du haut, gauche du centre, centre, droite du centre, en bas, ou tout l'écran.
+2. **Style des alertes** : « Choisir un style… » ouvre deux styles. « Ambitious » est la barre pleine d'origine ; « Contour » est une barre sombre au contour lumineux, avec un bloc icône à la couleur de l'alerte. Le style vaut pour les alertes (antipatinage, coupure de l'antipatinage, répartition de freinage, MAP, Lift & Coast, Damage, Battery low, Low fuel, Engine off, Engine stall, bilan du tour). Les six drapeaux (jaune, bleu, vert, Full course yellow, rouge, damier) ont un seul design, identique dans les deux styles et repris des fichiers de design de l'équipe : une bande pleine de la couleur du drapeau, un pictogramme (mât et drapeau) à gauche, le titre à gauche à côté du pictogramme et le détail dessous, en noir (en blanc sur le drapeau rouge), et un damier aux deux extrémités pour le drapeau à damier. Dans la barre du haut, c'est exactement ce design ; aux autres emplacements, la même disposition est mise à l'échelle de la bande.
+
+En style « Contour », le bilan du tour prend un design dédié : une carte sombre au contour fin, le bandeau (position, dernier tour, écart au meilleur de la session, meilleur tour personnel, meilleur de la session), le grand écart du dernier tour, l'écart du dernier tour au meilleur personnel et les quatre valeurs d'énergie. le titre « LAP n » (le tour qui vient d'être fini), les trois cartes de secteurs (le temps du secteur au dernier tour, vert « PB » quand c'est ton meilleur de ce secteur, sinon rouge avec l'écart). Le « BEST » violet des cartes de secteurs n'est pas dessiné : le jeu ne donne pas le meilleur secteur de la session. L'aperçu du Studio de ce bilan suit le style des alertes : le design d'origine en « Ambitious », le design Contour en « Contour ».
+3. Pour chaque alerte et drapeau, un **interrupteur** et, sauf pour les drapeaux, une **couleur**.
+4. Clique une alerte pour la voir dans l'aperçu, puis clique son texte : tu règles la taille (8 à 200 pixels ; vide pour la taille d'origine) et, pour les textes qui ne viennent pas du jeu, le texte. Les alertes de réglage (antipatinage, coupure de l'antipatinage, répartition de freinage, MAP) n'affichent que le nom et la valeur, sauf en plein écran.
+5. **Tester une alerte** : elle s'affiche aussi sur le volant, 15 secondes au plus. Elle s'arrête quand tu quittes l'onglet ou quand tu roules.
 
 À savoir : une ligne plus large que son cadre est coupée ; une alerte qui dure (carburant bas, batterie faible) masque le bilan du tour ; l'aperçu montre le bilan du tour en haut même avec « En bas ».
 
@@ -101,9 +122,10 @@ Onglet **Alertes**.
 
 Dans l'onglet **Identité**.
 
-1. **Fond de l'écran** : « Choisir une image » ou « Rétablir le fond d'origine ».
-2. **Logo de l'écran** : « Choisir une image » ou « Rétablir le logo d'origine ».
-3. Sur l'écran **Veille**, fais glisser le logo dans l'aperçu ; la poignée en bas à droite change sa taille.
+1. **Fond de l'écran** : choisis **Image** ou **Couleur**. Pour une image : « Choisir une image » ; « Retirer » apparaît quand une image est utilisée. Pour une couleur : la pastille ouvre le choix de couleur ; « Réinitialiser » apparaît quand une couleur est utilisée.
+2. Dessous, **Appliquer à** : les écrans cochés sont ceux qui recevront le prochain choix. Ouvrir un écran dans l'aperçu coche cet écran seul, plus les écrans qui montrent déjà la même image ou la même couleur. « Choisir une image » et le carré de couleur ne changent que les écrans cochés ; les autres écrans gardent leur image ou leur couleur, chaque écran peut donc avoir la sienne. Le fichier utilisé par l'écran montré s'affiche à côté des boutons (rien s'il n'en a pas en propre) ; tout écran qui a un fond montre un point après son nom et son nom de fichier, coché ou non. Cocher un écran lui donne l'image ou la couleur de l'écran montré (s'il en a une) ; décocher un écran lui rend son fond d'origine. « Retirer » et « Réinitialiser » rendent le fond d'origine aux écrans cochés qui l'utilisaient. Un clic sur le fond de l'aperçu ouvre ce bloc.
+3. **Logo de l'écran** : « Choisir une image » ou « Rétablir le logo d'origine ».
+4. Sur l'écran **Veille**, fais glisser le logo dans l'aperçu ; la poignée en bas à droite change sa taille.
 
 Formats acceptés : PNG ou JPEG, 10 Mo au maximum, 4096 pixels au maximum de chaque côté.
 
@@ -146,6 +168,25 @@ Supprimer un volant supprime ses profils, après une copie de sécurité.
 **Importer** : « Importer un fichier ». Si des profils ont déjà des réglages, le plugin demande quoi faire : « Ignorer », « Remplacer » ou « Renommer » (garder les deux). Tes réglages précédents sont sauvegardés avant.
 
 Les conflits à l'import et l'import après une désinstallation complète n'ont pas encore été essayés.
+
+## Le menu du volant <a id="studio-menu"></a>
+
+Le menu (« Ambitious Menu ») s'affiche sur le volant avec le bouton « Ouvrir ou fermer le menu ». Il a six pages : Session, Carburant, Pneus, Électronique, Pitstop et Dash. Il affiche les vraies valeurs de LMU. Session apparaît quand une session est détectée ; Carburant, Pneus, Électronique et Pitstop quand la voiture est démarrée (moteur allumé). Sinon la page dit « Informations en attente, aucune session démarrée » ou « Informations en attente, véhicule non démarré ». Dash est toujours disponible. Électronique est en lecture seule. Sur Pitstop, tu règles depuis le volant l'énergie virtuelle, le fuel ratio, les pneus, l'aéro, les pressions, les conduits, les freins et les réparations : le changement est fait dans le jeu, comme au menu des stands, y compris en roulant et en ligne. Il passe par l'interface locale du jeu, qui n'est pas documentée : une mise à jour de LMU peut le casser.
+
+Il se parcourt à deux niveaux. Sur les menus, on choisit la page ; on entre dans ses réglages avec OK. Dans les réglages, on choisit la ligne et on change sa valeur avec gauche, droite ou OK. « Retour » revient des réglages aux menus. Il ne ferme jamais le menu : seul le bouton « Ouvrir ou fermer le menu » le fait (la ligne « Ouvrir l'écran » de la page Dash le ferme aussi, pour montrer l'écran). Les pages Session et Pneus n'ont rien à régler. Le menu rouvre là où on l'a quitté.
+
+| Présentation | Choisir la page | Entrer | Revenir aux menus |
+|---|---|---|---|
+| « Menus sur le côté » | Haut, bas | Droite ou OK | Retour |
+| « Menus en haut (style MFD) » | Gauche, droite | Bas ou OK | Retour, ou Haut sur la première ligne |
+
+Dans le Studio, choisis l'écran **Menu** dans le sélecteur d'écran, puis l'onglet « Dashboard » :
+
+- « Disposition » : les deux présentations ;
+- « Apparence » : quatre couleurs (accent, fond de la barre de menus, fond des réglages, texte) et deux tailles (texte des lignes, titre). Les couleurs suivent la palette de l'écran Menu (onglet Thèmes, comme sur les autres écrans), qui suit elle-même le thème général, tant que tu n'en choisis pas une ici ; « Origine » revient à cette palette ou à la taille par défaut ;
+- « Tout rétablir… » remet, sur cet écran, toutes les apparences du menu au thème, sans toucher à la disposition ni aux autres écrans.
+
+Ces réglages font partie du profil : ils sont exportés et importés avec lui.
 
 ## Les écrans du dashboard <a id="personnalisation-ecrans"></a>
 

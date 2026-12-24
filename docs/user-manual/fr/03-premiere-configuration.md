@@ -27,7 +27,8 @@ Il suppose que le plugin est installé et activé : voir [Installation](02-insta
 1. La première étape de l'assistant liste Le Mans Ultimate, SimHub, le plugin et NeoRed LMU Data.
 2. Le jeu n'est pas obligatoire à ce moment : « Lancez le jeu pour le détecter » ne bloque pas.
 3. Si NeoRed est absent, clique sur « Installer » et confirme. Voir [Installer le plugin dont dépend le dashboard](02-installation.md#installation-dependances).
-4. Clique sur « Continuer ».
+4. La ligne « Plugin mémoire partagée » dit si le plugin de LMU est là. « Installer » ou « Activer » demande ta confirmation, jeu fermé, puis copie le fichier fourni par SimHub et ajoute son entrée dans la configuration du jeu (une copie de celle-ci est gardée). Ce plugin ne bloque pas l'assistant.
+5. Clique sur « Continuer ».
 
 ## Étape 3 : installer le dashboard <a id="config-installer"></a>
 

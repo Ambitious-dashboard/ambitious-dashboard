@@ -13,7 +13,7 @@ Free sim racing dashboard for SimHub: a plugin and a dashboard for wheels with a
 
 ## Download <a id="telecharger"></a>
 
-**[Windows installer 0.5.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.1/AmbitiousDashboard-0.5.1-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.1/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.1)
+**[Windows installer 0.5.3](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.3/AmbitiousDashboard-0.5.3-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.3/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.3)
 
 The dashboard is included in the plugin: its assistant installs the one that matches your screen (854×480, 800×480, 1024×600, 1280×400, 480×480 or 800×800).
 
@@ -29,6 +29,19 @@ The dashboard is included in the plugin: its assistant installs the one that mat
 1. Run the installer and point it to the SimHub folder. If SimHub is open, the installer asks before closing it.
 2. Open SimHub and enable Ambitious Dashboard and NeoRed in “Add/remove features”.
 3. Follow the Ambitious Dashboard assistant (dependencies, screen format, dashboard), then assign the dashboard to your wheel in SimHub.
+
+## New in 0.5.3 <a id="nouveautes-053"></a>
+
+- **Composable bars**: choose the top and bottom widgets, click a tile to change its content, colours and size. New Classic layout by default; no more Identity tab (click the name, number or logo).
+- **Startup assistant**: import a profile or create your look, and the dashboard installs itself.
+- **New installer and uninstaller**: keep or delete your data.
+
+## New in 0.5.2 <a id="nouveautes-052"></a>
+
+- **Ambitious Menu**: it shows the real LMU values. On Pitstop you change virtual energy, fuel ratio, tyres, aero, pressures, ducts, brakes and repairs from the wheel; Electronics stays read only.
+- **LMU shared memory plugin**: the assistant installs and enables it after you confirm. The Installation page has one card per element.
+- **Dashboard**: Compact centre layout, tiles editable one by one, Tyres widget in five styles, alerts in Contour style, six flags redone, background per screen, palette on every screen, My themes, class profile in the header with Sync with Default.
+- **Updating**: AmbitiousUpdater forces SimHub to close when it does not close by itself.
 
 ## New in 0.5.1 <a id="nouveautes-051"></a>
 

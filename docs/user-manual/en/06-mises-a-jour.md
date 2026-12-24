@@ -94,7 +94,7 @@ After an update, the plugin keeps a copy of the previous version on your PC. The
 The update assistant keeps a safety copy of the replaced files. After SimHub restarts, it waits about 2 minutes for the new version to signal that it started properly.
 
 - If it does: "Update done: the new version started correctly."
-- If not, the assistant closes SimHub (without forcing it), puts the previous files back and restarts SimHub. When you reopen, the page says: "The new version did not start correctly. The previous version was put back automatically." The **Open the copies folder** button helps.
+- If not, the assistant first asks SimHub to close, and forces it to quit only if it does not respond; then it puts the previous files back and restarts SimHub. When you reopen, the page says: "The new version did not start correctly. The previous version was put back automatically." The **Open the copies folder** button helps.
 - If SimHub cannot be closed: "Close SimHub, then put the previous version back"; the badge is "Recovery needed" and the **Put the previous version back** button is offered.
 - If an update was interrupted (power cut, forced shutdown), the page detects it and offers the same recovery.
 

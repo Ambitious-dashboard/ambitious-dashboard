@@ -27,7 +27,8 @@ It assumes the plugin is installed and enabled: see [Installation](02-installati
 1. The first step of the assistant lists Le Mans Ultimate, SimHub, the plugin and NeoRed LMU Data.
 2. The game is not required at this point: "Start the game to detect it" does not block you.
 3. If NeoRed is missing, click "Install" and confirm. See [Install the plugin the dashboard depends on](02-installation.md#installation-dependances).
-4. Click "Continue".
+4. The "Shared memory plugin" line says whether the LMU plugin is there. "Install" or "Enable" asks for your confirmation, with the game closed, then copies the file that SimHub provides and adds its entry to the game configuration (a copy of it is kept). This plugin does not block the assistant.
+5. Click "Continue".
 
 ## Step 3: install the dashboard <a id="config-installer"></a>
 

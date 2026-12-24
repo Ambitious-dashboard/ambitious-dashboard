@@ -6,6 +6,23 @@ Ce fichier liste les changements qui comptent pour un pilote. Les versions publi
 
 ### Versions publiées <a id="publiees"></a>
 
+#### 0.5.3 <a id="v053"></a>
+
+- **Barres composables** : choisis les widgets du haut et du bas, clique sur une tuile pour changer son contenu, ses couleurs et sa taille. Nouvelle disposition Classic par défaut (l'ancienne devient Alternative).
+- **Studio** : plus d'onglet Identity, un clic sur le nom, le numéro ou le logo les modifie. Tailles de texte en pixels. Catégorie NASCAR reconnue.
+- **Assistant de démarrage** : importer un profil ou créer son look, le dashboard s'installe seul.
+- **Installeur et désinstalleur refaits** : garder ou supprimer tes données.
+- **Corrections** : Pneus, barre du haut, Pit limiter et écran Race plus lisibles.
+- Le dashboard prend le numéro du plugin (0.5.3). L'import depuis Studio > Profiles peut être incomplet : importe depuis l'assistant.
+
+#### 0.5.2 <a id="v052"></a>
+
+- **Ambitious Menu** : vraies valeurs de LMU ; sur Pitstop, tu règles énergie virtuelle, fuel ratio, pneus, aéro, pressions, conduits, freins et réparations depuis le volant. Electronics reste en lecture seule.
+- **Plugin mémoire partagée de LMU** : l'assistant l'installe et l'active après confirmation. Page Installation : une carte par élément.
+- **Dashboard** : disposition Centre compact, tuiles réglables (libellé, couleurs, fond, contour), widget Pneus en cinq styles, style d'alerte Contour, six drapeaux refaits, fond d'écran par écran, palette sur tous les écrans, Mes thèmes, profil de classe dans l'en-tête avec Synchro avec Default.
+- **Updater** : AmbitiousUpdater force la fermeture de SimHub quand elle ne se fait pas seule.
+- Le dashboard prend le numéro du plugin (0.5.2). Seul le 854×480 a été essayé sur un volant ; la mise à jour réelle depuis la 0.5.1 n'a pas été essayée.
+
 #### 0.5.1 <a id="v051"></a>
 
 - **Boutons** : un bouton mappé sur Course, Relatif, écran suivant, précédent ou maître change enfin l'écran affiché sur le volant (le défaut datait de la 0.4.2).
@@ -84,6 +101,23 @@ Ces limites sont celles de la série 0.3, qui n'a pas été publiée comme versi
 This file lists the changes that matter to a driver. Published versions come first, newest to oldest; the earlier 0.3 series is kept below. The full notes of each version are on the [releases page](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
 
 ### Published versions <a id="publiees-en"></a>
+
+#### 0.5.3 <a id="v053-en"></a>
+
+- **Composable bars**: choose the top and bottom widgets, click a tile to change its content, colours and size. New Classic layout by default (the previous one becomes Alternative).
+- **Studio**: no more Identity tab, one click on the name, number or logo edits them. Text sizes in pixels. NASCAR category recognised.
+- **Startup assistant**: import a profile or create your look, and the dashboard installs itself.
+- **New installer and uninstaller**: keep or delete your data.
+- **Fixes**: Tyres, top bar, Pit limiter and Race screen are easier to read.
+- The dashboard takes the plugin's number (0.5.3). Importing from Studio > Profiles may be incomplete: import from the assistant.
+
+#### 0.5.2 <a id="v052-en"></a>
+
+- **Ambitious Menu**: real LMU values; on Pitstop you change virtual energy, fuel ratio, tyres, aero, pressures, ducts, brakes and repairs from the wheel. Electronics stays read only.
+- **LMU shared memory plugin**: the assistant installs and enables it after confirmation. Installation page: one card per element.
+- **Dashboard**: Compact centre layout, editable tiles (label, colours, fill, contour), Tyres widget in five styles, Contour alert style, six flags redone, background per screen, palette on every screen, My themes, class profile in the header with Sync with Default.
+- **Updater**: AmbitiousUpdater forces SimHub to close when it does not close by itself.
+- The dashboard takes the plugin's number (0.5.2). Only 854×480 has been tried on a wheel; the real update from 0.5.1 has not been tried.
 
 #### 0.5.1 <a id="v051-en"></a>
 

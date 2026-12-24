@@ -13,7 +13,7 @@ Dashboard simracing gratuit pour SimHub : un plugin et un dashboard pour les vol
 
 ## Télécharger <a id="telecharger"></a>
 
-**[Installeur Windows 0.5.1](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.1/AmbitiousDashboard-0.5.1-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.1/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.1)
+**[Installeur Windows 0.5.3](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.3/AmbitiousDashboard-0.5.3-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.3/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.3)
 
 Le dashboard est inclus dans le plugin : son assistant installe celui qui correspond à ton écran (854×480, 800×480, 1024×600, 1280×400, 480×480 ou 800×800).
 
@@ -29,6 +29,19 @@ Le dashboard est inclus dans le plugin : son assistant installe celui qui corres
 1. Lance l’installeur et indique le dossier de SimHub. Si SimHub est ouvert, l’installeur te demande l’autorisation de le fermer.
 2. Ouvre SimHub et active Ambitious Dashboard et NeoRed dans « Add/remove features ».
 3. Suis l'Assistant d'Ambitious Dashboard (dépendances, format d'écran, dashboard), puis affecte le dashboard à ton volant dans SimHub.
+
+## Nouveautés de la 0.5.3 <a id="nouveautes-053"></a>
+
+- **Barres composables** : choisis les widgets du haut et du bas, clique sur une tuile pour changer son contenu, ses couleurs et sa taille. Nouvelle disposition Classic par défaut ; plus d'onglet Identity (clique sur le nom, le numéro ou le logo).
+- **Assistant de démarrage** : importe un profil ou crée ton look, le dashboard s'installe tout seul.
+- **Nouvel installeur et nouveau désinstalleur** : garder ou supprimer tes données.
+
+## Nouveautés de la 0.5.2 <a id="nouveautes-052"></a>
+
+- **Ambitious Menu** : il affiche les vraies valeurs de LMU. Sur Pitstop, tu règles depuis le volant énergie virtuelle, fuel ratio, pneus, aéro, pressions, conduits, freins et réparations ; Electronics reste en lecture seule.
+- **Plugin mémoire partagée de LMU** : l'assistant l'installe et l'active après ta confirmation. La page Installation a une carte par élément.
+- **Dashboard** : disposition Centre compact, tuiles réglables une à une, widget Pneus en cinq styles, alertes en style Contour, six drapeaux refaits, fond d'écran par écran, palette sur tous les écrans, Mes thèmes, profil de classe dans l'en-tête avec Synchro avec Default.
+- **Mise à jour** : AmbitiousUpdater force la fermeture de SimHub quand elle ne se fait pas seule.
 
 ## Nouveautés de la 0.5.1 <a id="nouveautes-051"></a>
 

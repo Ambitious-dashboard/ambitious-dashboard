@@ -102,7 +102,7 @@ Un aperçu dessiné montre l'écran que tu règles, à la résolution du volant 
 
 | Onglet | Ce qu'on y règle |
 |---|---|
-| Dashboard | Le profil de classe, la disposition, le widget de chaque zone, l'apparence des zones, la barre du haut, les éléments un par un |
+| Dashboard | La disposition, le widget de chaque zone, l'apparence des zones, la barre du haut, les éléments un par un |
 | Thèmes | Le thème général et la palette de l'écran |
 | Alertes | L'emplacement des alertes, leur activation, leur couleur, leur texte et sa taille, l'alerte de test |
 | Identité | Nom, numéro, affichage du nom, fond et logo de l'écran |
@@ -146,7 +146,7 @@ Un menu à gauche propose deux entrées : « Actions » et « Touches virtuelles
 | « Écrans » | Course (avec le badge « Affiché » tant qu'elle est sur le volant) et Relatif |
 | « Navigation entre écrans » | « Écran de dash suivant », « Écran de dash précédent », « Retour à l'écran maître », « Fermer l'alerte affichée », puis le réglage « Écran maître » |
 | « Ambitious Menu » | « Ouvrir ou fermer le menu », puis une ligne par page du menu : Session, Carburant, Pneus, Électronique, Pitstop, Dash |
-| « Navigation du menu » | Haut, bas, gauche, droite, valider, retour. Un bouton par ligne pilote le menu affiché sur le dashboard (retour le ferme) |
+| « Navigation du menu » | Haut, bas, gauche, droite, valider, retour. Un bouton par ligne pilote le menu affiché sur le dashboard (voir [Le menu du volant](05-personnalisation.md#studio-menu)) |
 
 Le type d'appui (court, long, maintenu…) se choisit dans le sélecteur de SimHub quand tu cliques sur « Click to configure » : la page n'a plus de colonne d'appui court ou long. « Touches virtuelles » indique seulement que la fonction est prévue dans une prochaine version.
 
@@ -243,7 +243,7 @@ Une règle dit : « si la voiture correspond à ce motif, utilise ce profil ».
 ### À quoi sert cette page <a id="install-role"></a>
 
 La section Installation de Réglages installe le dashboard dans SimHub.
-Elle vérifie aussi ce dont il dépend : SimHub et NeoRed LMU Data Plugin.
+Elle vérifie aussi ce dont il dépend : SimHub, NeoRed LMU Data Plugin et le plugin mémoire partagée de LMU. Chaque élément a sa carte ; le bouton de l'action à faire est plein, les autres sont en contour.
 
 ### Ce que tu vois <a id="install-voir"></a>
 
@@ -255,6 +255,7 @@ Elle vérifie aussi ce dont il dépend : SimHub et NeoRed LMU Data Plugin.
 |---|---|
 | « Ambitious Dashboard » | La version, l'état, l'« Emplacement » (`DashTemplates\Ambitious Dashboard 0.5.0 854x480` par exemple) et « Fichiers vérifiés » |
 | « NeoRed LMU Data Plugin » | Absent, Présent, Version insuffisante ou Inconnu ; auteur Haagel et page officielle |
+| « Plugin mémoire partagée » | Absent, Présent ou Désactivé, avec « Installer » ou « Activer » (confirmation, jeu fermé) |
 | « SimHub » | Compatible ou À vérifier, version détectée, dossier `DashTemplates`, droit d'écriture |
 
 ### Les boutons <a id="install-boutons"></a>
@@ -378,7 +379,7 @@ La section « Reset » de Réglages remet Ambitious Dashboard à l'état d'usine
 Avant de commencer, sauvegarde si tu veux garder tes réglages : Studio, Profiles, Export, ou copie le dossier de données (le bouton « Ouvrir le dossier de données » l'ouvre). Une sauvegarde automatique est aussi faite avant tout effacement, dans `%LocalAppData%\AmbitiousDashboard-reset-backup\<date>\`. Seule la dernière est gardée.
 
 1. Clique sur « Réinitialiser… », lis la fenêtre et coche la case de confirmation.
-2. Clique sur « Réinitialiser et fermer SimHub ». SimHub se ferme, puis AmbitiousUpdater sauvegarde, efface, cherche une nouvelle version et relance SimHub (environ une minute).
+2. Clique sur « Réinitialiser et fermer SimHub ». SimHub se ferme (AmbitiousUpdater le force à quitter s'il ne se ferme pas), puis AmbitiousUpdater sauvegarde, efface, cherche une nouvelle version et relance SimHub (environ une minute).
 3. Si une nouvelle version existe, choisis « Installer » ou « Continuer avec la version actuelle ».
 4. Au redémarrage, l'assistant du premier lancement affiche le résultat et l'emplacement de la sauvegarde.
 
