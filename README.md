@@ -13,7 +13,7 @@ Dashboard simracing gratuit pour SimHub : un plugin et un dashboard pour les vol
 
 ## Télécharger <a id="telecharger"></a>
 
-**[Installeur Windows 0.5.3](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.3/AmbitiousDashboard-0.5.3-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.3/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.3)
+**[Installeur Windows 0.5.4](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.4/AmbitiousDashboard-0.5.4-setup.exe)** · [Sommes SHA-256](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.4/SHA256SUMS.txt) · [Notes de version](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.4)
 
 Le dashboard est inclus dans le plugin : son assistant installe celui qui correspond à ton écran (854×480, 800×480, 1024×600, 1280×400, 480×480 ou 800×800).
 
@@ -29,6 +29,14 @@ Le dashboard est inclus dans le plugin : son assistant installe celui qui corres
 1. Lance l’installeur et indique le dossier de SimHub. Si SimHub est ouvert, l’installeur te demande l’autorisation de le fermer.
 2. Ouvre SimHub et active Ambitious Dashboard et NeoRed dans « Add/remove features ».
 3. Suis l'Assistant d'Ambitious Dashboard (dépendances, format d'écran, dashboard), puis affecte le dashboard à ton volant dans SimHub.
+
+## Nouveautés de la 0.5.4 <a id="nouveautes-054"></a>
+
+- **Carburant** : calcul plus fiable (litres et énergie virtuelle), page plus lisible, avertissement si un tour de plus ne passerait pas.
+- **Bloc central** : cinq styles au choix, fonctions intégrées, trois apparences de batterie. L'Ancien modèle de la 0.5.3 reste disponible.
+- **Thèmes et alertes** : contours, fonds de tuile et menu suivent le thème ; Lap review lisible avec tous les thèmes ; durée d'affichage des alertes réglable ; la police Roboto Condensed s'installe toute seule.
+- **Volants et barres** : volants renommables, barre du haut plus grande, widgets à déplacer ou retirer, menus Commandes et Affichage.
+- **Assistant et mises à jour** : nom et numéro du pilote, import d'un profil avec une simple confirmation, bêtas proposées sur le canal Bêta.
 
 ## Nouveautés de la 0.5.3 <a id="nouveautes-053"></a>
 
@@ -76,10 +84,6 @@ Le dashboard est inclus dans le plugin : son assistant installe celui qui corres
 
 *Studio : où s’affichent les alertes, et lesquelles*
 
-![Studio, onglet Identité : nom, numéro, fond et logo](docs/user-manual/img/studio-identity-fr.png)
-
-*Studio : identité du pilote (nom de démonstration)*
-
 ![Studio, onglet Profils : mes volants et leurs profils](docs/user-manual/img/studio-profiles-fr.png)
 
 *Studio : mes volants et leurs profils, export et import*
@@ -114,7 +118,7 @@ Après une mise à jour depuis la 0.4.2, repasse par **Réglages → Installatio
 
 - Seul le format 854×480 a été essayé sur un volant ; les cinq autres ne le sont pas.
 - La reconnaissance des catégories LMP2, LMP3, LMGT3 et NASCAR reste à vérifier en jeu.
-- La nouvelle page Boutons, le Reset et la mise à jour depuis la 0.5.0 restent à vérifier en conditions réelles.
+- La page Carburant, le calcul de fin de course et l'animation de la batterie restent à vérifier en course réelle.
 
 ## Manuels <a id="manuels"></a>
 

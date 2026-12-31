@@ -27,7 +27,7 @@ A banner says: "Try again after restarting SimHub."
 
 - Restart SimHub and see whether the banner goes away.
 - Otherwise, find the plugin log (see [Log](#depannage-journal)) and attach it to your report.
-- On the Buttons page, the same situation looks like this: "Initialization failed: this part of the plugin could not start."
+- On the Controls page, the same situation looks like this: "Initialization failed: this part of the plugin could not start."
 
 ### A page is empty <a id="depannage-page-vide"></a>
 

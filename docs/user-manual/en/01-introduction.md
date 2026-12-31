@@ -33,10 +33,10 @@ It lets you map your wheel's buttons.
 
 ## Where the product stands <a id="introduction-etat"></a>
 
-This manual describes version 0.5.0. Read this section before relying on a feature.
+This manual describes version 0.5.4. Read this section before relying on a feature. The captures date from 0.5.0, 0.5.1 or later depending on the page: a screen may have changed a little since.
 
 - On a wheel, only the 854×480 size has been tried. The other five resolutions are checked on captures only.
-- Updating from an installed 0.4.2, and installing or repairing with the new dashboards, have not been tried.
+- Updating from 0.5.3 to 0.5.4 through the Beta channel has been tried. The Fuel page, the end-of-race calculation and the battery animation still have to be checked in a real race.
 - The dashboard pictures are previews drawn by the Studio. No photo or capture of a real wheel is in this manual.
 - The "to be proven in acceptance testing" mention flags a feature whose test is not recorded in this manual. The [Functions and statuses](91-fonctions-statuts.md#fonctions-statuts) table predates 0.5.0: it may still say "to be proven" for a feature already tried.
 
@@ -63,7 +63,7 @@ They are described one by one in [The plugin pages](04-pages.md#pages).
 | Page | What it is for | Detail |
 |---|---|---|
 | Assistant | The first start, in four steps | [Assistant](04-pages.md#page-assistant) |
-| Studio | Layout, themes, alerts, identity, profiles | [Studio](04-pages.md#page-studio) |
-| Buttons | Choose what each button of your wheel does | [Buttons](04-pages.md#page-buttons) |
+| Studio | Layout, themes, alerts, profiles | [Studio](04-pages.md#page-studio) |
+| Controls | Choose what each button of your wheel does | [Controls](04-pages.md#page-buttons) |
 | Car | The rules that link a car to a profile | [Car](04-pages.md#page-vehicle) |
 | Settings | Installation, Updates and Languages sections | [Installation](04-pages.md#page-install), [Updates](04-pages.md#page-updates), [Settings](04-pages.md#page-settings) |

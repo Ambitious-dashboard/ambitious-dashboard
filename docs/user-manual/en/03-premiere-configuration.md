@@ -9,10 +9,10 @@ It assumes the plugin is installed and enabled: see [Installation](02-installati
 |---|---|---|
 | 1 | Open the plugin in SimHub | SimHub's left menu |
 | 2 | Check SimHub and the plugin the dashboard depends on | Assistant, step 1 |
-| 3 | Declare your wheel's screen and install the dashboard | Assistant, steps 2 and 3 |
+| 3 | Declare your wheel's screen and install the dashboard | Assistant, steps 2 to 4 |
 | 4 | Assign the dashboard to your device | SimHub, "Devices" screen |
 | 5 | Start the game and check the display | Le Mans Ultimate |
-| 6 | Map your wheel's buttons | Buttons page |
+| 6 | Map your wheel's buttons | Controls page |
 | 7 | Customize (optional) | Studio page |
 
 ## Step 1: open the plugin <a id="config-ouvrir"></a>
@@ -74,14 +74,14 @@ Note:
 The rule is "one screen = one button".
 The mapping is done in SimHub, in "Controls and events".
 
-1. Open the [Buttons](04-pages.md#page-buttons) page.
+1. Open the [Controls](04-pages.md#page-buttons) page.
 2. On each row, note the name of the action.
 3. In SimHub, open "Controls and events".
 4. Choose a button of your wheel, then the Ambitious action you want.
 5. To use a keyboard key, turn the keyboard controls on first. They are off by default in SimHub.
-6. Come back to the Buttons page. The current screen and the last action follow every press.
+6. Come back to the Controls page. The current screen and the last action follow every press.
 
-The detail is in [Buttons](04-pages.md#page-buttons).
+The detail is in [Controls](04-pages.md#page-buttons).
 
 ## Step 7: customize (optional) <a id="config-personnaliser"></a>
 
@@ -90,7 +90,7 @@ Nothing is applied until you click "Save".
 You can always go back to the original setting.
 
 1. Open the [Studio](04-pages.md#page-studio) page.
-2. In "Identity", enter your name and number (the dashboard ships with "Ambitious" and number 1).
+2. Click your name or number in the preview and enter them (the dashboard ships with "Ambitious" and number 1). The assistant already asked for them at the "Who is driving?" step.
 3. In "Themes", choose a theme.
 4. Click "Save".
 

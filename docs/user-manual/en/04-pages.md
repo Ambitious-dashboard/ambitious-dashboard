@@ -13,7 +13,7 @@ The header shows the logo, the name "Ambitious Dashboard" and the version number
 
 ### The tab bar <a id="cadre-onglets"></a>
 
-The tabs are: Studio, Buttons, Car, Settings. An "Assistant" tab is added first while a first-start step is missing.
+The tabs are: Studio, Controls, Car, Settings. An "Assistant" tab is added first while a first-start step is missing.
 The plugin opens on the Studio. When the window is narrow, two arrows scroll the tabs.
 
 | Key | Effect |
@@ -54,8 +54,9 @@ It comes back if NeoRed is missing, or if the dashboard is missing, old or damag
 |---|---|
 | 1. Dependencies | Le Mans Ultimate, SimHub, the plugin and NeoRed LMU Data |
 | 2. Wheel screen | The screen resolution, an optional name, several wheels possible |
-| 3. Dashboard | The dashboard state and its installation |
-| 4. End | Access to the Studio |
+| 3. Look | The look of the dashboard (layout, alert style); the dashboard installs with these choices |
+| 4. Driver | The driver's name (40 characters) and number (4 characters), with a preview of the Idle screen. After a profile import, the fields are already filled |
+| 5. End | Access to the Studio |
 
 The formats offered at step 2 are 800×480, 854×480, 1024×600, 1280×400, 480×480 (square or round) and "Other screen".
 If several SimHub screens can match a wheel, the plugin asks "Which screen is the one of this wheel?" ("Link" or "Later").
@@ -82,31 +83,30 @@ If several SimHub screens can match a wheel, the plugin asks "Which screen is th
 
 ### What this page is for <a id="studio-role"></a>
 
-The Studio sets the dashboard: layout, theme, alerts, identity, and manages your profiles.
+The Studio sets the dashboard: layout, theme, alerts, and manages your profiles.
 A drawn preview shows the screen you are setting, in the resolution of the chosen wheel and with the dashboard version.
 
 ### What you see <a id="studio-voir"></a>
 
-![Capture of the Studio, Dashboard tab: layout and selected zone](../img/studio-dashboard-en.png)
+![Capture of the Studio, Display tab: layout and selected zone](../img/studio-dashboard-en.png)
 
-*Studio, Dashboard tab: capture in SimHub (0.5.0), with no game running. The preview is drawn by the Studio with example values, it is not a rendering of the wheel.*
+*Studio, Display tab: capture in SimHub (0.5.0), with no game running. The preview is drawn by the Studio with example values, it is not a rendering of the wheel.*
 
 | Area | Content |
 |---|---|
 | Above the preview | The "Wheel" menu (choose or add a wheel) and the "Screen" menu (Screens, Flags, Alerts, Others) |
 | On the left | The preview. A click on a zone or an element opens its settings on the right |
-| On the right | Five tabs: "Dashboard", "Themes", "Alerts", "Identity", "Profiles" |
+| On the right | Four tabs: "Display", "Themes", "Alerts", "Profiles". The name, number and logo are changed with a click in the preview |
 | Action bar | "Undo", "Redo", "Reset all…", "Cancel", "Save" |
 
 ### The Studio tabs <a id="studio-boutons"></a>
 
 | Tab | What you set there |
 |---|---|
-| Dashboard | The layout, the widget of each zone, the zone appearance, the top bar, elements one by one |
+| Display | The layout, the widget of each zone (including the central block style), the zone appearance, the top bar, elements one by one |
 | Themes | The general theme and the screen palette |
-| Alerts | Where alerts show, on or off, colour, text and size, the test alert |
-| Identity | Name, number, name display, screen background and logo |
-| Profiles | "My Wheels" and their profiles: new, rename, duplicate, delete, export, import, copy |
+| Alerts | Where alerts show, on or off, colour, text and size, the display time, the test alert |
+| Profiles | "My Wheels" (add, rename, remove a wheel) and their profiles: new, rename, duplicate, delete, export, import, copy |
 
 ### States <a id="studio-etats"></a>
 
@@ -126,18 +126,18 @@ A drawn preview shows the screen you are setting, in the resolution of the chose
 - The effect of the settings on the five resolutions other than 854×480.
 - Two wheels of different resolutions, and the "Connected" state of a wheel.
 
-## Buttons <a id="page-buttons"></a>
+## Controls <a id="page-buttons"></a>
 
 ### What this page is for <a id="buttons-role"></a>
 
-The Buttons page says which button of your wheel does what.
+The Controls page says which button of your wheel does what.
 A menu on the left has two entries: "Actions" and "Virtual keys".
 
 ### What you see <a id="buttons-voir"></a>
 
-![Capture of the Buttons page (Actions tab)](../img/buttons-ok-en.png)
+![Capture of the Controls page (Actions tab)](../img/buttons-ok-en.png)
 
-*Buttons: capture in SimHub (0.5.1), Actions tab.*
+*Controls: capture in SimHub (0.5.1), Actions tab.*
 
 "Actions" is a flat list, like the SimHub controls: the name of the action on the left, SimHub's own "Button in SimHub" cell on the right ("Click to configure", or the button once it is mapped). The groups, in order:
 
@@ -212,7 +212,7 @@ A rule says: "if the car matches this pattern, use this profile".
 - Wildcards: `*` matches several characters, `?` matches one.
 - The topmost rule wins.
 - A car that no rule recognizes uses the default profile.
-- Five class rules are delivered: Hypercar, LMGT3, LMP2, LMP3 and Nascar.
+- Five class rules are delivered, with the class names the game sends: LMP3, LMP2, Hypercar, GT3 (LMGT3 profile) and Innovative (Nascar profile).
 
 ### Buttons <a id="vehicle-boutons"></a>
 
@@ -256,6 +256,7 @@ It also checks what it depends on: SimHub, NeoRed LMU Data Plugin and the LMU sh
 | "Ambitious Dashboard" | The version, the state, the "Location" (`DashTemplates\Ambitious Dashboard 0.5.0 854x480` for example) and "Files checked" |
 | "NeoRed LMU Data Plugin" | Absent, Present, Version too old or Unknown; author Haagel and official page |
 | "Shared memory plugin" | Absent, Present or Disabled, with "Install" or "Enable" (confirmation, game closed) |
+| "Roboto Condensed" | The dashboard font: "Present" or "Missing", with "Install" when it is missing. The plugin also installs it by itself when it starts, for your Windows account, without administrator rights |
 | "SimHub" | Compatible or To check, detected version, `DashTemplates` folder, write access |
 
 ### Buttons <a id="install-boutons"></a>

@@ -72,7 +72,7 @@ A checksum proves that a file is not damaged or truncated. It does not prove who
 2. Enable the entry "Ambitious Dashboard".
 3. Restart SimHub if SimHub asks you to.
 4. In SimHub's left menu, open the entry "Ambitious Dashboard".
-5. You should see the plugin header and its tabs: Studio, Buttons, Car, Settings, plus "Assistant" while a first-start step is missing. Installation, Updates and Languages are sections of Settings.
+5. You should see the plugin header and its tabs: Studio, Controls, Car, Settings, plus "Assistant" while a first-start step is missing. Installation, Updates and Languages are sections of Settings.
 6. The version number is shown at the top right, in the form "v…".
 
 If the interface does not appear, open [Troubleshooting](07-depannage.md#depannage).

@@ -13,7 +13,7 @@ L'en-tête montre le logo, le nom « Ambitious Dashboard » et le numéro de ver
 
 ### La barre d'onglets <a id="cadre-onglets"></a>
 
-Les onglets sont : Studio, Boutons, Voitures, Réglages. Un onglet « Assistant » s'ajoute en tête tant qu'une étape du premier démarrage manque.
+Les onglets sont : Studio, Commandes, Voitures, Réglages. Un onglet « Assistant » s'ajoute en tête tant qu'une étape du premier démarrage manque.
 Le plugin s'ouvre sur le Studio. Quand la fenêtre est étroite, deux flèches font défiler les onglets.
 
 | Touche | Effet |
@@ -54,8 +54,9 @@ Il revient si NeoRed manque, ou si le dashboard est absent, ancien ou abîmé.
 |---|---|
 | 1. Dépendances | Le Mans Ultimate, SimHub, le plugin et NeoRed LMU Data |
 | 2. Écran du volant | La résolution de l'écran, un nom facultatif, plusieurs volants possibles |
-| 3. Dashboard | L'état du dashboard et son installation |
-| 4. Fin | L'accès au Studio |
+| 3. Look | Le look du dashboard (disposition, style des alertes) ; le dashboard s'installe avec ces choix |
+| 4. Pilote | Le nom (40 caractères) et le numéro (4 caractères) du pilote, avec un aperçu de l'écran Veille. Après l'import d'un profil, les champs sont déjà remplis |
+| 5. Fin | L'accès au Studio |
 
 Les formats proposés à l'étape 2 sont 800×480, 854×480, 1024×600, 1280×400, 480×480 (carré ou rond) et « Autre écran ».
 Si plusieurs écrans de SimHub peuvent correspondre à un volant, le plugin demande « Quel écran est celui de ce volant ? » (« Associer » ou « Plus tard »).
@@ -82,31 +83,30 @@ Si plusieurs écrans de SimHub peuvent correspondre à un volant, le plugin dema
 
 ### À quoi sert cette page <a id="studio-role"></a>
 
-Le Studio règle le dashboard : disposition, thème, alertes, identité, et gère tes profils.
+Le Studio règle le dashboard : disposition, thème, alertes, et gère tes profils.
 Un aperçu dessiné montre l'écran que tu règles, à la résolution du volant choisi et avec la version du dashboard.
 
 ### Ce que tu vois <a id="studio-voir"></a>
 
-![Capture d’écran du Studio, onglet Dashboard : disposition et zone choisie](../img/studio-dashboard-fr.png)
+![Capture d’écran du Studio, onglet Affichage : disposition et zone choisie](../img/studio-dashboard-fr.png)
 
-*Studio, onglet Dashboard : capture dans SimHub (0.5.0), sans jeu lancé. L'aperçu est dessiné par le Studio avec des valeurs d'exemple, ce n'est pas un rendu du volant.*
+*Studio, onglet Affichage : capture dans SimHub (0.5.0), sans jeu lancé. L'aperçu est dessiné par le Studio avec des valeurs d'exemple, ce n'est pas un rendu du volant.*
 
 | Zone | Contenu |
 |---|---|
 | Au-dessus de l'aperçu | Le menu « Volant » (choisir ou ajouter un volant) et le menu « Écran » (Écrans, Drapeaux, Alertes, Autres) |
 | À gauche | L'aperçu. Un clic sur une zone ou un élément ouvre ses réglages à droite |
-| À droite | Cinq onglets : « Dashboard », « Thèmes », « Alertes », « Identité », « Profils » |
+| À droite | Quatre onglets : « Affichage », « Thèmes », « Alertes », « Profils ». Le nom, le numéro et le logo se changent d'un clic dans l'aperçu |
 | Barre d'actions | « Défaire », « Refaire », « Tout rétablir… », « Annuler », « Enregistrer » |
 
 ### Les onglets du Studio <a id="studio-boutons"></a>
 
 | Onglet | Ce qu'on y règle |
 |---|---|
-| Dashboard | La disposition, le widget de chaque zone, l'apparence des zones, la barre du haut, les éléments un par un |
+| Affichage | La disposition, le widget de chaque zone (dont le style du bloc central), l'apparence des zones, la barre du haut, les éléments un par un |
 | Thèmes | Le thème général et la palette de l'écran |
-| Alertes | L'emplacement des alertes, leur activation, leur couleur, leur texte et sa taille, l'alerte de test |
-| Identité | Nom, numéro, affichage du nom, fond et logo de l'écran |
-| Profils | « Mes volants » et leurs profils : créer, renommer, dupliquer, supprimer, exporter, importer, copier |
+| Alertes | L'emplacement des alertes, leur activation, leur couleur, leur texte et sa taille, la durée d'affichage, l'alerte de test |
+| Profils | « Mes volants » (ajouter, renommer, supprimer un volant) et leurs profils : créer, renommer, dupliquer, supprimer, exporter, importer, copier |
 
 ### Les états <a id="studio-etats"></a>
 
@@ -126,18 +126,18 @@ Un aperçu dessiné montre l'écran que tu règles, à la résolution du volant 
 - L'effet des réglages sur les cinq résolutions autres que 854×480.
 - Deux volants de résolutions différentes, et l'état « Connecté » d'un volant.
 
-## Boutons <a id="page-buttons"></a>
+## Commandes <a id="page-buttons"></a>
 
 ### À quoi sert cette page <a id="buttons-role"></a>
 
-La page Boutons dit quel bouton de ton volant fait quoi.
+La page Commandes dit quel bouton de ton volant fait quoi.
 Un menu à gauche propose deux entrées : « Actions » et « Touches virtuelles ».
 
 ### Ce que tu vois <a id="buttons-voir"></a>
 
-![Capture d’écran de la page Boutons (onglet Actions)](../img/buttons-ok-fr.png)
+![Capture d’écran de la page Commandes (onglet Actions)](../img/buttons-ok-fr.png)
 
-*Boutons : capture dans SimHub (0.5.1), onglet Actions.*
+*Commandes : capture dans SimHub (0.5.1), onglet Actions.*
 
 « Actions » est une liste plate, comme les contrôles de SimHub : le nom de l'action à gauche, la cellule « Button in SimHub » propre à SimHub à droite (« Click to configure », ou le bouton une fois associé). Les groupes, dans l'ordre :
 
@@ -212,7 +212,7 @@ Une règle dit : « si la voiture correspond à ce motif, utilise ce profil ».
 - Jokers : `*` remplace plusieurs caractères, `?` en remplace un.
 - La règle la plus haute gagne.
 - Une voiture qu'aucune règle ne reconnaît utilise le profil par défaut.
-- Cinq règles de classe sont livrées : Hypercar, LMGT3, LMP2, LMP3 et Nascar.
+- Cinq règles de classe sont livrées, avec les noms de classe envoyés par le jeu : LMP3, LMP2, Hypercar, GT3 (profil LMGT3) et Innovative (profil Nascar).
 
 ### Les boutons <a id="vehicle-boutons"></a>
 
@@ -256,6 +256,7 @@ Elle vérifie aussi ce dont il dépend : SimHub, NeoRed LMU Data Plugin et le pl
 | « Ambitious Dashboard » | La version, l'état, l'« Emplacement » (`DashTemplates\Ambitious Dashboard 0.5.0 854x480` par exemple) et « Fichiers vérifiés » |
 | « NeoRed LMU Data Plugin » | Absent, Présent, Version insuffisante ou Inconnu ; auteur Haagel et page officielle |
 | « Plugin mémoire partagée » | Absent, Présent ou Désactivé, avec « Installer » ou « Activer » (confirmation, jeu fermé) |
+| « Roboto Condensed » | La police du dashboard : « Présent » ou « Absent », avec « Installer » quand elle manque. Le plugin l'installe aussi seul à son démarrage, pour ton compte Windows, sans droits d'administrateur |
 | « SimHub » | Compatible ou À vérifier, version détectée, dossier `DashTemplates`, droit d'écriture |
 
 ### Les boutons <a id="install-boutons"></a>

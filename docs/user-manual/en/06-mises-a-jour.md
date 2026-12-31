@@ -12,7 +12,7 @@ Updates are in Settings, **Updates** section. The plugin accepts only the **sign
 - If the new version does not start, the previous version is put back automatically.
 - The plugin accepts only a **signed** update manifest: if the signature cannot be verified, nothing is downloaded.
 - You can go back to the previous version by hand. The return can restore the saved plugin and dashboard files.
-- **Pre-releases** (beta) are published on the releases page of the public repository, for manual download. The plugin's Beta channel falls back to Stable and says so while the manifest offers no beta.
+- **Pre-releases** (beta) are published on the releases page of the public repository. The plugin's Beta channel offers the latest beta when it is newer than the stable one; the Stable channel never offers it. With no beta published, the Beta channel falls back to Stable and says so.
 - The installer is published on the releases page. See [Installation](02-installation.md#installation-etat).
 
 ## What the page shows <a id="mises-a-jour-page"></a>
@@ -102,7 +102,7 @@ This protection is to be proven in acceptance testing; it is one of the function
 
 ## Stable and Beta channels <a id="mises-a-jour-canal"></a>
 
-The **Channel** setting offers **Stable** and **Beta**. The Beta channel offers trial versions, less proven; nothing installs without your agreement. When the published manifest has no beta, the page says: "No beta version is published. The stable channel result is shown." Pre-releases published on the releases page of the public repository are downloaded by hand. The chosen channel is kept after a restart.
+The **Channel** setting offers **Stable** and **Beta**. The Beta channel offers trial versions, less proven; nothing installs without your agreement. When the published manifest has no beta, the page says: "No beta version is published. The stable channel result is shown." A beta older than the stable version is never offered. The chosen channel is kept after a restart.
 
 ## Dependencies: NeoRed <a id="mises-a-jour-dependances"></a>
 

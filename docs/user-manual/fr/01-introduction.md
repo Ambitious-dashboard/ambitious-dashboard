@@ -33,10 +33,10 @@ Il te laisse associer les boutons de ton volant.
 
 ## Où en est le produit <a id="introduction-etat"></a>
 
-Ce manuel décrit la version 0.5.0. Lis cette section avant de te fier à une fonction.
+Ce manuel décrit la version 0.5.4. Lis cette section avant de te fier à une fonction. Les captures datent de la 0.5.0, 0.5.1 ou plus tard selon la page : un écran peut avoir un peu changé depuis.
 
 - Sur un volant, seul le format 854×480 a été essayé. Les cinq autres résolutions ne sont vérifiées que sur captures.
-- La mise à jour depuis une 0.4.2 installée, et l'installation ou la réparation avec les nouveaux dashboards, n'ont pas été essayées.
+- La mise à jour de la 0.5.3 vers la 0.5.4 par le canal Bêta a été essayée. La page Carburant, le calcul de fin de course et l'animation de la batterie restent à vérifier en course réelle.
 - Les images du dashboard sont des aperçus dessinés par le Studio. Aucune photo ni capture d'un volant réel n'est dans ce manuel.
 - La mention « à prouver en recette » signale une fonction dont l'essai n'est pas consigné dans ce manuel. Le tableau [Fonctions et statuts](91-fonctions-statuts.md#fonctions-statuts) date d'avant la 0.5.0 : il peut afficher « à prouver » pour une fonction déjà essayée.
 
@@ -63,7 +63,7 @@ Ils sont décrits un par un dans [Les pages du plugin](04-pages.md#pages).
 | Page | À quoi elle sert | Détail |
 |---|---|---|
 | Assistant | Le premier démarrage, en quatre étapes | [Assistant](04-pages.md#page-assistant) |
-| Studio | Disposition, thèmes, alertes, identité, profils | [Studio](04-pages.md#page-studio) |
-| Boutons | Choisir ce que fait chaque bouton de ton volant | [Boutons](04-pages.md#page-buttons) |
+| Studio | Disposition, thèmes, alertes, profils | [Studio](04-pages.md#page-studio) |
+| Commandes | Choisir ce que fait chaque bouton de ton volant | [Commandes](04-pages.md#page-buttons) |
 | Voitures | Les règles qui associent une voiture à un profil | [Voitures](04-pages.md#page-vehicle) |
 | Réglages | Sections Installation, Mises à jour et Langues | [Installation](04-pages.md#page-install), [Mises à jour](04-pages.md#page-updates), [Réglages](04-pages.md#page-settings) |

@@ -12,7 +12,7 @@ Les mises à jour se trouvent dans Réglages, section **Mises à jour**. Le plug
 - Si la nouvelle version ne démarre pas, la version précédente est remise automatiquement.
 - Le plugin n'accepte qu'un manifeste de mise à jour **signé** : si la signature ne peut pas être vérifiée, rien n'est téléchargé.
 - Tu peux revenir à la version précédente à la main. Le retour peut restaurer les fichiers sauvegardés du plugin et du dashboard.
-- Les **préversions** (bêta) sont publiées sur la page des versions du dépôt public, à télécharger à la main. Le canal Bêta du plugin se replie sur Stable et l'indique tant que le manifeste ne propose pas de bêta.
+- Les **préversions** (bêta) sont publiées sur la page des versions du dépôt public. Le canal Bêta du plugin propose la dernière bêta quand elle est plus récente que la stable ; le canal Stable ne la propose jamais. Sans bêta publiée, le canal Bêta se replie sur Stable et l'indique.
 - L'installeur est publié sur la page des versions. Voir [Installation](02-installation.md#installation-etat).
 
 ## Ce que la page affiche <a id="mises-a-jour-page"></a>
@@ -102,7 +102,7 @@ Cette protection est à prouver en recette ; c'est l'une des fonctions que la re
 
 ## Canal Stable et canal Bêta <a id="mises-a-jour-canal"></a>
 
-Le réglage **Canal** propose **Stable** et **Bêta**. Le canal Bêta propose des versions d'essai, moins éprouvées ; rien ne s'installe sans ton accord. Quand le manifeste publié ne contient pas de bêta, la page dit : « Aucune version bêta n'est publiée. Le résultat du canal stable est affiché. » Les préversions publiées sur la page des versions du dépôt public se téléchargent à la main. Le canal choisi est conservé après un redémarrage.
+Le réglage **Canal** propose **Stable** et **Bêta**. Le canal Bêta propose des versions d'essai, moins éprouvées ; rien ne s'installe sans ton accord. Quand le manifeste publié ne contient pas de bêta, la page dit : « Aucune version bêta n'est publiée. Le résultat du canal stable est affiché. » Une bêta plus ancienne que la stable n'est jamais proposée. Le canal choisi est conservé après un redémarrage.
 
 ## Dépendances : NeoRed <a id="mises-a-jour-dependances"></a>
 

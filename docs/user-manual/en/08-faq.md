@@ -62,7 +62,7 @@ It copies every "Ambitious Dashboard" folder to the backups (verified copy), the
 
 ### Can I use the keyboard instead of the wheel buttons? <a id="faq-clavier"></a>
 
-In principle yes, but in SimHub keyboard controls are turned off by default: turn them on in "Controls and events". The Buttons page reminds you of this as long as no press has been received. To be proven in acceptance testing.
+In principle yes, but in SimHub keyboard controls are turned off by default: turn them on in "Controls and events". The Controls page reminds you of this as long as no press has been received. To be proven in acceptance testing.
 
 ### Why does my screen show "—"? <a id="faq-tiret"></a>
 

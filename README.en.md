@@ -13,7 +13,7 @@ Free sim racing dashboard for SimHub: a plugin and a dashboard for wheels with a
 
 ## Download <a id="telecharger"></a>
 
-**[Windows installer 0.5.3](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.3/AmbitiousDashboard-0.5.3-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.3/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.3)
+**[Windows installer 0.5.4](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.4/AmbitiousDashboard-0.5.4-setup.exe)** · [SHA-256 sums](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/download/v0.5.4/SHA256SUMS.txt) · [Release notes](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases/tag/v0.5.4)
 
 The dashboard is included in the plugin: its assistant installs the one that matches your screen (854×480, 800×480, 1024×600, 1280×400, 480×480 or 800×800).
 
@@ -29,6 +29,14 @@ The dashboard is included in the plugin: its assistant installs the one that mat
 1. Run the installer and point it to the SimHub folder. If SimHub is open, the installer asks before closing it.
 2. Open SimHub and enable Ambitious Dashboard and NeoRed in “Add/remove features”.
 3. Follow the Ambitious Dashboard assistant (dependencies, screen format, dashboard), then assign the dashboard to your wheel in SimHub.
+
+## New in 0.5.4 <a id="nouveautes-054"></a>
+
+- **Fuel**: more reliable calculation (litres and virtual energy), easier to read, warning if one more lap would not be possible.
+- **Central block**: five styles to choose from, built-in functions, three battery looks. The 0.5.3 Legacy model is still available.
+- **Themes and alerts**: outlines, tile backgrounds and the menu follow the theme; Lap review is easy to read with every theme; adjustable alert display time; the Roboto Condensed font installs itself.
+- **Wheels and bars**: renameable wheels, larger top bar, widgets to move or remove, Controls and Display menus.
+- **Assistant and updates**: driver name and number, profile import with a simple confirmation, betas offered on the Beta channel.
 
 ## New in 0.5.3 <a id="nouveautes-053"></a>
 
@@ -76,10 +84,6 @@ The dashboard is included in the plugin: its assistant installs the one that mat
 
 *Studio: where the alerts show, and which ones*
 
-![Studio, Identity tab: name, number, background and logo](docs/user-manual/img/studio-identity-en.png)
-
-*Studio: driver identity (demo name)*
-
 ![Studio, Profiles tab: my wheels and their profiles](docs/user-manual/img/studio-profiles-en.png)
 
 *Studio: my wheels and their profiles, export and import*
@@ -114,7 +118,7 @@ After an update from 0.4.2, go back to **Settings → Installation**: install th
 
 - Only the 854×480 format has been tried on a wheel; the other five have not.
 - Recognition of the LMP2, LMP3, LMGT3 and NASCAR classes still has to be checked in game.
-- The new Buttons page, Reset and the update from 0.5.0 still have to be checked in real conditions.
+- The Fuel page, the end-of-race calculation and the battery animation still have to be checked in a real race.
 
 ## Manuals <a id="manuels"></a>
 

@@ -9,10 +9,10 @@ Il suppose que le plugin est installé et activé : voir [Installation](02-insta
 |---|---|---|
 | 1 | Ouvrir le plugin dans SimHub | Menu de gauche de SimHub |
 | 2 | Vérifier SimHub et le plugin dont dépend le dashboard | Assistant, étape 1 |
-| 3 | Déclarer l'écran de ton volant et installer le dashboard | Assistant, étapes 2 et 3 |
+| 3 | Déclarer l'écran de ton volant et installer le dashboard | Assistant, étapes 2 à 4 |
 | 4 | Affecter le dashboard à ton appareil | SimHub, écran « Devices » |
 | 5 | Lancer le jeu et vérifier l'affichage | Le Mans Ultimate |
-| 6 | Associer les boutons de ton volant | Page Boutons |
+| 6 | Associer les boutons de ton volant | Page Commandes |
 | 7 | Personnaliser (facultatif) | Page Studio |
 
 ## Étape 1 : ouvrir le plugin <a id="config-ouvrir"></a>
@@ -74,14 +74,14 @@ Le nom du dossier porte le numéro de version.
 La règle est « un écran = un bouton ».
 L'association se fait dans SimHub, dans « Controls and events ».
 
-1. Ouvre la page [Boutons](04-pages.md#page-buttons).
+1. Ouvre la page [Commandes](04-pages.md#page-buttons).
 2. Sur chaque ligne, repère le nom de l'action.
 3. Dans SimHub, ouvre « Controls and events ».
 4. Choisis un bouton de ton volant, puis l'action Ambitious voulue.
 5. Pour utiliser une touche du clavier, active d'abord les contrôles clavier. Ils sont désactivés par défaut dans SimHub.
-6. Reviens sur la page Boutons. L'écran courant et la dernière action suivent chaque appui.
+6. Reviens sur la page Commandes. L'écran courant et la dernière action suivent chaque appui.
 
-Le détail est dans [Boutons](04-pages.md#page-buttons).
+Le détail est dans [Commandes](04-pages.md#page-buttons).
 
 ## Étape 7 : personnaliser (facultatif) <a id="config-personnaliser"></a>
 
@@ -90,7 +90,7 @@ Rien n'est appliqué avant de cliquer sur « Enregistrer ».
 Tu peux toujours revenir au réglage d'origine.
 
 1. Ouvre la page [Studio](04-pages.md#page-studio).
-2. Dans « Identité », saisis ton nom et ton numéro (le dashboard est livré avec « Ambitious » et le numéro 1).
+2. Clique ton nom ou ton numéro dans l'aperçu et saisis-les (le dashboard est livré avec « Ambitious » et le numéro 1). L'assistant te les a déjà demandés à l'étape « Qui pilote ? ».
 3. Dans « Thèmes », choisis un thème.
 4. Clique sur « Enregistrer ».
 

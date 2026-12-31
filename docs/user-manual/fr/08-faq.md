@@ -62,7 +62,7 @@ Il copie chaque dossier « Ambitious Dashboard » dans les sauvegardes (copie v�
 
 ### Puis-je utiliser le clavier au lieu des boutons du volant ? <a id="faq-clavier"></a>
 
-Oui en principe, mais dans SimHub les contrôles clavier sont désactivés par défaut : active-les dans « Controls and events ». La page Boutons le rappelle tant qu'aucun appui n'a été reçu. À prouver en recette.
+Oui en principe, mais dans SimHub les contrôles clavier sont désactivés par défaut : active-les dans « Controls and events ». La page Commandes le rappelle tant qu'aucun appui n'a été reçu. À prouver en recette.
 
 ### Pourquoi mon écran affiche-t-il « — » ? <a id="faq-tiret"></a>
 

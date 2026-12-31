@@ -6,6 +6,18 @@ Ce fichier liste les changements qui comptent pour un pilote. Les versions publi
 
 ### Versions publiées <a id="publiees"></a>
 
+#### 0.5.4 <a id="v054"></a>
+
+- **Carburant** : calcul plus fiable (litres et énergie virtuelle), page plus lisible, avertissement si un tour de plus ne passerait pas.
+- **Bloc central** : cinq styles au choix, fonctions intégrées, trois apparences de batterie ; écart et secteurs dans Lap times. L'**Ancien modèle** de la 0.5.3 reste disponible.
+- **Thèmes** : contours, fonds de tuile et menu suivent le thème ; bouton « Mettre à jour le thème ». **Lap review** lisible avec tous les thèmes, style et apparence au choix.
+- **Voitures** : les règles par défaut reconnaissent les classes GT3 et NASCAR ; « Restore the original rules » les remet si tu avais modifié les tiennes.
+- **Alertes** : durée d'affichage réglable (3 s par défaut), fond noir pour le style Contour, textes coupés proprement, drapeaux sans débordement. La police Roboto Condensed s'installe toute seule.
+- **Barres** : barre du haut plus grande, widgets à déplacer, ajouter ou retirer. **Volants** renommables ; menus Commandes et Affichage.
+- **Assistant** : nom et numéro du pilote. **Import d'un profil** : une confirmation, dashboard installé avec.
+- **Mises à jour** : bêtas proposées sur le canal Bêta ; Windows affiche la bonne version.
+- Le dashboard prend le numéro du plugin (0.5.4).
+
 #### 0.5.3 <a id="v053"></a>
 
 - **Barres composables** : choisis les widgets du haut et du bas, clique sur une tuile pour changer son contenu, ses couleurs et sa taille. Nouvelle disposition Classic par défaut (l'ancienne devient Alternative).
@@ -101,6 +113,18 @@ Ces limites sont celles de la série 0.3, qui n'a pas été publiée comme versi
 This file lists the changes that matter to a driver. Published versions come first, newest to oldest; the earlier 0.3 series is kept below. The full notes of each version are on the [releases page](https://github.com/Ambitious-dashboard/ambitious-dashboard/releases).
 
 ### Published versions <a id="publiees-en"></a>
+
+#### 0.5.4 <a id="v054-en"></a>
+
+- **Fuel**: more reliable calculation (litres and virtual energy), easier to read, warning if one more lap would not be possible.
+- **Central block**: five styles to choose from, built-in functions, three battery looks; gap and sectors in Lap times. The 0.5.3 **Legacy model** is still available.
+- **Themes**: outlines, tile backgrounds and the menu follow the theme; "Update theme" button. **Lap review** easy to read with every theme, style and look of your choice.
+- **Cars**: the default rules recognise the GT3 and NASCAR classes; “Restore the original rules” brings them back if you had changed yours.
+- **Alerts**: adjustable display time (3 s by default), black background for the Contour style, long texts cut cleanly, flags no longer overflow. The Roboto Condensed font installs itself.
+- **Bars**: larger top bar; move, add or remove widgets. **Wheels** can be renamed; Controls and Display menus.
+- **Assistant**: driver name and number. **Profile import**: one confirmation, dashboard installed with it.
+- **Updates**: betas offered on the Beta channel; Windows shows the right version.
+- The dashboard takes the plugin's number (0.5.4).
 
 #### 0.5.3 <a id="v053-en"></a>
 

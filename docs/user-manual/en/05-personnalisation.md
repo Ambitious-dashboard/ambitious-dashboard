@@ -1,6 +1,6 @@
 # Customizing the dashboard with the Studio <a id="personnalisation"></a>
 
-This chapter explains, step by step, how to change the layout, colours, alerts, identity and profiles from the **Studio** tab.
+This chapter explains, step by step, how to change the layout, colours, alerts and profiles from the **Studio** tab.
 The list of Studio controls is in [The plugin pages](04-pages.md#page-studio).
 
 ## Before you start <a id="personnalisation-avant"></a>
@@ -19,9 +19,9 @@ The list of Studio controls is in [The plugin pages](04-pages.md#page-studio).
 
 **Dashboard** tab.
 
-![Capture of the Studio, Dashboard tab: layout and selected zone](../img/studio-dashboard-en.png)
+![Capture of the Studio, Display tab: layout and selected zone](../img/studio-dashboard-en.png)
 
-*Studio, Dashboard tab: capture in SimHub (0.5.0), with no game running. The preview is drawn by the Studio.*
+*Studio, Display tab: capture in SimHub (0.5.0), with no game running. The preview is drawn by the Studio.*
 
 1. **Layout**: "Classic" or "Compact centre". "Compact centre" narrows the central block and replaces the two bottom rows with a single bar: the electronic aids of the class (MAP on every class, ABS on the LMGT3 only, traction control cut on the Hypercar and the Nascar), then FUEL (L), FUEL LAPS, and VE % and VE LAPS on the classes that have virtual energy (all but the LMP2). The cells are centred; each one is adjusted as in Classic (click the cell in the preview) and a cell you hide disappears, the others close up. The battery of the central block exists on the Hypercar only. It applies to the Race and Relative screens. The widgets chosen for the bottom rows are kept for "Classic". The side divisions are greyed out: not available.
 2. Click a **zone** in the preview: left column, central block, right column, the two bottom rows or the top bar. These zones exist on the Race and Relative screens. The chosen zone is framed in dashed yellow; once a zone is chosen, click an element or a cell: it is framed in solid blue.
@@ -43,9 +43,26 @@ In the left column, the central block or the right column, click the **Tyres** c
 
 The style applies to the whole dashboard. The two bottom rows, and the right column on square screens, keep the "Original" widget. Like the other settings, it reaches the wheel when you save in the Studio.
 
+### The central block style <a id="studio-centre"></a>
+
+As for Tyres, a window offers six styles for the central block, each with its preview.
+
+| Style | What you see |
+|---|---|
+| "Gear tile" | The gear in a tile, the functions in one row below |
+| "Icon strip" | A very large gear, one strip of big function tiles |
+| "Flanking icons" | A huge gear, two function tiles on each side |
+| "Pedals + icons" | A huge gear between two pedal bars, the functions below |
+| "Classic" | The 0.5.4 block without the functions, which stay in the top bar |
+| "Legacy" | The 0.5.3 block: gap and sector bars inside it, the three lap times alone |
+
+In the first four styles, the functions (headlights, wipers, engine, deployment) are in the block; the Functions widget of the top bar can then be removed. The gap and the sectors are in the Lap times column, except in "Legacy". A profile written by 0.5.3 opens in "Legacy", with its settings.
+
+On Hypercar, "Battery look" offers "Segments", "Battery icon" (a battery with the percentage, moving chevrons and a Deploy / Regen / Idle tile, "OFF" when the electric motor is cut) and "Square tiles". This choice does not apply to "Classic" or "Legacy".
+
 ### The top bar <a id="studio-barre"></a>
 
-The bar is made of blocks: Session, Weather, Functions, Driver and number, Clock. You add, remove and move them; the bar has one, two or three zones and 14 places. The five blocks do not all fit together.
+The bar is made of blocks: Session, Weather, Functions, Driver and number, Clock, Electronics, Engine system and Fuel. You add, remove and move them; the bar has one, two or three zones and 14 places. The blocks do not all fit together. Click a block of the bar in the preview: you can move it left, move it right or remove it. A bar always keeps at least one block.
 
 ## Setting an element <a id="studio-element"></a>
 
@@ -62,11 +79,7 @@ A tile is set by its fill, its contour, the label colour and the label backgroun
 
 ### Driver name and number <a id="studio-element-identite"></a>
 
-**Identity** tab.
-
-![Capture of the Studio, Identity tab: name, number, background and logo](../img/studio-identity-en.png)
-
-*Studio, Identity tab: capture in SimHub (0.5.0), with the delivered identity "Ambitious" number 1.*
+Click the name or the number in the preview (or enter them at the "Who is driving?" step of the assistant).
 
 1. Enter the **name** and the **number**.
 2. Choose the **name display**: full name, initial and surname, surname only or 3 letters.
@@ -86,17 +99,22 @@ Four general themes: **Ambitious original**, **Night endurance**, **High contras
 **My themes**: under the shipped themes, the "+" card opens a window to name the colours shown and save them ("Save theme"). A saved theme applies with one click like a shipped one; once chosen, "Rename" and "Delete" appear below. A theme is a set of colours only (no background, layout or alerts), with the screen palettes you set: applying it gives them back on every screen, the menu included, and a screen with no palette in the theme follows the general colours again. A theme saved before this version, and the shipped themes, leave the screen palettes as they are; it is common to all profiles, and a name already taken gets "(2)". It is exported and imported with the Default profile: on import, the themes of the file are added to yours without replacing any.
 Flag and tyre colours never change.
 
+The chosen theme also colours the outlines of the tiles, their backgrounds and the wheel menu. After changing the palette, **Update theme** (next to "Rename" and "Delete") saves it into the chosen theme. A text in Accent is lightened when needed to stay readable on the tile background.
+
 ## The screen palette <a id="studio-roles"></a>
 
 Below the theme, the palette of the shown screen (choose the screen with the "Screen" selector at the top). Under it, the "Apply to" list: "All screens" and one box per screen. As long as no screen has a palette of its own, everything is ticked: changing a colour sets the general colours of the theme, so every screen, the menu included. Unticking a screen puts it back on the global palette; ticking a screen applies the palette shown to it as its own palette (a dot marks the screens that have one). When the shown screen has a palette of its own, the ticked boxes are the screens that share it and a colour change reaches all of them; ticking "All screens" then makes it the general theme and removes the other palettes of their own. The colour chips of a theme follow the same order as the palette.
 
 | Colour | What it stands for |
 |---|---|
-| Main colour | The theme's main colour |
-| Secondary colour (labels) | Labels and markers |
-| Accent | Contours and highlights |
-| Tile background | The background of the tiles |
-| Text, Secondary text | The values, then the discreet texts |
+| Main colour | The wheel menu: frame of the chosen page, value capsules |
+| Secondary colour (labels) | The brakes and the gear lights |
+| Accent | The outlines of the tiles, and in the menu the titles, the arrows and the icon of the chosen page |
+| Tile background | The background of every tile, including the top bar, the central block, the gap and the sectors |
+| Text | The values |
+| Secondary text | The labels, units and titles |
+
+State colours (gap, sectors, battery, tyre types) stay fixed.
 
 The alert and flag screens only follow the theme.
 
@@ -109,18 +127,21 @@ The alert and flag screens only follow the theme.
 *Studio, Alerts tab: capture in SimHub (0.5.0), with no game running.*
 
 1. **Alert layout**: top bar, left of centre, centre, right of centre, bottom, or full screen.
-2. **Alert style**: "Choose a style…" opens two styles. "Ambitious" is the original solid bar; "Contour" is a dark bar with a glowing outline and an icon block in the alert colour. The style applies to the alerts (traction control, traction control cut, brake bias, MAP, Lift & Coast, Damage, Battery low, Low fuel, Engine off, Engine stall, lap review). The six flags (yellow, blue, green, Full course yellow, red, chequered) have one design, the same in both styles and taken from the team's design files: a solid band in the colour of the flag, a pictogram (pole and flag) at the left, the title at the left next to it and the detail under it, in black (white on the red flag), and a chequer at both ends for the chequered flag. On the top bar this is exactly that design; at the other places the same layout is scaled to the band.
+2. **Alert style**: "Choose a style…" opens two styles. "Ambitious" is the original solid bar; "Contour" is a dark bar with a glowing outline and an icon block in the alert colour. The style applies to the alerts (traction control, traction control cut, brake bias, MAP, Lift & Coast, Damage, Battery low, Low fuel, Engine off, Engine stall, lap review). The six flags (yellow, blue, green, Full course yellow, red, chequered) have one design, the same in both styles and taken from the files of the EDS team: a solid band in the colour of the flag, a pictogram (pole and flag) at the left, the title at the left next to it and the detail under it, in black (white on the red flag), and a chequer at both ends for the chequered flag. On the top bar this is exactly the EDS design; at the other places the same layout is scaled to the band.
 
-In the "Contour" style, the lap review takes a dedicated design: a dark card with a thin contour, the band (position, last lap, gap to the session best, personal best, session best), the large gap of the last lap, the gap of the last lap to the personal best and the four energy values. the title "LAP n" (the lap that was just finished), the three sector cards (the sector time of the last lap, green "PB" when it is your best of that sector, else red with the gap). The purple "BEST" of the sector cards is not drawn: the game does not give the best sector of the session. The Studio preview of the lap review follows the alert style: the original design in "Ambitious", the Contour design in "Contour".
+In the "Contour" style, the lap review takes the EDS design: a dark card with a thin contour, the band (position, last lap, gap to the session best, personal best, session best), the large gap of the last lap, the gap of the last lap to the personal best and the four energy values. the title "LAP n" (the lap that was just finished), the three sector cards (the sector time of the last lap, green "PB" when it is your best of that sector, else red with the gap). The purple "BEST" of the sector cards is not drawn: the game does not give the best sector of the session. The Studio preview of the lap review follows the alert style: the original design in "Ambitious", the Contour design in "Contour".
+
+The lap review has its own style (Ambitious or Contour) and its own appearance (Dark or Light): in the Alerts tab, select the lap review and use the two rows "Style" and "Appearance". The background and the texts come from the appearance, never from the Main colour; the theme only gives the contours, lightened or darkened to stay readable.
+3. **Display time (s)**: how many seconds the timed alerts stay on screen (traction control, traction control cut, brake bias, MAP, Damage, lap review). 3 seconds by default, from above 0 up to 60. Flags and state alerts stay on while they are active.
 3. For each alert and flag, a **switch** and, except for flags, a **colour**.
 4. Click an alert to see it in the preview, then click its text: you set the size (8 to 200 pixels; empty for the original size) and, for texts not written by the game, the text. The setting alerts (traction control, traction control cut, brake bias, MAP) show only the name and the value, except on the whole screen.
 5. **Test an alert**: it also shows on the wheel, 15 seconds at most. It stops when you leave the tab or when you drive.
 
-Good to know: a line wider than its frame is cut; a lasting alert (low fuel, low battery) hides the lap review; the preview shows the lap review at the top even with "Bottom".
+Good to know: a text wider than its place ends with "…"; on the Contour band the background is black and the detail is lightened if its colour would be unreadable; a lasting alert (low fuel, low battery) hides the lap review; the preview shows the lap review at the top even with "Bottom".
 
 ## Background and logo <a id="studio-fonds"></a>
 
-In the **Identity** tab.
+In the **Display** tab, click the background or the logo in the preview.
 
 1. **Screen background**: choose **Image** or **Colour**. For a picture: "Choose a picture"; "Remove" appears while a picture is used. For a colour: the swatch opens the colour viewer; "Reset" appears while a colour is used.
 2. Below, **Apply to**: the ticked screens are the ones the next choice goes to. Opening a screen in the preview ticks that screen alone, plus the screens that already show the same picture or colour as it. "Choose a picture" and the colour swatch change the ticked screens only; the other screens keep their own picture or colour, so each screen can have a different one. The file in use for the screen shown appears next to the buttons (nothing when it has none of its own); every screen that has a background shows a dot after its name and its file name, ticked or not. Ticking a screen gives it the picture or colour of the screen shown (when it has one); unticking a screen gives it its original background back. "Remove" and "Reset" give the original background back to the ticked screens that used it. A click on the background of the preview opens this block.
@@ -159,19 +180,19 @@ Each wheel has its profiles. Open a wheel to see them; its state is "Connected",
 | Bin | Deletes it for all wheels; the rules that lead to it are removed. "Default" cannot be deleted |
 | "Copy to" | Copies the ticked profiles to a wheel of the same resolution; the same profiles of that wheel are replaced, after a safety copy |
 
-Removing a wheel deletes its profiles, after a safety copy.
+In the **Wheel** list of the Studio, each wheel has "Rename" and "Remove", and "Add a wheel…" is at the bottom. The name (60 characters at most; empty = "Wheel N") shows everywhere. Removing a wheel deletes its profiles, after a safety copy.
 
 ## Export and import <a id="studio-profil-fichier"></a>
 
 **Export**: tick the profiles, then "Export the selection". The `.ambitious-profiles` file carries everything needed to rebuild the same dashboard: settings, car rules, wheel, buttons, language and images.
 
-**Import**: "Import a file". If some profiles already have settings, the plugin asks what to do: "Skip", "Replace" or "Keep both". Your previous settings are saved first.
+**Import**: "Import a file". If the file replaces existing settings, a window asks: "Your current configuration will be replaced by the one in this file. Continue?" (Yes / No). With "Yes", everything in the file is applied, as in the assistant, and the dashboard is installed or updated; your previous settings are saved first. With "No", nothing changes. A file identical to your configuration asks nothing.
 
-Conflicts at import, and importing after a full uninstall, have not been tried yet.
+Importing after a full uninstall has not been tried yet.
 
 ## The wheel menu <a id="studio-menu"></a>
 
-The menu ("Ambitious Menu") shows on the wheel with the "Open or close the menu" button. It has six pages: Session, Fuel, Tyres, Electronics, Pitstop and Dash. It shows the real LMU values. Session appears when a session is detected; Fuel, Tyres, Electronics and Pitstop when the car is started (engine on). Otherwise the page says "Waiting for data, no session started" or "Waiting for data, vehicle not started". Dash is always available. Electronics is read only. On Pitstop you change virtual energy, fuel ratio, tyres, aero, pressures, ducts, brakes and repairs from the wheel: the change is made in the game, like the pit menu, including while driving and online. It goes through the game's local interface, which is not documented: an LMU update can break it.
+The menu ("Ambitious Menu") shows on the wheel with the "Open or close the menu" button. It has six pages: Session, Fuel (litres and virtual energy, laps left for each, what to add at the stop and a warning if one more lap would not be possible), Tyres, Electronics, Pitstop and Dash. It shows the real LMU values. Session appears when a session is detected; Fuel, Tyres, Electronics and Pitstop when the car is started (engine on). Otherwise the page says "Waiting for data, no session started" or "Waiting for data, vehicle not started". Dash is always available. Electronics is read only. On Pitstop you change virtual energy, fuel ratio, tyres, aero, pressures, ducts, brakes and repairs from the wheel: the change is made in the game, like the pit menu, including while driving and online. It goes through the game's local interface, which is not documented: an LMU update can break it.
 
 It has two levels. On the menus you choose the page; OK enters its settings. In the settings you choose the row and change its value with left, right or OK. "Back" goes from the settings to the menus. It never closes the menu: only the "Open or close the menu" button does (the "Open screen" row of the Dash page closes it too, to show the screen). The Session and Tyres pages have nothing to set. The menu reopens where you left it.
 
@@ -180,7 +201,7 @@ It has two levels. On the menus you choose the page; OK enters its settings. In 
 | "Side menus" | Up, down | Right or OK | Back |
 | "Top menus (MFD style)" | Left, right | Down or OK | Back, or Up on the first row |
 
-In the Studio, choose the **Menu** screen in the screen selector, then the "Dashboard" tab:
+In the Studio, choose the **Menu** screen in the screen selector, then the "Display" tab:
 
 - "Layout": the two layouts;
 - "Appearance": four colours (accent, menu bar background, settings background, text) and two sizes (row text, title). The colours follow the palette of the Menu screen (Themes tab, like any other screen), which itself follows the general theme, until you choose one here; "Original" goes back to that palette or to the default size;
@@ -190,7 +211,7 @@ These settings belong to the profile: they are exported and imported with it.
 
 ## The dashboard screens <a id="personnalisation-ecrans"></a>
 
-- **Rotation screens**: Race and Relative. These are the ones the wheel buttons scroll through (see [Buttons](04-pages.md#page-buttons)).
+- **Rotation screens**: Race and Relative. These are the ones the wheel buttons scroll through (see [Controls](04-pages.md#page-buttons)).
 - **Other screens**: Idle, ignition off, pit limiter.
 - **Alerts and flags**: a single alert screen; the plugin decides what to show, one alert at a time, flags before settings. The lap review is an alert.
 - Alerts do not show over the Idle and ignition off screens.

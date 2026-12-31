@@ -72,7 +72,7 @@ Cette somme prouve qu'un fichier n'est pas abîmé ou tronqué. Elle ne prouve p
 2. Active l'entrée « Ambitious Dashboard ».
 3. Relance SimHub si SimHub te le demande.
 4. Dans le menu de gauche de SimHub, ouvre l'entrée « Ambitious Dashboard ».
-5. Tu dois voir l'en-tête du plugin et ses onglets : Studio, Boutons, Voitures, Réglages, plus « Assistant » tant qu'une étape du premier démarrage manque. L'Installation, les Mises à jour et les Langues sont des sections de Réglages.
+5. Tu dois voir l'en-tête du plugin et ses onglets : Studio, Commandes, Voitures, Réglages, plus « Assistant » tant qu'une étape du premier démarrage manque. L'Installation, les Mises à jour et les Langues sont des sections de Réglages.
 6. Le numéro de version s'affiche en haut à droite, sous la forme « v… ».
 
 Si l'interface ne s'affiche pas, ouvre [Dépannage](07-depannage.md#depannage).

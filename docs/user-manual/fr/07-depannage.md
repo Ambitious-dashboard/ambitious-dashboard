@@ -27,7 +27,7 @@ Un bandeau dit : « Réessaie après avoir relancé SimHub. »
 
 - Relance SimHub et regarde si le bandeau disparaît.
 - Sinon, retrouve le journal du plugin (voir [Journal](#depannage-journal)) et joins-le à ton signalement.
-- Sur la page Boutons, la même situation se présente ainsi : « Initialisation impossible : cette partie du plugin n'a pas pu démarrer. »
+- Sur la page Commandes, la même situation se présente ainsi : « Initialisation impossible : cette partie du plugin n'a pas pu démarrer. »
 
 ### Une page est vide <a id="depannage-page-vide"></a>
 
